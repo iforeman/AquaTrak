@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FishBase Rebuild manual</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="inner">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>FishBase Rebuild: manual</h1>
+      <p>Keeps the water-hardness ranges in AquaTrak's Aquadex up to date with FishBase.</p>
+      <nav>
+        <a href="infographic.html">Infographic</a>
+        <a href="help.html">Quick help</a>
+        <a href="manual.html" aria-current="page">Manual</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="blocking">
+    <strong>Read before your first rebuild</strong>
+    The app changes AquaTrak's source data. It never commits that change, so a rebuild is only finished when you have
+    reviewed, committed and synced it. Follow <a href="#order">the order of work</a> every time.
+  </div>
+
+  <nav class="card toc" aria-label="Contents">
+    <a href="#what">1. What the app does</a>
+    <a href="#why">2. Why it exists</a>
+    <a href="#when">3. When to run it, and when not to</a>
+    <a href="#before">4. Before you start</a>
+    <a href="#order">5. The order of work</a>
+    <a href="#screens">6. Using the app, window by window</a>
+    <a href="#changes">7. What it changes, and what it never does</a>
+    <a href="#after">8. After a rebuild</a>
+    <a href="#tests">9. When the tests fail</a>
+    <a href="#blocked">10. Fixing a blocked rebuild</a>
+    <a href="#files">11. Files and folders</a>
+    <a href="#cli">12. The command line</a>
+    <a href="#terms">13. Terms</a>
+  </nav>
+
+  <h2 id="what">1. What the app does</h2>
+  <p>
+    Every fish and invertebrate page in AquaTrak's Aquadex shows a <strong>General hardness (GH)</strong> and a
+    <strong>Carbonate hardness (KH)</strong> range. AquaTrak reads those ranges from one bundled file,
+    <code>Code/src/data/aquadex/hardness.json</code>. FishBase Rebuild remakes that file from the newest FishBase
+    release. Every time it opens, it first:
+  </p>
+  <ul>
+    <li><strong>sets itself up:</strong> creates <code>~/fishbase</code> if it doesn't exist and unpacks these docs into <code>~/fishbase/Docs</code> (they travel inside the app);</li>
+    <li><strong>finds the AquaTrak repo</strong> from where the app sits (<code>Code/tools</code> in the repo), or asks once and remembers;</li>
+    <li><strong>installs anything missing</strong> (DuckDB, Node, Python, Git, AquaTrak's npm packages) with Homebrew, after asking;</li>
+    <li><strong>checks for a newer FishBase release</strong>, then for every other reason to rebuild (<a href="#when">section 3</a>).</li>
+  </ul>
+  <p>Then, when you say so:</p>
+  <ol>
+    <li>It checks which FishBase release AquaTrak's data was built from, which releases are on this Mac, and which is the newest online.</li>
+    <li>It downloads the newest release's (the first download when this Mac has none, an update when a newer one is out) species, stocks and synonyms tables, for fish (FishBase) and invertebrates (SeaLifeBase), and converts them to CSV.</li>
+    <li>It runs AquaTrak's build script, <code>Code/scripts/build-hardness.py</code>, which writes <code>hardness.json</code> and the readable list <code>Code/src/data/aquadex/hardness-list.md</code>.</li>
+    <li>It runs the Aquadex tests and its own range check, then lists every species whose range changed.</li>
+  </ol>
+
+  <h2 id="why">2. Why it exists</h2>
+  <ul>
+    <li><strong>FishBase keeps improving.</strong> New releases add measured hardness ranges and correct old ones. AquaTrak's ranges are only as current as the release they were built from.</li>
+    <li><strong>FishBase renames species.</strong> Release v25.04 moved 292 species to new genera; the Serpae Tetra became <em>Megalamphodus eques</em>. AquaTrak's catalogue keeps the names it was written with, so the build matches old names through FishBase's synonyms table. Without that, renamed species lose their own range and fall back to a genus average.</li>
+    <li><strong>It must be repeatable.</strong> Downloading, converting, building and testing by hand takes many steps in a set order. The app does them the same way every time and refuses to start when something would make the result wrong.</li>
+  </ul>
+  <div class="tip">AquaTrak itself never needs the FishBase files. It only reads the finished <code>hardness.json</code>, so the app is a maintenance tool, not something AquaTrak depends on.</div>
+
+  <h2 id="when">3. When to run it, and when not to</h2>
+  <p>Open it whenever you like: <strong>it works out by itself whether a rebuild is needed</strong> and says why under <em>Rebuild needed</em>. Good moments to open it: after installing or updating AquaTrak, after changing the catalogue or the build rules, and every few months for FishBase releases.</p>
+  <table>
+    <tr><th>It reports…</th><th>How it knows</th><th>Button</th></tr>
+    <tr><td><em>No FishBase release on this Mac yet</em></td><td>No release folder in <code>~/fishbase</code> (first use on this Mac).</td><td>Download and build</td></tr>
+    <tr><td><em>A newer release is out</em></td><td>The newest release on Hugging Face is later than the one in <code>hardness.json</code>.</td><td>Update to vX.Y</td></tr>
+    <tr><td><em>Fish or invertebrates in the catalogue have changed</em></td><td>The catalogue files' fingerprint differs from the one recorded at the last build.</td><td>Rebuild</td></tr>
+    <tr><td><em>The build rules have changed</em></td><td><code>build-hardness.py</code>'s fingerprint differs from the one recorded.</td><td>Rebuild</td></tr>
+    <tr><td><em>Hardness ranges look wrong</em></td><td>Its range check: a species with no GH or KH, a range the wrong way round, or one out of bounds.</td><td>Rebuild</td></tr>
+  </table>
+  <p>When it says <em>Up to date</em>, nothing needs doing. <em>Rebuild anyway</em> is there if a range still looks wrong to you: the rebuild and its tests will show whether the data or the rules are at fault. AquaTrak never needs the app to run.</p>
+  <div class="tip"><strong>Species you add yourself</strong> in AquaTrak's Aquadex (<em>My species</em>) live in AquaTrak's own database, not in the catalogue, so this app neither sees nor changes them and there's nothing to run after adding one. Enter their hardness in the species form: <em>GH min</em>, <em>GH max</em>, <em>KH min</em> and <em>KH max</em>, in °dH. The catalogue reasons above are for the bundled catalogue files in the repo (<code>fish.json</code>, <code>invertebrates.json</code>).</div>
+
+  <h2 id="before">4. Before you start</h2>
+  <p>The app checks all of these and <span class="tag block">blocks</span> the rebuild until each one is true. Most it fixes for you:</p>
+  <ul>
+    <li><strong>The tools are installed</strong>: curl, DuckDB, Python 3, Node (with npx) and Git, plus AquaTrak's npm packages. The app lists what's missing and installs it with Homebrew and npm when you press <em>Install</em>.</li>
+    <li><strong>Homebrew itself</strong> is the one thing it can't install silently, because its installer asks for your Mac password: the app opens it in Terminal; open the app again when it finishes.</li>
+    <li><strong>The AquaTrak repo is found</strong>: automatically when the app is opened from the repo's <code>Code/tools</code>, otherwise you choose the folder once.</li>
+    <li><strong>The previous rebuild is committed or discarded.</strong> A second rebuild on top of an unreviewed one would mix two sets of changes.</li>
+    <li>The Mac is online (the data comes from Hugging Face).</li>
+    <li>At least 500 MB is free in <code>~/fishbase</code>. A release takes about 180 MB as CSV.</li>
+  </ul>
+
+  <h2 id="order">5. The order of work</h2>
+  <p>Do these in this order. Steps in red are gates: the app stops until they are met.</p>
+  <ol class="steps">
+    <li class="gate"><strong>Let the app set up.</strong> It creates <code>~/fishbase</code>, finds the repo and installs anything missing before it shows anything else.</li>
+    <li class="gate"><strong>Commit or discard the previous rebuild.</strong> The app checks the two data files in the repo and refuses to continue while they hold uncommitted changes.</li>
+    <li><strong>Read the status</strong>: built from, on this Mac, newest online, and every reason it found to rebuild.</li>
+    <li class="gate"><strong>Pass the prerequisite check</strong> (<a href="#before">section 4</a>). Anything missing is listed with its fix.</li>
+    <li class="gate"><strong>Confirm the order of work</strong> in the confirmation window. Nothing happens until you press <em>Rebuild</em>.</li>
+    <li><strong>Let it run.</strong> It downloads (skipped if the release is already here), rebuilds and tests, with a progress window. Don't edit the two data files meanwhile.</li>
+    <li><strong>Read the result:</strong> how many species changed, whether the tests passed, and the first changes. <em>All changes</em> opens the full list.</li>
+    <li class="gate"><strong>Review the changes</strong> (<a href="#after">section 8</a>). If the tests failed, follow <a href="#tests">section 9</a> before going on.</li>
+    <li><strong>Commit and sync</strong> the two data files, with any test you updated.</li>
+    <li><strong>Rebuild or restart AquaTrak</strong> to see the new ranges: the dev app reloads by itself, a production build needs <code>npm run tauri build</code>.</li>
+  </ol>
+
+  <h2 id="screens">6. Using the app, window by window</h2>
+  <h3>The guide <span class="tag block">blocking</span></h3>
+  <p>On the first launch, and again whenever this guide changes in a way you must read, the app opens the infographic in your browser and shows a window that stays until you press <em>I've read it</em>. <em>Open the manual</em> opens this page; <em>Quit</em> closes the app without doing anything.</p>
+  <h3>Finding the repo <span class="tag block">blocking</span></h3>
+  <p>Only if the app isn't inside the repo and none is saved: choose the repo's top folder. It's checked and remembered in <code>~/fishbase/config</code>.</p>
+  <h3>Prerequisites <span class="tag block">blocking</span></h3>
+  <p>Lists anything missing and installs it when you press <em>Install</em>, with a progress window. Without Homebrew it offers <em>Open installer in Terminal</em> instead and closes; open the app again afterwards.</p>
+  <h3>Status <span class="tag persist">help always present</span></h3>
+  <p>Shows the release AquaTrak's data is built from, the releases on this Mac and the newest online, then either <em>Up to date</em> or <em>Rebuild needed</em> with each reason (<a href="#when">section 3</a>). The buttons are <em>Help…</em>, <em>Close</em> (the default), and one of <em>Download and build</em>, <em>Update to vX.Y</em>, <em>Rebuild</em> or <em>Rebuild anyway</em>.</p>
+  <h3>Prerequisite check <span class="tag block">blocking</span></h3>
+  <p>Runs when you press Rebuild. If anything is missing, a red alert lists each problem with its fix and the app stops. <em>Open help</em> jumps to the fixes.</p>
+  <h3>Confirm the order of work <span class="tag block">blocking</span></h3>
+  <p>A window restates <a href="#order">the order of work</a> for the release it is about to use. <em>Rebuild</em> starts; <em>Cancel</em> stops with nothing changed; <em>Help…</em> opens the help and comes back.</p>
+  <h3>Progress</h3>
+  <p>Two steps: download, then rebuild and test. A rebuild takes about a minute once the release is downloaded.</p>
+  <h3>Result <span class="tag persist">help always present</span></h3>
+  <p>The number of species changed, the test result, the first eight changes and the next step. <em>All changes</em> opens <code>~/fishbase/last-changes.txt</code>.</p>
+  <h3>Help</h3>
+  <p>Every window with choices has <em>Help…</em>. It offers the infographic, the quick help and this manual, then returns to where you were.</p>
+
+  <h2 id="changes">7. What it changes, and what it never does</h2>
+  <table>
+    <tr><th>Changes</th><th>Never</th></tr>
+    <tr>
+      <td>
+        <code>Code/src/data/aquadex/hardness.json</code><br>
+        <code>Code/src/data/aquadex/hardness-list.md</code><br>
+        <code>~/fishbase/&lt;release&gt;/</code> (the downloaded data)<br>
+        <code>~/fishbase/last-changes.txt</code>, <code>rebuild.log</code>, <code>config</code>, <code>Docs/</code><br>
+        installs missing tools with Homebrew, and npm packages (after asking)
+      </td>
+      <td>
+        commits or pushes anything<br>
+        touches AquaTrak's database or your tanks<br>
+        changes the fish catalogue itself<br>
+        deletes downloaded releases
+      </td>
+    </tr>
+  </table>
+  <div class="tip">Ranges a catalogue species already carries are kept; the rebuild only fills what the catalogue lacks. Seawater invertebrates get the reef-standard GH of 345–375 dGH and their own KH.</div>
+
+  <h2 id="after">8. After a rebuild</h2>
+  <p>In the repo, see what changed:</p>
+  <pre><code>git diff --stat
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh changes</code></pre>
+  <p>Look for: species that lost their own FishBase range (source <em>fishbase</em> became <em>genus</em> or <em>estimate</em>), which usually means a rename the synonyms table couldn't resolve; and large jumps in a familiar species. Small genus-average shifts (19.5 to 20 dGH) are normal.</p>
+  <p>Happy with it? Commit and sync:</p>
+  <pre><code>git add Code/src/data/aquadex/hardness.json Code/src/data/aquadex/hardness-list.md
+git commit -m "Hardness data rebuilt from FishBase vX.Y"
+./Support/sync-github.sh</code></pre>
+  <p>Not happy? Discard it, which also unblocks the next rebuild:</p>
+  <pre><code>git checkout -- Code/src/data/aquadex/hardness.json Code/src/data/aquadex/hardness-list.md</code></pre>
+
+  <h2 id="tests">9. When the tests fail</h2>
+  <p>A few Aquadex tests pin real values, e.g. the Serpae Tetra's FishBase range and the Black Neon Tetra's genus average. A new release can move them. The log, <code>~/fishbase/rebuild.log</code>, names the test and shows expected against received.</p>
+  <ul>
+    <li><strong>The new value is genuine FishBase data:</strong> update the test to it and commit the test with the data.</li>
+    <li><strong>A species lost its range</strong> (fishbase became genus or estimate): look the species up on fishbase.se. If it was renamed, the build should match it through synonyms; report it rather than accept the loss.</li>
+    <li><strong>A structural test fails</strong> (missing GH or KH, a range out of bounds): don't commit. Discard the rebuild (<a href="#after">section 8</a>) and look at <code>build-hardness.py</code>.</li>
+  </ul>
+
+  <h2 id="blocked">10. Fixing a blocked rebuild</h2>
+  <table>
+    <tr><th>The alert says</th><th>Do this</th></tr>
+    <tr><td>Not installed yet: …</td><td>Open the app again and press <em>Install</em>; or by hand: <code>brew install duckdb node python git</code>, and <code>npm install</code> in <code>app/</code>.</td></tr>
+    <tr><td>The last rebuild isn't committed yet</td><td>Commit or discard it (<a href="#after">section 8</a>).</td></tr>
+    <tr><td>Hugging Face can't be reached</td><td>Check the connection; try again later if huggingface.co is down.</td></tr>
+    <tr><td>Less than 500 MB free</td><td>Free some space, or delete an old release folder in <code>~/fishbase</code> you no longer need.</td></tr>
+  </table>
+
+  <h2 id="files">11. Files and folders</h2>
+  <table>
+    <tr><th>Where</th><th>What</th></tr>
+    <tr><td><code>Code/tools/FishBase Rebuild.app</code> (repo)</td><td>The app, committed with AquaTrak. Docs, script and icon are inside it.</td></tr>
+    <tr><td><code>~/fishbase/FishBase Rebuild.app</code></td><td>A link to the app in the repo.</td></tr>
+    <tr><td><code>~/fishbase/Docs/</code></td><td>This manual, the quick help and the infographic, unpacked from the app on every launch.</td></tr>
+    <tr><td><code>~/fishbase/config</code></td><td>The repo's path, if you had to choose it.</td></tr>
+    <tr><td><code>~/fishbase/vXX.YY/</code></td><td>One folder per downloaded release (six CSV files).</td></tr>
+    <tr><td><code>~/fishbase/last-changes.txt</code></td><td>The species changed by the last rebuild.</td></tr>
+    <tr><td><code>~/fishbase/rebuild.log</code></td><td>Every build's output and test run.</td></tr>
+    <tr><td><code>Code/scripts/fishbase-rebuild/</code> (repo)</td><td>The source: the script, the app's AppleScript, these docs and the icon.</td></tr>
+    <tr><td><code>Code/scripts/build-hardness.py</code> (repo)</td><td>The build rules: FishBase range, then synonyms, then genus average, then an estimate from pH.</td></tr>
+  </table>
+
+  <h2 id="cli">12. The command line</h2>
+  <p>Everything the app does is also a command, run from the repo:</p>
+  <pre><code>Code/scripts/fishbase-rebuild/fishbase-rebuild.sh status        # versions and reasons to rebuild
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh reasons       # just the reasons, one per line
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh verify        # the range check
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh missing       # prerequisites not installed
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh install       # install them
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh check         # what blocks a rebuild now
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh download v25.04
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh build v25.04
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh changes       # uncommitted changes, by species
+Code/scripts/fishbase-rebuild/fishbase-rebuild.sh install-app   # rebuild the app and these docs</code></pre>
+  <p>The source is <code>Code/scripts/fishbase-rebuild/</code>. After editing it, run <code>install-app</code> (needs ImageMagick for the icon): it rebuilds <code>Code/tools/FishBase Rebuild.app</code>; commit that with the source.</p>
+
+  <h2 id="terms">13. Terms</h2>
+  <table>
+    <tr><td><strong>GH, dGH</strong></td><td>General hardness: calcium and magnesium, in German degrees.</td></tr>
+    <tr><td><strong>KH, dKH</strong></td><td>Carbonate hardness: the buffer that holds pH steady.</td></tr>
+    <tr><td><strong>Release</strong></td><td>A FishBase snapshot, named by year and month (v25.04 = April 2025).</td></tr>
+    <tr><td><strong>Synonym</strong></td><td>An older scientific name FishBase still maps to the current one.</td></tr>
+    <tr><td><strong>Genus average</strong></td><td>The median range of the species' genus, used when the species has none.</td></tr>
+    <tr><td><strong>Estimate</strong></td><td>A range worked out from the species' pH range, the last resort.</td></tr>
+    <tr><td><strong>Reef standard</strong></td><td>Seawater values reef keepers aim for: KH 7–12, GH 345–375 (calcium 400–450, magnesium 1250–1350 mg/l).</td></tr>
+  </table>
+</main>
+<footer>FishBase Rebuild · data from FishBase and SeaLifeBase via Hugging Face (cboettig/fishbase) · source in Code/scripts/fishbase-rebuild</footer>
+</body>
+</html>

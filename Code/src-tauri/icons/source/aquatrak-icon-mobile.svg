@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f5f86"/>
+      <stop offset="0.55" stop-color="#083a5c"/>
+      <stop offset="1" stop-color="#041b30"/>
+    </linearGradient>
+    <radialGradient id="tileGlow" cx="0.5" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#5fd3f3" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#5fd3f3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#c3ccd4"/>
+      <stop offset="0.5" stop-color="#eef2f5"/>
+      <stop offset="0.75" stop-color="#8a97a3"/>
+      <stop offset="1" stop-color="#d5dce2"/>
+    </linearGradient>
+    <linearGradient id="steelIn" x1="0.85" y1="1" x2="0.15" y2="0">
+      <stop offset="0" stop-color="#f4f7f9"/>
+      <stop offset="0.5" stop-color="#9aa6b1"/>
+      <stop offset="1" stop-color="#5d6a76"/>
+    </linearGradient>
+    <radialGradient id="ruby" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffb3a8"/>
+      <stop offset="0.4" stop-color="#e3313b"/>
+      <stop offset="1" stop-color="#6e0d16"/>
+    </radialGradient>
+    <radialGradient id="sapphire" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#bfefff"/>
+      <stop offset="0.4" stop-color="#1e8fe0"/>
+      <stop offset="1" stop-color="#0a2f66"/>
+    </radialGradient>
+    <clipPath id="glass"><circle cx="512" cy="512" r="260"/></clipPath>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#00111f" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#tile)"/>
+  <rect width="1024" height="1024" fill="url(#tileGlow)"/>
+  <g fill="none" stroke="#9fe9fb" stroke-width="5" opacity="0.55">
+    <circle cx="200" cy="230" r="16"/><circle cx="236" cy="178" r="10"/><circle cx="824" cy="820" r="14"/><circle cx="858" cy="772" r="9"/>
+  </g>
+
+  <circle cx="512" cy="512" r="338" fill="#02101d" opacity="0.45" transform="translate(0,10)"/>
+  <circle cx="512" cy="512" r="334" fill="url(#steel)"/>
+  <circle cx="512" cy="512" r="334" fill="none" stroke="#5c6975" stroke-width="4"/>
+  <circle cx="512" cy="512" r="276" fill="url(#steelIn)"/>
+  <circle cx="512" cy="512" r="262" fill="#33404c"/>
+
+  <g clip-path="url(#glass)">
+    <image href="original-centre.jpg" x="250" y="250" width="524" height="524" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <circle cx="512" cy="512" r="262" fill="none" stroke="#1a2530" stroke-width="6"/>
+
+  <g stroke="#3d4853" stroke-width="3">
+    <circle cx="512" cy="207" r="15" fill="url(#ruby)"/>
+    <circle cx="727.7" cy="296.3" r="15" fill="url(#sapphire)"/>
+    <circle cx="817" cy="512" r="15" fill="url(#ruby)"/>
+    <circle cx="727.7" cy="727.7" r="15" fill="url(#sapphire)"/>
+    <circle cx="512" cy="817" r="15" fill="url(#ruby)"/>
+    <circle cx="296.3" cy="727.7" r="15" fill="url(#sapphire)"/>
+    <circle cx="207" cy="512" r="15" fill="url(#ruby)"/>
+    <circle cx="296.3" cy="296.3" r="15" fill="url(#sapphire)"/>
+  </g>
+</svg>

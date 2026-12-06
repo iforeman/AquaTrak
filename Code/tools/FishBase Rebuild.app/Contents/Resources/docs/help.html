@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FishBase Rebuild help</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="inner">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>FishBase Rebuild: quick help</h1>
+      <p>What to do now, in a minute. The <a href="manual.html" style="color:#fff">manual</a> has the detail.</p>
+      <nav>
+        <a href="infographic.html">Infographic</a>
+        <a href="help.html" aria-current="page">Quick help</a>
+        <a href="manual.html">Manual</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="sticky">
+    <strong>Every time, in this order</strong>
+    Commit or discard the last rebuild, then rebuild, then review, then commit and sync. The app never commits for you.
+    <a href="manual.html#order">The full order of work</a>
+  </div>
+
+  <h2 id="now">What does the status window say?</h2>
+  <table>
+    <tr><th>It says</th><th>Do this</th></tr>
+    <tr><td><strong>Up to date: no rebuild needed.</strong></td><td>Nothing. <em>Rebuild anyway</em> only if a range still looks wrong to you.</td></tr>
+    <tr><td><strong>No FishBase release on this Mac yet</strong></td><td>Press <em>Download and build</em>: the first download (about 40 MB), then the build.</td></tr>
+    <tr><td><strong>A newer release is out</strong></td><td>Press <em>Update to vX.Y</em>, confirm, wait about a minute after the download, then <a href="#review">review</a>.</td></tr>
+    <tr><td><strong>The catalogue has changed</strong></td><td>Species were added or edited: press <em>Rebuild</em> so they get their hardness.</td></tr>
+    <tr><td><strong>The build rules have changed</strong></td><td><code>build-hardness.py</code> was edited: press <em>Rebuild</em> to apply it.</td></tr>
+    <tr><td><strong>Hardness ranges look wrong</strong></td><td>Press <em>Rebuild</em>. If the range check still fails afterwards, the log lists the species; see <a href="manual.html#tests">the manual</a>.</td></tr>
+    <tr><td><strong>Can't check … while offline</strong></td><td>Connect to the internet and open the app again.</td></tr>
+    <tr><td>Built from <strong>unknown</strong></td><td>The hardness file in the repo is missing or damaged. Restore it with <code>git checkout -- Code/src/data/aquadex/hardness.json</code>.</td></tr>
+  </table>
+
+  <h2 id="blocked">“Can't rebuild yet”</h2>
+  <div class="blocking"><strong>The app stops until every line in that alert is fixed.</strong> Fix them, then open the app again.</div>
+  <table>
+    <tr><th>Line</th><th>Fix</th></tr>
+    <tr><td>Not installed yet: …</td><td>Open the app again and press <em>Install</em>. By hand: <code>brew install duckdb node python git</code></td></tr>
+    <tr><td>The last rebuild isn't committed yet</td><td>Commit it: <code>git add Code/src/data/aquadex/hardness.json Code/src/data/aquadex/hardness-list.md &amp;&amp; git commit -m "Hardness data rebuilt" &amp;&amp; ./Support/sync-github.sh</code><br>or discard it: <code>git checkout -- Code/src/data/aquadex/hardness.json Code/src/data/aquadex/hardness-list.md</code></td></tr>
+
+    <tr><td>Hugging Face can't be reached</td><td>Check the connection and try later.</td></tr>
+    <tr><td>Less than 500 MB free</td><td>Free space, or delete an old <code>~/fishbase/vXX.YY</code> folder.</td></tr>
+  </table>
+
+  <h2 id="failed">“Rebuild failed”</h2>
+  <p>Something stopped part-way: usually the connection dropped during the download. Open <code>~/fishbase/rebuild.log</code>, the last lines say what failed. Then:</p>
+  <ul>
+    <li>Delete the half-downloaded release folder (<code>~/fishbase/vXX.YY</code>) and run the app again.</li>
+    <li>If the data files in the repo changed, discard them (command above) before trying again.</li>
+  </ul>
+
+  <h2 id="review">After a rebuild</h2>
+  <ol class="steps">
+    <li><strong>Tests passed?</strong> If not, read <a href="manual.html#tests">When the tests fail</a> first.</li>
+    <li><strong>Look at the changes:</strong> <em>All changes</em> in the result window, or <code>~/fishbase/last-changes.txt</code>. Watch for species losing a <em>fishbase</em> range.</li>
+    <li><strong>Commit and sync</strong> the two data files (and any test you updated).</li>
+    <li><strong>Rebuild or restart AquaTrak</strong> to see the new ranges.</li>
+  </ol>
+
+  <h2 id="setup">Before the status appears</h2>
+  <p>On every launch the app creates <code>~/fishbase</code> if needed, finds the AquaTrak repo (or asks you to choose it once) and offers to install anything missing. Without Homebrew it opens Homebrew's installer in Terminal: let it finish, then open the app again.</p>
+
+  <h2 id="faq">Quick answers</h2>
+  <h3>I added a fish in AquaTrak. Do I run this?</h3>
+  <p>No. Species added in AquaTrak's Aquadex (My species) aren't touched by this app: type their GH and KH into the species form. This app is for the bundled catalogue in the repo.</p>
+  <h3>Does AquaTrak need these files to run?</h3>
+  <p>No. AquaTrak reads only the finished <code>hardness.json</code> in its source.</p>
+  <h3>Will it change my tanks or readings?</h3>
+  <p>No. It only changes the species reference data in the repo.</p>
+  <h3>Can I delete old release folders?</h3>
+  <p>Yes. Keep the one AquaTrak was built from if you want to rebuild from it again.</p>
+  <h3>The guide window came back</h3>
+  <p>The guide changed in a way worth reading again. Read it and press <em>I've read it</em>.</p>
+</main>
+<footer>FishBase Rebuild · quick help · <a href="manual.html">manual</a> · <a href="infographic.html">infographic</a></footer>
+</body>
+</html>

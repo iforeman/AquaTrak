@@ -1,0 +1,23 @@
+# Only Code/ is in the repo. Support/ (docs, plans, research, tooling) and the root agent files stay on this Mac.
+/*
+!/.gitignore
+!/Code/
+
+# Inside Code/
+graphify-out/
+._*
+Thumbs.db
+coverage/
+.vite/
+target/
+Code/src-tauri/gen/schemas/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.doc
+*.docx
+~$*

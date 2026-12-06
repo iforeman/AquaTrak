@@ -1,0 +1,29 @@
+import { describe, it, expect } from "vitest";
+// @ts-ignore - node builtin; no node types in the DOM tsconfig (same as testdb.ts)
+import { readFileSync } from "node:fs";
+const css: string = readFileSync(new URL("../index.css", import.meta.url), "utf8");
+
+const lum = (hex: string) => {
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.replace("#", "").slice(i, i + 2), 16) / 255)
+    .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
+};
+const ratio = (a: string, b: string) => {
+  const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (hi! + 0.05) / (lo! + 0.05);
+};
+const token = (name: string) => {
+  const m = css.match(new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{6})`));
+  if (!m) throw new Error(`token --${name} not found in index.css`);
+  return m[1]!;
+};
+
+describe("AquaTrak palette contrast (rule 3)", () => {
+  const surface = token("neu-surface");
+  it.each(["neu-text", "neu-text-muted", "neu-accent-ink", "neu-ok", "neu-warn", "neu-bad"])(
+    "%s text on surface >= 4.5:1", (t) => expect(ratio(token(t), surface)).toBeGreaterThanOrEqual(4.5));
+  it("white on primary button >= 4.5:1", () =>
+    expect(ratio("#ffffff", token("neu-accent-ink"))).toBeGreaterThanOrEqual(4.5));
+  it("accent (icons, outlines, focus) >= 3:1 non-text", () =>
+    expect(ratio(token("neu-accent"), surface)).toBeGreaterThanOrEqual(3));
+});

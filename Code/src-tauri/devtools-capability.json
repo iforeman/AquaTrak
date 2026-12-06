@@ -1,0 +1,10 @@
+{
+  "identifier": "devtools",
+  "description": "MCP bridge for the dev app; added at runtime only with the devtools feature",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "mcp-bridge:default"
+  ]
+}

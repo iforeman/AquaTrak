@@ -1,0 +1,7083 @@
+{
+"inputs": {
+"catalogue": "a270968a8e293a53",
+"release": "v25.04",
+"rules": "945052a039483731"
+},
+"source": "FishBase / SeaLifeBase v25.04 dH ranges (huggingface.co/datasets/cboettig/fishbase); KH estimated from pH; seawater GH from reef-standard calcium 400-450 and magnesium 1250-1350 mg/l",
+"species": {
+"Acanthicus adonis (L155)": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Adolfo's Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Afra Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"African Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Banded Barb": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Butterfly Barb": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Butterfly Cichlid": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Butterfly Fish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Dwarf Frog": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"African Freshwater Pipefish": {
+"ghMax": 18.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"African Knifefish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"African Leaf Fish": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Moon Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"African Snakehead": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Agassiz's Dwarf Cichlid": {
+"ghMax": 10.0,
+"ghMin": 4.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Akar Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Albino Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Albino Bristlenose Pleco": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Albino Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Albino Pygmy Corydoras": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Albino Senegal Bichir": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Allauad's Haplo": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Altolamprologus compressiceps": {
+"ghMax": 12.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Altum Angelfish": {
+"ghMax": 5.0,
+"ghMin": 1.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Amano Shrimp": {
+"ghMax": 12,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Amazon Leaf Fish": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Amazon Puffer": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Amazon Red Tail Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Amazon Sailfin Catfish": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"American Flagfish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ancistrus sp. (Longfin)": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Apistogramma cacatuoides": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Apple Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Arabian Toothcarp": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Argentine Pearl Killifish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Arrowhead Puffer": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Arulius Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Asian Banjo Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Asian Bumblebee Catfish": {
+"ghMax": 25.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Aspidoras Cory-Cat": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Assassin Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Auratus Cichlid": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Aurora Cichlid": {
+"ghMax": 30.0,
+"ghMin": 12.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Australe Killifish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Australian Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Axelrod's Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Axolotl": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Azureus": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Badis": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Bala Shark": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Balloon Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Balunga Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bamboo Shrimp": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Banded Allotoca": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Banded Archerfish": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Banded Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Banded Darter": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Banded Gourami": {
+"ghMax": 15.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Banded Leporinus": {
+"ghMax": 20.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Banded Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Banded Tiger Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Banjo Catfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Barred Bichir": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Barred Pencilfish": {
+"ghMax": 10.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Barred-tail Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Baryancistrus xanthellus (L018)": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Batik Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bee Shrimp": {
+"ghMax": 6,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 2,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Bengal Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bengal Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Betta (Female)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Betta (Male)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bivittatum Killifish": {
+"ghMax": 6.0,
+"ghMin": 1.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Devil Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Black Devil Stingray": {
+"ghMax": 15.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Ghost Knifefish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Kuhli Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Lancer Catfish": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Moor (fancy)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Neon Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Pacu": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Phantom Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Shark": {
+"ghMax": 15.0,
+"ghMin": 11.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Skirt Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black Toraja Goby": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Black Widow Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Black-finned Goodea": {
+"ghMax": 25.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Blackbar Silverfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blackbelt Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Blackfin Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blackstripe Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blacktop Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blackwing Hatchetfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bladder Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Bleeding Heart Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blind Cave Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blockhead Cichlid": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blood Parrot Cichlid": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Blood Red Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blood-red Jewel Cichlid": {
+"ghMax": 12.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bloodfin Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Acara": {
+"ghMax": 24.0,
+"ghMin": 4.1,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Blue Bolt Shrimp": {
+"ghMax": 6,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 2,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Blue Borneo Crab": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Blue Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Danio": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Diamond Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Blue Dolphin Cichlid": {
+"ghMax": 18.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Blue Dream Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Blue Eye Lemon Bristlenose Pleco": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Blue Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Jelly Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Blue Johanni Cichlid": {
+"ghMax": 16.5,
+"ghMin": 8.5,
+"ghSource": "genus",
+"khMax": 16,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Blue Line Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Neon Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Blue Phantom Pleco (L128)": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Polar Parrot Cichlid": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Blue Ram": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Blue Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue Tiger Shrimp": {
+"ghMax": 6,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 2,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Blue Velvet Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Blue Whale Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Blue-eyed Tropheus": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Blue-spotted Rainbowfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bluefin Notho": {
+"ghMax": 6.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Bluegill Sunfish": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Blunt-jawed Elephantnose": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Boeseman's Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Boesemani Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Bolivian Ram": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Bolt Catfish": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bonita Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Borelli's Dwarf Cichlid": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bornean Leaf Fish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Borneo Glass Catfish": {
+"ghMax": 16.0,
+"ghMin": 7.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Borneo Gold Line HalfBeak": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Borneo Hillstream Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bottlenose Catfish": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Brevis Shell Dweller": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Brilliant Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bristlenose Pleco": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Brittan's Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bronze Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Brook Stickleback": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Brown Ghost Knifefish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Brown Julie": {
+"ghMax": 14.0,
+"ghMin": 8.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Brown-Point Shield Skin": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bucktooth Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Buenos Aires Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Bulldog Goodeid": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Bumblebee Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Bumblebee Goby": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Bumblebee Platy": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Burmese Badis": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Burmese Rosy Loach": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Butterfly Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Butterfly Splitfin": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Butterfly Tail Goldfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Calvus Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Cambodian Log Sucker": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Canara Pearlspot": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Cardinal Shrimp": {
+"ghMax": 6,
+"ghMin": 3,
+"ghSource": "keeping guide",
+"khMax": 4,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Cardinal Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cardinal Toothcarp": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Cascajal Toothcarp": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Cascarudo": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Cauca Molly": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Celebes Halfbeak": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Celebes Rainbow": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Celestial Pearl Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Ceros Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chapultepec Splitfin": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Checkerboard Cichlid": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Checkered Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cherry Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cherry Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Chili Rasbora": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chili Red Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chinese Algae Eater": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Chipokee Cichlid": {
+"ghMax": 18.0,
+"ghMin": 7.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Chocolate Cichlid": {
+"ghMax": 20.0,
+"ghMin": 0.3,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chocolate Frogmouth Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chocolate Gourami": {
+"ghMax": 6.0,
+"ghMin": 3.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Chukai Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Climbing Perch": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Clown Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Clown Killifish": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Clown Knifefish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Clown Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Clown Pleco": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Clown Pleco (L104)": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Clown Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cobalt Blue Cichlid": {
+"ghMax": 30.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Cobalt Blue Discus": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cobalt Blue Goby": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Cockatoo Cichlid": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Colombian Red and Blue Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Colombian Shark Catfish": {
+"ghMax": 30.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Colombian Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Comet Goldfish (single-tail)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Common Goldfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Common Goldfish (single-tail)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Common Hatchetfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Common Otocinclus": {
+"ghMax": 18.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Common Pleco": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Common Syno": {
+"ghMax": 15.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Congo Pufferfish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Congo Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Convict Cichlid": {
+"ghMax": 20.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Copadichromis borleyi": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Coral Red Pencilfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Crescent Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Croaking Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Crocodile Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Crowntail Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Crystal Red Shrimp": {
+"ghMax": 6,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 2,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Cuban Limia": {
+"ghMax": 30.0,
+"ghMin": 25.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Cuckoo Squeaker": {
+"ghMax": 35.0,
+"ghMin": 15.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Cupid Cichlid": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Cyphotilapia gibberosa": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Cyrtocara moorii": {
+"ghMax": 18.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Daisy's Ricefish": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Dalmatian Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Dawn Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Decorated Squeaker": {
+"ghMax": 25.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Delicate Blue-eye": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Delta Tail Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Demasoni Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Denison Barb": {
+"ghMax": 25.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Diamond Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dirty Bandit Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Discus": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Disk Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Doctor Fish": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Double Tail Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dove Snail": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard",
+"khMax": 12,
+"khMin": 7,
+"khSource": "reef standard"
+},
+"Drab Sole": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Duboulay's Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Duboulayi's Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Duckbill Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dumbo Ear Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dusky Nerite Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Dwarf Botia": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Dwarf Bumblebee Catfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Chain Loach": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Dwarf Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Flag Cichlid": {
+"ghMax": 20.0,
+"ghMin": 1.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Mbuna": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Dwarf Neon Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Dwarf Pencilfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Pufferfish": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Dwarf Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Dwarf Snakehead": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Eartheater Cichlid": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Eastern Mosquitofish": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Eastern Rainbowfish": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ehrhardt's Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Electric Blue Crayfish": {
+"ghMax": 20,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 4,
+"khSource": "keeping guide"
+},
+"Electric Blue Hap": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Electric Blue Ram": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Electric Yellow Cichlid": {
+"ghMax": 20.0,
+"ghMin": 8.5,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Elegant Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Ellioti Cichlid": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ember Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Emerald Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Emerald Catfish": {
+"ghMax": 30.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Emerald Dwarf Rasbora": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Emperor Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Empire Gudgeon": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Endler's Livebearer": {
+"ghMax": 25.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Epiplatys dageti": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Espei Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Eureka Red Peacock": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"European Bitterling": {
+"ghMax": 9.0,
+"ghMin": 6.0,
+"ghSource": "genus",
+"khMax": 9,
+"khMin": 2,
+"khSource": "estimate"
+},
+"European Minnow": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"European Perch": {
+"ghMax": 12.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Evelyn's Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Even-Spotted Squeaker": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Exclamation Point Rasbora": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Eyespot Rasbora": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fahaka Puffer": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Fairy Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"False Network Catfish": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fantail Goldfish (fancy)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Fathead Minnow": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Featherfin Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Featherfin Squeaker": {
+"ghMax": 19.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Festae Cichlid": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Festivum Cichlid": {
+"ghMax": 6.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Figure Eight Puffer": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Filament Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fire Ant Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fire Crab": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Firemouth Cichlid": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Five-banded Barb": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flag Cichlid": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flag Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flagtail Catfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flagtail Characin": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flame Tetra": {
+"ghMax": 25.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Flameback Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Flash Pleco (L204)": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Flowerhorn Cichlid": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Flying Fox": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 8,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Forest Halfbeak": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Forest Snakehead": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Fork-tailed Loach": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Forktail Blue-eye": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fourspotted Toothcarp": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Freshwater Blenny": {
+"ghMax": 12.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Freshwater Fiddler Crab": {
+"ghMax": 20,
+"ghMin": 10,
+"ghSource": "keeping guide",
+"khMax": 15,
+"khMin": 8,
+"khSource": "keeping guide"
+},
+"Freshwater Needlefish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Freshwater Pipefish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Freshwater Sole": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Frontosa Cichlid": {
+"ghMax": 12.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Fuelleborn's Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Fundulopanchax sjoestedti": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Fusco Hap": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Galaxy Koi Halfmoon Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Galaxy Medaka Ricefish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Galaxy Pleco (L240)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Galaxy Rasbora": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gangetic Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gardneri Killifish": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 8,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Garnet Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gastromyzon punctulatus": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"German Blue Ram": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Ghost Koi": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ghost Shrimp": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Giant Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Giant Brochis": {
+"ghMax": 30.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Giant Colombian Ramshorn": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Giant Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Giant Freshwater Prawn": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Giant Gourami": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Giant Pikehead": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gill's Molly": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gilt Darter": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Girardinus metallicus": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Glass Bloodfin Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Glass Catfish": {
+"ghMax": 19.5,
+"ghMin": 7.5,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Glass Knifefish": {
+"ghMax": 15.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"GloFish Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Glowlight Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Glowlight Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Glowlight Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gold Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gold Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gold Laser Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gold Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Gold Nugget Pleco": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gold Rabbit Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Gold Saum": {
+"ghMax": 24.0,
+"ghMin": 4.1,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gold Severum": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gold White Cloud Mountain Minnow": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Crossback Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Dwarf Sucker": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Golden Julie": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Golden Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Golden Pencilfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Puffer": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Golden Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Golden Toppminnow": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Goldeneye Cichlid": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Great Pond Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Great Ramshorn": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Green Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Green Chromide": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Green Fire Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Green Jade Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Green Neon Tetra": {
+"ghMax": 7.0,
+"ghMin": 3.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Green Phantom Pleco (L200)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Green Spotted Puffer": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Green Swordtail": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Green Terror Cichlid": {
+"ghMax": 24.0,
+"ghMin": 4.1,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Green Tiger Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Guapore Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Guenther's Mouthbrooder": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Gulare Killifish": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 8,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Gulper Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Guppy": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Habrosus Cory (Dwarf Cory)": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hairy Puffer": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Half-banded Spiny Eel": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Halfmoon Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Harlequin Lancer Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Harlequin Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Head-and-taillight Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Heckel Discus": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hengel's Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"High Back Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hillstream Loach (Butterfly)": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Himalayan Rabbit Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Hingemouth": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Hippo Point Salmon": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Hockeystick Pencilfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hognosed Brochis": {
+"ghMax": 30.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Honey Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Horn Nerite Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Horseface Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hujeta Gar": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Humpback Puffer": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Hypancistrus zebra (L046)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Hypostomus plecostomus": {
+"ghMax": 21.5,
+"ghMin": 5.2,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Imbellis Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Indian Glassy Fish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Indonesian Leaffish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Indonesian Tigerfish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Inpaichthys kerri": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Jack Dempsey Cichlid": {
+"ghMax": 20.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Jaguar Catfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Jaguar Cichlid": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"January Tetra": {
+"ghMax": 15.0,
+"ghMin": 6.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Japanese Rice Fish (Medaka)": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Japanese Trapdoor Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Jardinii Arowana": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Java Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Javanese Ricefish": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Jellybean Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Jewel Cichlid": {
+"ghMax": 16.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 16,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Johanni Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Julii Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Kaligono": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Kenyi Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Keyhole Cichlid": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Kissing Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Kissing Prochilodus": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Knife Livebearer": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Knight Goby": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Koi": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Koi Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Koi Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Kribensis": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Kuhli Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Labidochromis caeruleus": {
+"ghMax": 20.0,
+"ghMin": 8.5,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Lake Kurumoi Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Lake Kutubu Rainbowfish": {
+"ghMax": 12.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Lake Malawi Syno": {
+"ghMax": 30.0,
+"ghMin": 20.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Lake Tebera Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Lake Wanam Rainbowfish": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Lambchop Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Largescale Four-eyed Fish": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Least Killifish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Lemon Cichlid": {
+"ghMax": 15.0,
+"ghMin": 12.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Lemon Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Leopard Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Leopard Bush Fish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Leopard Bushfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Leopard Goodeid": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Leopard Sailfin Pleco": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Lesser Spiny Eel": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Licorice Gourami": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Liposarcus multiradiatus": {
+"ghMax": 20.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Livingston's Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Loach Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Long Finned Super Red Bristlenose Pleco": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Long Nosed Arched Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Long-fin Cherry Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Long-fin Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Loreto Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Lyretail Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Madagascar Rainbowfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mahachai Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Malabar Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Malawi Barracuda": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Malawi Eyebiter": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Malay Combtail Gourami": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Malayan Leaf Fish": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Malaysian Trumpet Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Marble Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Marbled Goby": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Marbled Hatchetfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Marbled Headstander": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Marbled Limpet Nerite": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Martha Hatchetfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mascara Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Masked Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Masked Julie": {
+"ghMax": 14.0,
+"ghMin": 8.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Matano Crab": {
+"ghMax": 8,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 6,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Mayan Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Medaka": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Melanochromis auratus": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Melanzona Guppy": {
+"ghMax": 10.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Melon Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Merry Widow Livebearer": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Mexican Dwarf Crayfish (Orange)": {
+"ghMax": 18,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Micropoecilia picta": {
+"ghMax": 40.0,
+"ghMin": 20.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Midas Cichlid": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Midnight Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Moonlight Gourami": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mosaic Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mosquito Rasbora": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mudskipper": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Murray River Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Myanmar Loach": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Myers Hatchetfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Mystery Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Nain Dwarf Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Neocaridina Colony": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Neolamprologus brichardi": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Neolamprologus leleupi": {
+"ghMax": 15.0,
+"ghMin": 12.0,
+"ghSource": "fishbase",
+"khMax": 15,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Neolamprologus multifasciatus": {
+"ghMax": 25.0,
+"ghMin": 15.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Neon Blue Rasbora": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Neon Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Neon Tetra": {
+"ghMax": 2.0,
+"ghMin": 1.0,
+"ghSource": "fishbase",
+"khMax": 2,
+"khMin": 0,
+"khSource": "estimate"
+},
+"New Guinea Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Nicaragua Cichlid": {
+"ghMax": 20.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Niger Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Norman's Lampeye": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Northern Studfish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Nothobranchius guentheri": {
+"ghMax": 10.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Nothobranchius rachovii": {
+"ghMax": 6.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"OB Peacock Cichlid": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Ocellated Snakehead": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Odessa Barb": {
+"ghMax": 15.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Oil Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Olive Nerite Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"One-lined Pencilfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Opaline Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Oranda (fancy)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Orange Chromide": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Orange Hatchet Danio": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Orange Neocaridina": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Orange Venezuelan Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Orangethroat Darter": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Oriental Weather Loach (Dojo Loach)": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Orinoco Angel Pleco (L201)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Ornate Bichir": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ornate Pimelodus": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ornate Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Oryzias woworae": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Oscar": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pacific Blue-eye": {
+"ghMax": 15.0,
+"ghMin": 12.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pagoda Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Pakistani Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pale Usisya Aulonocara": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Panaque nigrolineatus": {
+"ghMax": 15.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Panda Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Panda Dwarf Cichlid": {
+"ghMax": 10.0,
+"ghMin": 4.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Panda Garra": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Panda Guppy": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Panther Crab": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Paradise Fish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Paradise Threadfin": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Paraguay Eartheater": {
+"ghMax": 10.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Parkinson's Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pastaza Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pea Puffer": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Peacock Gudgeon": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Peacock Spiny Eel": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pearl Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pearl Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pearl Of Likoma": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Pearlscale Cichlid": {
+"ghMax": 10.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Peckoltia vittata": {
+"ghMax": 20.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Penguin Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pentazona Barb": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Peppered Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Peppermint Pleco (L030)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Peru Altum Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Peter's Elephantnose": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Phoenix Rasbora": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pictus Catfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pigeon Blood Discus": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pike Topminnow": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pink Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pink-tail Chalceus": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pinstripe Damba Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Pitbull Pleco": {
+"ghMax": 17.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Plakat Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Platinum Polar Parrot Cichlid": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Polka Dot Syno": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Polka-Dot Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pom Pom Crab": {
+"ghMax": 15,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Pompom Goldfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Port Acara": {
+"ghMax": 10.0,
+"ghMin": 3.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pseudacanthicus sp. (L025)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pseudepiplatys annulatus": {
+"ghMax": 12,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pterygoplichthys gibbiceps": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Pugnax Betta": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pumpkin Nerite Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Pumpkinseed Sunfish": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Purple Spotted Gudgeon": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Purple Vampire Crab": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Pygmy Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pygmy Driftwood Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pygmy Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Pygmy Hatchetfish": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Queen Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rainbow Characodon": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Rainbow Cichlid": {
+"ghMax": 20.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Rainbow Darter": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rainbow Shark": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rainbow Shiner": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rainbow Shiner Male": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rainbow Stiphodon": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Raja Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Ranchu (fancy)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Red Apple Crab": {
+"ghMax": 15,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Red Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Beckford Pencilfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Devil Cichlid": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Empress Cichlid": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Red Eye Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Fin Hap": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Red Phantom Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Racer Nerite Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Red Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Red Shiner": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Snakehead": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Tail Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Tail Barracuda": {
+"ghMax": 18.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Red Tail Golden Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Turquoise Discus": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red Wolf Fish": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Red Zebra Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Red-bellied Piranha": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Red-seam Killifish": {
+"ghMax": 10.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red-striped Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red-tail Dwarf Puffer": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red-tailed Black Shark": {
+"ghMax": 10.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red-tailed Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Red-tailed Splitfin": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Red-tailed Squirrel Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Redfin Tiger Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Redhead Cichlid": {
+"ghMax": 20.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Redhead Tapajos": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Redhook": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Redline Torpedo Barb": {
+"ghMax": 25.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Redtail Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Riceland Prawn": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Rili Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Ripsaw Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Roman Nose Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rope Fish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Ropefish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rosetail Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rosy Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rosy Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Royal Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rubber Eel": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Rubberlip Pleco": {
+"ghMax": 25,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rummy-nose Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Running River Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Rusty Cichlid": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Ryukin (fancy)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Saddle-back Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sailfin Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sailfin Molly": {
+"ghMax": 25.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Sajica Cichlid": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Salt And Pepper Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Salvin's Cichlid": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Saratoga Arowana": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Sardine Cichlid": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Saulosi Mbuna": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Scarlet Badis": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Scarlet Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Schwartz's Catfish": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Schwartz's Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sciaenochromis fryeri": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Scissortail Rasbora": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Seminole Ramshorn": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Serpae Tetra": {
+"ghMax": 25.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Severum": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Sewellia lineolata": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Shadow Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Shadow Panda Shrimp": {
+"ghMax": 6,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 2,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Sheepshead Minnow": {
+"ghMax": 19.0,
+"ghMin": 13.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Shell-dwelling cichlid": {
+"ghMax": 25.0,
+"ghMin": 15.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Shortfin Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Shubunkin (single-tail)": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Siamese Algae Eater": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Silver Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Silver Dollar": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Silver Hatchet": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Silver Shark": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Silvertip Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sixray Cory": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Skunk Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Slender Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Snakeskin Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Snakeskin Gourami": {
+"ghMax": 3.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Snowball Pleco (L102)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Snowball Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Southern Platy": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Southern Redbelly Dace": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spanner Barb": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sparkling Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spilo": {
+"ghMax": 20.0,
+"ghMin": 0.3,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Splash Tetra": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spot-tail Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotscale Barb": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Blue-eye": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Danio": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Headstander": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Spotted Hoplo": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Pimelodus": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Spotted Raphael Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Spotted Severum": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Spotted Skiffia": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Steel Blue Killifish": {
+"ghMax": 8.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 8,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Stendker Discus": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Sterba's Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Stinging Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Stone Loach": {
+"ghMax": 15.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Striatum Killifish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Striped Glass Catfish": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Striped Goodeid": {
+"ghMax": 25.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Striped Headstander": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Striped Panchax": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Striped Raphael Catfish": {
+"ghMax": 19.5,
+"ghMin": 3.5,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sturgeon Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sulawesi Shrimp": {
+"ghMax": 6,
+"ghMin": 3,
+"ghSource": "keeping guide",
+"khMax": 4,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Sun Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sunset Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sunshine Peacock Cichlid": {
+"ghMax": 30.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Sunshine Pleco (L014)": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Super Red Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Sychr's Catfish": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Synodontis lucipinnis": {
+"ghMax": 19.5,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Synodontis petricola": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Synspilum Cichlid": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Tailspot Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tanganyika Crab": {
+"ghMax": 20,
+"ghMin": 10,
+"ghSource": "keeping guide",
+"khMax": 18,
+"khMin": 10,
+"khSource": "keeping guide"
+},
+"Tanganyika Killifish": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Tangerine Tiger Shrimp": {
+"ghMax": 8,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 4,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Telescope Goldfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tequila Splitfin": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Texas Cichlid": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Thai Micro Crab": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Thick-lipped Gourami": {
+"ghMax": 10.0,
+"ghMin": 4.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Threadfin Acara": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Threadfin Rainbowfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Three Spot Gourami": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Three-Stripe Dwarf Cichlid": {
+"ghMax": 5.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 5,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Three-lined Pencilfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Three-stripe Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Three-striped African Catfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Threestripe Cory": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tiger Barb": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tiger Hillstream Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tiger Pacu": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Tiger Shrimp": {
+"ghMax": 8,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 4,
+"khMin": 0,
+"khSource": "keeping guide"
+},
+"Tinfoil Barb": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Tire Track Eel": {
+"ghMax": 30.0,
+"ghMin": 7.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Toba Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Triangle Rabbit Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Trimac Cichlid": {
+"ghMax": 10.0,
+"ghMin": 3.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Tropheus duboisi": {
+"ghMax": 12.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Tropheus moorii": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Trout Goodeid": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Turquoise Rainbowfish": {
+"ghMax": 12.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Turret Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Twig Catfish": {
+"ghMax": 8.0,
+"ghMin": 3.0,
+"ghSource": "fishbase",
+"khMax": 8,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Two-Stripe Dwarf Cichlid": {
+"ghMax": 6.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Two-spot Barb": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Uaru Cichlid": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Umbrella Cichlid": {
+"ghMax": 8,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Upside-down Catfish": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Vaillant's Chocolate Gourami": {
+"ghMax": 6.0,
+"ghMin": 3.0,
+"ghSource": "genus",
+"khMax": 3,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Vampire Shrimp": {
+"ghMax": 15,
+"ghMin": 6,
+"ghSource": "keeping guide",
+"khMax": 10,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"Vampire Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Variable Platy": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Veil Angelfish": {
+"ghMax": 13.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Veiltail Betta": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Venustus Cichlid": {
+"ghMax": 18.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Vietnamese Cardinal Minnow": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Vietnamese Multi-banded Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Violet Goby": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Volcano Rasbora": {
+"ghMax": 15.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Vulture Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Wakin Goldfish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Walking Catfish": {
+"ghMax": 28.0,
+"ghMin": 15.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Wandering Snail": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Weather Loach": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"West African Bichir": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Western Mosquitofish": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Western Rainbowfish": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Whiptail Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"White Cloud Mountain Minnow": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"White Molly": {
+"ghMax": 30.0,
+"ghMin": 11.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 2,
+"khSource": "estimate"
+},
+"White Skirt Tetra": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"White Spotted Rabbit Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"White Wizard Snail": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 3,
+"khSource": "keeping guide"
+},
+"White-Spotted Cichlid": {
+"ghMax": 12.0,
+"ghMin": 10.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Wolf Cichlid": {
+"ghMax": 17.5,
+"ghMin": 9.5,
+"ghSource": "genus",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Wrestling Halfbeak": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"X-ray Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Xenotaenia resolanae": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Xenotoca eiseni": {
+"ghMax": 19.0,
+"ghMin": 9.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"Xingu Cory": {
+"ghMax": 25.0,
+"ghMin": 2.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Yellow Kribensis": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Yellow Neocaridina": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Yellow Neocaridina Shrimp": {
+"ghMax": 12,
+"ghMin": 4,
+"ghSource": "keeping guide",
+"khMax": 8,
+"khMin": 2,
+"khSource": "keeping guide"
+},
+"Yellow Phantom Tetra": {
+"ghMax": 20.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 6,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Yellow Tail Arowana": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Yellow-tail Acei": {
+"ghMax": 20.0,
+"ghMin": 10.0,
+"ghSource": "genus",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Yellow-tailed Congo Tetra": {
+"ghMax": 18,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Yoyo Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "genus",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Zebra Acara": {
+"ghMax": 24.0,
+"ghMin": 4.1,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Zebra Danio": {
+"ghMax": 19.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Zebra Dwarf Sucker": {
+"ghMax": 19.0,
+"ghMin": 2.0,
+"ghSource": "genus",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Zebra Loach": {
+"ghMax": 12.0,
+"ghMin": 5.0,
+"ghSource": "fishbase",
+"khMax": 12,
+"khMin": 0,
+"khSource": "estimate"
+},
+"Zebra Nerite": {
+"ghMax": 18,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 5,
+"khSource": "keeping guide"
+},
+"Zebra Obliquidens": {
+"ghMax": 25,
+"ghMin": 10,
+"ghSource": "estimate",
+"khMax": 18,
+"khMin": 8,
+"khSource": "estimate"
+},
+"Zebra Pleco": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Zebra Shovelnose": {
+"ghMax": 18,
+"ghMin": 4,
+"ghSource": "estimate",
+"khMax": 10,
+"khMin": 2,
+"khSource": "estimate"
+},
+"Zorro Catfish": {
+"ghMax": 25,
+"ghMin": 1,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 0,
+"khSource": "estimate"
+},
+"aquadex:acanthopleura-vaillantii": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:alpheus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:alpheus-djiddensis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:alpheus-randalli": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:archaster-typicus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:asterina-cepheus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:asthenosoma-varium": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:astraea": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:astropyga-magnifica": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:astropyga-radiata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:bartholomea-annulata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:bispira-brunnea": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:bohadschia-argus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:bohadschia-graeffei": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:calappa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:calcinus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:calcinus-elegans": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cambarellus-patzcuarensis": {
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"aquadex:camposcia-retusa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cerianthus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:clavelina": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard",
+"khMax": 12,
+"khMin": 7,
+"khSource": "reef standard"
+},
+"aquadex:clibanarius-tricolor": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cryptodendrum-adhaesivum": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cyphoma-gibbosum": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cypraea": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:cypraea-tigris": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:dardanus-gemmatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:dardanus-megistos": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:dardanus-pedunculatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:diadema-setosum": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:didemnum-molle": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:echinometra-lucunter": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:echinometra-viridis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:echinothrix-calamaris": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:echinothrix-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:enoplometopus-daumi": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:enoplometopus-debelius": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:enoplometopus-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:enoplometopus-voigtmanni": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:entacmaea-quadricolor": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:fromia-indica": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:fromia-monilis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:fromia-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:glossodoris-atromarginata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard",
+"khMax": 12,
+"khMin": 7,
+"khSource": "reef standard"
+},
+"aquadex:haliclona-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:halocaridina-rubra": {
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"aquadex:heteractis-aurora": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:heteractis-crispa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:heteractis-magnifica": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:heteractis-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:heterocentrotus-mammillatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:hippopus-hippopus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:holothuria-atra": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:hymenocera-elegans": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:hymenocera-picta": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lima-scabra": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:linckia-laevigata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:linckia-multiflora": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lopha-folium": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lybia-tessellata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lysmata-amboinensis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lysmata-californica": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lysmata-debelius": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lysmata-rathbunae": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:lysmata-wurdemanni": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:macrodactyla-doreensis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:mespilla-globulus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:mithraculus-sculptus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:nassarius-reticulatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:nautilus-pompilius": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:neopetrolisthes-maculatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:ophiarachna-incrassata": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:ophiothrix-fragilis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:ophiothrix-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:ovula-ovum": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:pachycerianthus-spp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:palinurellus-wieneckii": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:pentaceraster-cf-cumingi": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:periclimenes-brevicarpalis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:periclimenes-pedersoni": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:periclimenes-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:perisesarma-bidens": {
+"khMax": 12,
+"khMin": 8,
+"khSource": "estimate"
+},
+"aquadex:polycarpa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard",
+"khMax": 12,
+"khMin": 7,
+"khSource": "reef standard"
+},
+"aquadex:procambarus-clarkii": {
+"khMax": 6,
+"khMin": 4,
+"khSource": "estimate"
+},
+"aquadex:procambarus-sp": {
+"ghMax": 20,
+"ghMin": 8,
+"ghSource": "keeping guide",
+"khMax": 12,
+"khMin": 4,
+"khSource": "keeping guide"
+},
+"aquadex:protoreaster-lincki": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:protoreaster-nodosus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:pseudocolochirus-violaceus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:rhynchocinetes-durbanensis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:rhynchocinetes-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:sabellastarte-magnifica": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:sesarma-mederi": {
+"ghMax": 25,
+"ghMin": 8,
+"ghSource": "estimate",
+"khMax": 14,
+"khMin": 4,
+"khSource": "estimate"
+},
+"aquadex:spondylus-varius": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:stenopus-hispidus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:stenopus-scutellatus": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:stichodactyla-haddoni": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:stichodactyla-mertensii": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:stomatella": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:thor-amboinensis": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:tridacna-crocea": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:tridacna-derasa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:tridacna-maxima": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:tripneustes-gratilla": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:turbo-fluctuosa": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+},
+"aquadex:uca-pugnax": {
+"khMax": 14,
+"khMin": 8,
+"khSource": "estimate"
+},
+"aquadex:urocaridella-sp": {
+"ghMax": 375,
+"ghMin": 345,
+"ghSource": "reef standard"
+}
+}
+}

@@ -1,0 +1,4393 @@
+[
+  {
+    "slug": "stomatella",
+    "commonName": "Abalone",
+    "scientificName": "Stomatella",
+    "family": "Trochidae",
+    "order": "Trochida",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Abalone",
+      "Limpet snail",
+      "Horse-ear",
+      "Stomatelle"
+    ]
+  },
+  {
+    "slug": "acanthopleura-vaillantii",
+    "commonName": "Acanthopleura vaillantii",
+    "scientificName": "Acanthopleura vaillantii",
+    "family": "Chitonidae",
+    "order": "Chitonida",
+    "className": "Polyplacophora",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 6,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Very easy\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Acanthopleura vaillantii",
+      "Chiton de Vaillant"
+    ]
+  },
+  {
+    "slug": "cryptodendrum-adhaesivum",
+    "commonName": "Adhaesive sea anemone",
+    "scientificName": "Cryptodendrum adhaesivum",
+    "family": "Thalassianthidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Acclimatisation: Median\n- Water flow: Intense",
+      "habitat": "It lives on shallow reefs where light is strong enough to support the algae in its tissues, with the foot wedged into rock or rubble. The oral disc lies spread flat against the surrounding surface.",
+      "identification": "The oral disc is broad and flattened, densely covered in very short tentacles that give it a carpet-like surface and a distinctly adhesive feel, the source of both its common names.",
+      "notes": "Lives in symbiosis with Amphiprion bicinctus, A. clarkii and A. xanthurus.\nHarmful to fish and corals. Venomous to people."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Adhaesive sea anemone",
+      "Pizza anemone",
+      "Anémone adhésive"
+    ]
+  },
+  {
+    "slug": "periclimenes-brevicarpalis",
+    "commonName": "Anemone shrimp",
+    "scientificName": "Ancylocaris brevicarpalis",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard",
+      "notes": "A shrimp living in symbiosis with the anemone Cryptodendrum adhaesivum."
+    },
+    "synonyms": [
+      "Periclimenes brevicarpalis"
+    ],
+    "otherNames": [
+      "Anemone shrimp",
+      "Crevette anémone à taches blanches"
+    ]
+  },
+  {
+    "slug": "periclimenes-pedersoni",
+    "commonName": "Anemone shrimp",
+    "scientificName": "Ancylomenes pedersoni",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other cleaner shrimp, it feeds on parasites and dead tissue picked from fish, as well as scavenged food.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard",
+      "habitat": "It lives on Caribbean reefs, often around Bermuda, typically in close association with a host sea anemone at depths of 1 to 15 metres.",
+      "notes": "Lives in symbiosis with the anemones Bartholomea annulata, Condylactis gigantea, Heteractis lucida and Lebrunia danae.",
+      "tank_compatibility": "This reef shrimp lives close to a host anemone, leaving its shelter to remove parasites from visiting fish. A suitable anemone host is beneficial in the aquarium, although the shrimp can survive without one."
+    },
+    "synonyms": [
+      "Periclimenes pedersoni"
+    ],
+    "otherNames": [
+      "Anemone shrimp",
+      "Crevette de Pederson"
+    ]
+  },
+  {
+    "slug": "periclimenes-sp",
+    "commonName": "Anemone shrimp",
+    "scientificName": "Periclimenes sp.",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Many species in this family clean parasites from fish and scavenge leftover food.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard",
+      "habitat": "As with other Hippolytidae shrimp, it typically shelters among the tentacles of a host sea anemone on reef habitat.",
+      "identification": "Many species in this family show the sharply bent, 'broken-back' body shape that gives the group one of its common names."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Anemone shrimp",
+      "Crevette nettoyeuse",
+      "Crevette associée"
+    ]
+  },
+  {
+    "slug": "asterina-cepheus",
+    "commonName": "Asterina",
+    "scientificName": "Aquilonastra cepheus",
+    "family": "Asterinidae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 2.5,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No",
+      "notes": "Some of them eat corals. Can be used as food for Hymenocera shrimp."
+    },
+    "synonyms": [
+      "Asterina cepheus"
+    ],
+    "otherNames": [
+      "Asterina",
+      "Astérine"
+    ]
+  },
+  {
+    "slug": "echinothrix-calamaris",
+    "commonName": "Banded sea urchin",
+    "scientificName": "Echinothrix calamaris",
+    "family": "Diadematidae",
+    "order": "Diadematoida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It spawns into open water and is not reared in home aquaria.",
+      "diet": "Grazes algae and organic growth.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives around reef and rubble ground, retreating into crevices during the day. Aquaria should give it open rock and sand with stable tropical marine conditions.",
+      "identification": "An urchin bearing two spine types, with the longer spines conspicuously banded.",
+      "notes": "It may attack sponges, soft corals and stony corals. One urchin per 190 litres."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Banded sea urchin",
+      "Oursin diadème crayon"
+    ]
+  },
+  {
+    "slug": "echinothrix-sp",
+    "commonName": "Banded sea urchin",
+    "scientificName": "Echinothrix sp.",
+    "family": "Diadematidae",
+    "order": "Diadematoida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "It may attack sponges, soft corals and stony corals. One urchin per 190 litres."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Banded sea urchin",
+      "Oursin diadème crayon"
+    ]
+  },
+  {
+    "slug": "heteractis-aurora",
+    "commonName": "Beaded anemone",
+    "scientificName": "Heteractis aurora",
+    "family": "Heteractidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "aggressive",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on fish & invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: No\n- Acclimatisation: Median\n- Aggressiveness: High\n- Water flow: Low",
+      "notes": "Compatible with some clownfish: Amphiprion akindynos, Amphiprion allardi, Amphiprion bicinctus, Amphiprion chrysogaster, Amphiprion chrysopterus, Amphiprion clarkii, Amphiprion melanopus, Amphiprion tricinctus, Dascyllus trimaculatus."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Beaded anemone",
+      "Sand anemone",
+      "Anémone de sable"
+    ]
+  },
+  {
+    "slug": "neocaridina-davidi-black-rose",
+    "commonName": "Black Rose Shrimp",
+    "scientificName": "Neocaridina davidi Black Rose",
+    "family": "Atyidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 6,
+    "phMax": 8,
+    "tempMinC": 18,
+    "tempMaxC": 29,
+    "ghMin": 4,
+    "ghMax": 8,
+    "khMin": 3,
+    "khMax": 15,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": 8,
+    "texts": {
+      "behaviour": "- Jet-black selectively bred line\n- Prolific breeder\n- Constant grazer",
+      "breeding": "Breeds easily and prolifically. Females carry their eggs for about 28–30 days, fanning them to keep them oxygenated. The young hatch as miniature adults and eat powdered food before moving on to biofilm. Keep both sexes, stable water and enough calcium for healthy moults.\n\nGestation ~28–30 days; prolific; young are miniature adults.",
+      "diet": "Biofilm and algae; dried foods and blanched vegetables",
+      "habitat": "A line-bred form with no wild habitat, developed from the Chocolate Shrimp. Its wild ancestor lives in Southeast Asian ponds and streams with dense plants and rocky bottoms that offer grazing and hiding places.",
+      "identification": "Uniform deep-ebony body and legs in high grades.",
+      "sexing": "Once mature, females are darker and larger with a rounded underside. Males keep a straight belly line, while females show the curved abdomen typical of shrimp carrying eggs.\n**Male** — Straight underbelly; smaller, lighter\n**Female** — Darker, larger, rounded underbelly",
+      "tank_compatibility": "**Good with** — Dwarf corydoras; Rasboras; Otocinclus; Dwarf gouramis\n\n**Avoid** — Aggressive or predatory fish",
+      "tank_setup": "- Sponge filter\n- No copper fertilisers\n- Calcium for moulting"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Black Rose Shrimp",
+      "Black Shrimp",
+      "Black Neocaridina"
+    ]
+  },
+  {
+    "slug": "holothuria-atra",
+    "commonName": "Black sea cucumber",
+    "scientificName": "Holothuria atra",
+    "family": "Holothuriidae",
+    "order": "Holothuriida",
+    "className": "Holothuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It reproduces by broadcast spawning and is not reared in home aquaria.",
+      "diet": "Ingests sand and digests the organic matter it contains.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: Yes\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "It lives on shallow sandy bottoms and reef flats, moving slowly over the substrate. Aquaria need a deep, established sand bed and guarded pump intakes.",
+      "identification": "A dark-bodied sea cucumber, often with sand adhering to the skin.",
+      "notes": "Toxic or dangerous to fish. If it is drawn into a pump intake it can release a toxin that is dangerous to fish.\nAllow 10 cm per 100 litres of water.\nPropagation: by splitting in two.",
+      "tank_compatibility": "A slow sand-processing sea cucumber from shallow sandy bottoms, it needs a large, mature sand bed. Keep it clear of pump intakes that could damage its body."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Black sea cucumber",
+      "Concombre de mer"
+    ]
+  },
+  {
+    "slug": "clibanarius-tricolor",
+    "commonName": "Blue leg hermit",
+    "scientificName": "Clibanarius tricolor",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 2.5,
+    "minTankL": 38,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Peaceful.",
+      "breeding": "Females carry eggs on the abdomen, though the planktonic larvae are rarely raised in home tanks.",
+      "diet": "Grazes algae and scavenges leftover food.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives in shallow water in the Caribbean Sea, among rock, rubble and reef flats. Aquaria should offer rock to climb over, open sand and a selection of empty shells.",
+      "identification": "A small hermit crab with distinctly blue legs, the source of most of its common names.",
+      "sexing": "Requires close examination.",
+      "tank_compatibility": "Mixes well with most tank mates. Be wary keeping with snails."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Blue leg hermit",
+      "Hermit crab",
+      "Hermite à pattes bleues"
+    ]
+  },
+  {
+    "slug": "linckia-laevigata",
+    "commonName": "Blue star",
+    "scientificName": "Linckia laevigata",
+    "family": "Ophidiasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": 379,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other sea stars, it grazes algae, detritus and microscopic organisms from surfaces.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "It lives in shallow tropical Indo-Pacific waters, typically on sand, rubble or reef substrate.",
+      "identification": "It has the classic five-armed sea star shape, coloured a uniform, vivid blue.",
+      "notes": "May be harmful to sponges."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Blue star",
+      "Comet star",
+      "Etoile comète",
+      "Etoile de mer bleue"
+    ]
+  },
+  {
+    "slug": "stenopus-hispidus",
+    "commonName": "Boxer shrimp",
+    "scientificName": "Stenopus hispidus",
+    "family": "Stenopodidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 8,
+    "minTankL": 95,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "This is a cleaner shrimp so will approach large fish to pick off dead tissue and parasites.",
+      "diet": "Like other cleaner shrimp, it feeds on parasites and dead tissue picked from fish, as well as scavenged food.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "feeding_regime": "As this shrimp is a scavenger, it will need to have various foods on offer at all times or else it may starve. It is also nocturnal and will only really feed at night.",
+      "habitat": "It lives on coral reef habitat, generally sheltering in crevices and emerging to clean visiting fish.",
+      "identification": "It has bold red and white banding across the body and long, white antennae.",
+      "notes": "Keep on its own or as a pair. Aggressive towards its own kind.\nIt moults every 3 to 4 weeks.",
+      "sexing": "Males are smaller and more slender than females.",
+      "tank_compatibility": "Will nibble on corals and not safe with other invertebrates such as small hermit crabs and other shrimp. Do not keep with aggressive fish that may eat shrimp."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Boxer shrimp",
+      "Banded coral shrimp",
+      "Crevette nettoyeuse",
+      "Crevette à bandes"
+    ]
+  },
+  {
+    "slug": "lybia-tessellata",
+    "commonName": "Boxing crab",
+    "scientificName": "Lybia tessellata",
+    "family": "Xanthidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 14,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 5,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "It uses the stinging anemones in its claws to catch and subdue small food particles and prey.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "habitat": "It lives in shallow tropical reef habitat spanning the Red Sea and East Africa across to northern Japan and Hawaii, generally among rubble and rock.",
+      "identification": "It is a small crab that carries a sea anemone in each claw, using them for both defence and feeding, giving it a distinctive pom-pom-like appearance.",
+      "tank_compatibility": "This peaceful crab can live in a reef aquarium, where a well-fed system benefits the small anemones it carries. It holds an anemone in each claw and waves them when threatened."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Boxing crab",
+      "Pom-Pom crab",
+      "Crabe boxeur"
+    ]
+  },
+  {
+    "slug": "ophiarachna-incrassata",
+    "commonName": "Brittle star",
+    "scientificName": "Ophiarachna incrassata",
+    "family": "Ophiomyxidae",
+    "order": "Ophiacanthida",
+    "className": "Ophiuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 25,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "semi_aggressive",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other brittle stars, it scavenges detritus and leftover food, and may also catch small invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Aggressiveness: Median",
+      "habitat": "As with other ophiuroids it lives tucked among rock and rubble on reef and seafloor habitat, generally staying hidden during the day.",
+      "identification": "It has a small central disc with five long, slender, whip-like arms used for locomotion, which can reach up to 60 cm in the largest specimens.",
+      "notes": "Dangerous to small fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Brittle star",
+      "Ophiure verte"
+    ]
+  },
+  {
+    "slug": "entacmaea-quadricolor",
+    "commonName": "Bubble Tip Anemone",
+    "scientificName": "Entacmaea quadricolor",
+    "family": "Actiniidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 23,
+    "tempMaxC": 25,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 18,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 30.5,
+    "minTankL": 208,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Frozen foods, small pieces of fish, crustaceans, zooplankton, phytoplankton, and mussels.",
+      "environment_specifics": "Most bubble tips like bright light of at least 300 to 400 PAR and will thrive under more.",
+      "habitat": "It settles with its column pushed into a hole or crack in the reef and the tentacle crown spread across the surface. Its form varies with position in the water column, which accounts for the difference between bulb-tipped and long-tentacled specimens.",
+      "identification": "This anemone has long sweeping tentacles which are bulbous at the tips, and a vent in the centre that also acts as its mouth. It has a sticky base used to attach itself to rock.",
+      "notes": "**Flow** — Bubble tips do not like strong flow and really dis-like strong direct flow.\n\n**Clownfish Hosts** — The following Clownfish are known to host this anemone: Amphiprion melanopus Amphiprion clarkii Premnas biaculeatus Amphiprion sebae Amphiprion frenatus While other species of Clowns may host in them these are the most likely choices.",
+      "tank_compatibility": "This creature will sting near by corals, and will consume anything that swims in its grasp. Clownfish have a symbiotic relationship with this creature."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Bubble Tip Anemone",
+      "BTA",
+      "RBT",
+      "GBT",
+      "Anemone bulles"
+    ]
+  },
+  {
+    "slug": "heteractis-crispa",
+    "commonName": "Bull-tip anemone",
+    "scientificName": "Radianthus crispa",
+    "family": "Stichodactylidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 30,
+    "minTankL": 189,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A fish-eating anemone.",
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Acclimatisation: Easy\n- Water flow: Intense",
+      "feeding_regime": "Feed once a week.",
+      "habitat": "It is found across the Indo-Pacific on reef flats and slopes, anchoring its column into rubble or a crevice and spreading its tentacles above. Well-lit positions suit the symbiotic algae it carries.",
+      "identification": "The oral disc bears numerous long, tapering tentacles, and the column is noticeably tough and leathery, which accounts for one of its common names.",
+      "notes": "Compatible with some clownfish.",
+      "tank_compatibility": "Reef compatible, though may eat other fish. Can play host to a variety of Clownfish including Amphiprion clarkii, Amphiprion chrysopterus or Amphiprion polymnus."
+    },
+    "synonyms": [
+      "Heteractis crispa"
+    ],
+    "otherNames": [
+      "Bull-tip anemone",
+      "Malu anemone",
+      "Stichodactyle cuir"
+    ]
+  },
+  {
+    "slug": "stichodactyla-haddoni",
+    "commonName": "Carpet anemone",
+    "scientificName": "Stichodactyla haddoni",
+    "family": "Stichodactylidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 91.4,
+    "minTankL": 379,
+    "difficulty": "difficult",
+    "temperament": "aggressive",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Acclimatisation: Hard\n- Aggressiveness: High\n- Water flow: Intense",
+      "habitat": "It settles on soft ground in the Indo-Pacific, pushing its column into sand and spreading the oral disc flat over the surface. Only the disc is usually visible above the substrate.",
+      "identification": "The oral disc is broad and carpet-like, covered with short, closely set tentacles rather than long streaming ones.",
+      "notes": "Harmful to fish and corals. Venomous to people.",
+      "tank_compatibility": "This creature will sting near by corals, and will consume anything that swims in its grasp. One of the few Anemones that are capable of stinging a human, not a common occurrence but possible none the less. Clownfish have a symbiotic relationship with this creature."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Carpet anemone",
+      "Anémone de Haddon"
+    ]
+  },
+  {
+    "slug": "stichodactyla-mertensii",
+    "commonName": "Carpet anemone",
+    "scientificName": "Stichodactyla mertensii",
+    "family": "Stichodactylidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "aggressive",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Acclimatisation: Hard\n- Aggressiveness: High\n- Water flow: Intense",
+      "habitat": "It attaches to hard substrate by wart-like adhesive projections known as verrucae, and the oral disc moulds itself to the shape of the surface beneath. Strong light supports the symbiotic algae it depends on.",
+      "identification": "The oral disc is more oval than round and can exceed 1 m across, carrying uniform tentacles only about 1 to 2 cm long with blunt or pointed tips.",
+      "notes": "Harmful to fish and corals. Venomous to people. Lives in symbiosis with Amphiprion akindynos, A. clarkii, A. fuscocaudatus, A. polymnus, A. sebae and A. xanthurus, and with Dascyllus trimaculatus.",
+      "tank_compatibility": "This photosynthetic anemone hosts clownfish and Dascyllus trimaculatus. Its size rules out most aquaria; it needs a broad area of rock over which its disc can follow the contours of the substrate."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Carpet anemone",
+      "Merten's sea anemone",
+      "Anémone de Mertens"
+    ]
+  },
+  {
+    "slug": "nautilus-pompilius",
+    "commonName": "Chambered nautilus",
+    "scientificName": "Nautilus pompilius",
+    "family": "Nautilidae",
+    "order": "Nautilida",
+    "className": "Cephalopoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 18,
+    "tempMaxC": 18,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other nautiluses, it is an opportunistic scavenger and predator of small crustaceans and carrion.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "As a nautilus it spends much of its time in deep water, rising toward shallower reef slopes at night to feed.",
+      "identification": "The shell forms a close equiangular spiral lined internally with lustrous nacre, and its countershaded colouring is pale on the underside and dark above, helping it blend in from both directions.",
+      "notes": "It feeds on shrimp and crabs. Unsuitable for a standard reef aquarium."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Chambered nautilus",
+      "Nautile"
+    ]
+  },
+  {
+    "slug": "protoreaster-nodosus",
+    "commonName": "Chocolate chip star",
+    "scientificName": "Protoreaster nodosus",
+    "family": "Oreasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.023,
+    "maxSizeCm": 30,
+    "minTankL": 284,
+    "difficulty": "moderate",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A peaceful starfish as long as you're not a reef-dweller such as soft corals, clams, sponges, tubeworms or other starfish, which it will eat.",
+      "diet": "Like other Protoreaster sea stars, it is an omnivorous scavenger of detritus, algae and small invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: Median",
+      "habitat": "It lives in warm, shallow waters across the Indo-Pacific, typically on sand or reef substrate.",
+      "identification": "Rows of dark, raised, cone-shaped nodules stud its pale body, resembling chocolate chips.",
+      "notes": "Harmful to clams, sponges, molluscs, sea urchins, anemones and algae.",
+      "tank_compatibility": "It is not reef-safe, as it will eat corals, tubeworms, other starfish and sponges. It is otherwise peaceful towards tankmates. It should not be kept with fish that may nip it, such as Triggerfish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Chocolate chip star",
+      "African sea star",
+      "Etoile à cornes",
+      "Etoile à bosses"
+    ]
+  },
+  {
+    "slug": "clavelina",
+    "commonName": "Clavelina",
+    "scientificName": "Clavelina",
+    "family": "Clavelinidae",
+    "order": "Aplousobranchia",
+    "className": "Ascidiacea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Very easy"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Clavelina",
+      "Claveline"
+    ]
+  },
+  {
+    "slug": "bispira-brunnea",
+    "commonName": "Cluster duster",
+    "scientificName": "Bispira brunnea",
+    "family": "Sabellidae",
+    "order": "Sabellida",
+    "className": "Polychaeta",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "breeding": "Colonies can increase in number in a settled aquarium, though deliberate rearing is not usually attempted.",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No",
+      "habitat": "It is common on reefs around the Caribbean islands, where individuals cluster together in colonies. Aquaria should offer moderate, indirect flow and a settled position among rock where the tubes will not be disturbed.",
+      "identification": "A tube-dwelling worm bearing a single feathery crown, its colour varying between colonies but consistent within one."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Cluster duster",
+      "Feather duster",
+      "Sabella",
+      "Spirographe",
+      "Ver tubicole"
+    ]
+  },
+  {
+    "slug": "ovula-ovum",
+    "commonName": "Common Egg Cowrie",
+    "scientificName": "Ovula ovum",
+    "family": "Ovulidae",
+    "order": "Littorinimorpha",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 7.5,
+    "minTankL": 38,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Peaceful.",
+      "diet": "Like many of its relatives in the family Ovulidae, it is likely to feed on soft corals or similar sessile invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "As with other ovulids it lives on coral reef habitat, generally in close association with soft corals or gorgonians that many species in the family feed upon.",
+      "identification": "It has a smooth, glossy, egg-shaped white shell, often covered by a dark mantle when the animal is active.",
+      "sexing": "Males are smaller than females.",
+      "tank_compatibility": "This cowrie is not reef safe. Adults are known to eat anemones, sponges and soft corals. Is best in FOWLR set ups, and will cohabit with sea urchins, starfish and tube worms."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Common Egg Cowrie",
+      "Porcelaine oeuf"
+    ]
+  },
+  {
+    "slug": "palinurellus-wieneckii",
+    "commonName": "Copper lobster",
+    "scientificName": "Palinurellus wieneckii",
+    "family": "Palinuridae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other lobsters, it is a nocturnal scavenger feeding on detritus and small invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No",
+      "habitat": "As with related lobsters it lives concealed in rocky crevices on reef habitat, generally emerging to feed at night.",
+      "identification": "The body is covered in short hairs, giving it a furry texture, and its antennae are notably smaller than those of spiny or slipper lobsters.",
+      "notes": "Can be dangerous to small fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Copper lobster",
+      "Furry lobster",
+      "Langouste cuivrée"
+    ]
+  },
+  {
+    "slug": "stenopus-scutellatus",
+    "commonName": "Coral banded shrimp",
+    "scientificName": "Stenopus scutellatus",
+    "family": "Stenopodidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 8,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other boxer shrimp, it feeds on parasites and dead tissue picked from fish, as well as scavenged food.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "habitat": "It lives in suitable reef habitat across the western Atlantic and Caribbean Sea, sheltering in crevices typical of boxer shrimp.",
+      "identification": "As with its relatives, it has a boldly banded body and long, prominent antennae.",
+      "notes": "Keep on its own or as a pair. Aggressive towards its own kind.\nIt moults every 3 to 4 weeks."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Coral banded shrimp",
+      "Crevette nettoyeuse"
+    ]
+  },
+  {
+    "slug": "cypraea-tigris",
+    "commonName": "Cowries",
+    "scientificName": "Cypraea tigris",
+    "family": "Cypraeidae",
+    "order": "Littorinimorpha",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 10,
+    "minTankL": 114,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Peaceful.",
+      "breeding": "Females deposit and brood egg masses, though larvae are not reared in home tanks.",
+      "diet": "Grazes algae and encrusting growth.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: Low",
+      "habitat": "It lives on reefs and rocky ground in warm waters, sheltering by day and grazing over hard surfaces. Aquaria need firmly built rockwork that will not be dislodged as the snail moves.",
+      "identification": "A large cowrie with a smooth, glossy, spotted shell, overlaid in life by a fleshy patterned mantle.",
+      "notes": "Buy small specimens.",
+      "sexing": "Males are smaller than females.",
+      "tank_compatibility": "This snail is reef safe."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Cowries",
+      "Porcelaine"
+    ]
+  },
+  {
+    "slug": "cypraea",
+    "commonName": "Cowries",
+    "scientificName": "Cypraea",
+    "family": "Cypraeidae",
+    "order": "Littorinimorpha",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Very easy\n- Aggressiveness: None",
+      "notes": "Buy small specimens."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Cowries",
+      "Porcelaine"
+    ]
+  },
+  {
+    "slug": "bartholomea-annulata",
+    "commonName": "Curley-cue anemone",
+    "scientificName": "Bartholomea annulata",
+    "family": "Aiptasiidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 30,
+    "minTankL": 76,
+    "difficulty": "moderate",
+    "temperament": "aggressive",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "The Curlique Anemonecan deflate itself down to as small as 4 inches; they may disappear from sight when they do. In the aquarium, it prefers crevices, even known to use an empty Queen Conch's shell.",
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Acclimatisation: Median\n- Aggressiveness: High",
+      "feeding_regime": "About three times a week with a baster or a refugium that is incorporated with the tank.",
+      "habitat": "It is native to reefs of the Caribbean Sea, where it occupies crevices and holes in the reef structure with its column hidden and its tentacles spread over the surface.",
+      "identification": "The long tentacles are marked with pale rings arranged in a spiral, a pattern that has given rise to both the ringed and corkscrew names.",
+      "notes": "Suited to a reef aquarium. Dangerous to fish.\nIt lives in symbiosis with pistol shrimp and Periclimenes cleaner shrimp.",
+      "tank_compatibility": "The Curlique Anemone may eat smaller fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Curley-cue anemone",
+      "Anémone annelée"
+    ]
+  },
+  {
+    "slug": "protoreaster-lincki",
+    "commonName": "Cushion star",
+    "scientificName": "Protoreaster lincki",
+    "family": "Oreasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other Protoreaster sea stars, it is an omnivorous scavenger of detritus, algae and small invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: Median",
+      "habitat": "It lives on reef and sandy substrate across the Indian Ocean, typical habitat for Protoreaster sea stars.",
+      "identification": "It has a thick, cushioned body studded with rounded, knob-like spines.",
+      "notes": "Harmful to clams, sponges, molluscs, sea urchins, anemones and algae.",
+      "tank_compatibility": "An omnivorous scavenger, this starfish needs watching around clams and other small animals fixed to the substrate. It is unsuitable for a reef tank."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Cushion star",
+      "Etoile à cornes",
+      "Etoile coussin"
+    ]
+  },
+  {
+    "slug": "fromia-indica",
+    "commonName": "Elegant sea star",
+    "scientificName": "Fromia indica",
+    "family": "Goniasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 9,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Elegant sea star",
+      "Etoile de mer rouge"
+    ]
+  },
+  {
+    "slug": "fromia-monilis",
+    "commonName": "Elegant sea star",
+    "scientificName": "Fromia monilis",
+    "family": "Goniasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median",
+      "notes": "They eat aufwuchs, micro-organisms and detritus. In captivity they live about a year."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Elegant sea star",
+      "Etoile de mer à mailles rouges"
+    ]
+  },
+  {
+    "slug": "fromia-sp",
+    "commonName": "Elegant sea star",
+    "scientificName": "Fromia sp.",
+    "family": "Goniasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median",
+      "notes": "They eat aufwuchs, micro-organisms and detritus. In captivity they live about a year."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Elegant sea star",
+      "Etoile de mer rouge"
+    ]
+  },
+  {
+    "slug": "mithraculus-sculptus",
+    "commonName": "Emerald Crab",
+    "scientificName": "Mithraculus sculptus",
+    "family": "Mithracidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 22.2,
+    "tempMaxC": 25.6,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 6.4,
+    "minTankL": 114,
+    "difficulty": "moderate",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Unknown",
+      "diet": "Unknown.",
+      "environment_specifics": "Unknown",
+      "feeding_regime": "How often to feed, etc.",
+      "identification": "How to id the animal. Emerald Crab wrestling with a few other emerald crabs",
+      "sexing": "Unknown",
+      "tank_compatibility": "Unknown."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Emerald Crab"
+    ]
+  },
+  {
+    "slug": "bohadschia-argus",
+    "commonName": "Eyed sea cucumber",
+    "scientificName": "Bohadschia argus",
+    "family": "Holothuriidae",
+    "order": "Holothuriida",
+    "className": "Holothuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It spawns by releasing gametes into the water; larvae are not reared in home tanks.",
+      "diet": "Feeds on detritus and organic material in sand.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: Yes\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "It is found on sand and rubble around reefs in the tropical western Indo-Pacific. Aquaria should provide a deep, established sand bed with no pump intakes that could injure it.",
+      "identification": "A large, thick-bodied sea cucumber patterned with eye-like spots over the body.",
+      "tank_compatibility": "Serious stress or death can cause this sea cucumber to release toxic material. Its large size and habit of processing sand call for a spacious, mature aquarium with a deep sand bed."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Eyed sea cucumber",
+      "Concombre de mer"
+    ]
+  },
+  {
+    "slug": "uca-pugnax",
+    "commonName": "Fiddler Crab",
+    "scientificName": "Minuca pugnax",
+    "family": "Ocypodidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Brackish"
+    ],
+    "phMin": 7.5,
+    "phMax": 8.2,
+    "tempMinC": 23.9,
+    "tempMaxC": 29.4,
+    "ghMin": 8,
+    "ghMax": 25,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.005,
+    "sgMax": 1.01,
+    "maxSizeCm": 5.1,
+    "minTankL": 19,
+    "difficulty": "easy",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "An active crab that climbs well. Fiddler will catch small fish and eat them if they can. Fiddler crabs are better-suited for a shared environment including crabs and fish. This crustacean is named for the fiddle-shaped large claw present on males. This entire group is comprised of small crabs – the largest being slightly over two inches across. Fiddler crabs are found along sea beaches and brackish inter-tidal mud flats, lagoons and swamps. Like all crabs, fiddler crabs shed their shells as they grow. If they have lost legs or claws during their present growth cycle a new one will be present when they molt. If the large fiddle claw is lost, males will develop one on the opposite side after their next molt. Newly molted crabs are very vulnerable due to their soft shells. They are reclusive and hide until the new shell hardens.",
+      "diet": "An omnivorous crab which will take most foods including blanched vegetables, flakes and pellets, brine shrimp, bloodworm and fish.",
+      "environment_specifics": "Must have access to an area above the water line, and prefers brackish conditions, an SG of 1.005 is sufficient. A secure fitting lid is essential as these are excellent escape artists. Fiddler are particularly sensitive to copper, which is an ingredient in many fish-disease treatments and snail-eradication chemicals, avoid at all costs. The ideal amount of marine salt to add is controversial, but it is probably best to get a hydrometer and add enough salt to the water to attain a specific gravity of between 1.005 - 1.010.",
+      "feeding_regime": "In the wild fiddler crabs are scavengers, eating bits of organic matter they find in the sand/mud. In captivity, they can be fed sinking crab food, fish food meant for scavengers (sinking tablets, shrimp pellets, etc), and freeze dried plankton and shrimp. Signs of health in fiddler crabs include growth and regular molting. Once a crab molts, their previous exoskeleton will likely be whole in the tank, looking eerily like a ghost. It is a good idea to leave the exoskeleton in the tank, at least for a week or so. Often the crabs will ingest part of the shed exoskeleton, and it serves as an excellent source of calcium (which they need to produce their new exoskeletons). Claws and legs may be lost but will regenerate over a couple of molts.",
+      "notes": "**Lifecycle** — Fiddler crabs live rather brief lives of no more than two years (up to three years in captivity). During courtship, the males wave their oversized claws high in the air and tap them on the ground in an effort to attract females. Fights between other males will also occur, which are presumably meant to impress the females; if a male loses his larger claw, the smaller one will begin to grow larger and the lost claw will regenerate into a new (small) claw. For at least some species of fiddler crabs, however, the small claw remains small, while the larger claw regenerates over a period of several molts, being about half its former size after the first molt. The female fiddler carries her eggs in a mass on the underside of her body. She remains in her burrow during a two week gestation period, after which she ventures out to release her eggs into the receding tide. The larvae remain planktonic for a further two weeks.",
+      "sexing": "Male Fiddler Crabs have one big claw and one small while females have two smaller claws.",
+      "tank_compatibility": "Really best kept in species tanks and can live with other crabs but may fight with other crabs if not enough space to set up territories, but if kept with fish they must not be kept with long-finned fish, bottom dwellers or small fish species. Top dwelling and fast-swimming fish that prefer brackish conditions only."
+    },
+    "synonyms": [
+      "Uca pugnax"
+    ],
+    "otherNames": [
+      "Fiddler Crab",
+      "Calling Crab",
+      "Mud Crab"
+    ]
+  },
+  {
+    "slug": "asthenosoma-varium",
+    "commonName": "Fire urchin",
+    "scientificName": "Asthenosoma varium",
+    "family": "Echinothuriidae",
+    "order": "Echinothurioida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "aggressive",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Sea urchins of this kind release eggs and sperm into the water, and the larvae are not raised in home aquaria.",
+      "diet": "Grazes on algae and organic material from the bottom.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: Yes\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: High",
+      "habitat": "It occurs on soft and broken bottoms throughout the Indo-Pacific between the Red Sea, Australia and southern Japan. Aquaria should provide open sand and rubble areas with stable tropical marine conditions.",
+      "identification": "A large urchin up to 25 cm across, reddish-brown, with venomous spines that bear rounded swellings just below the tips.",
+      "notes": "Harmful or dangerous to corals. Toxic to people: the sting feels like an electric shock."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Fire urchin",
+      "Galloping urchin",
+      "Oursin cuir tête d'épingles",
+      "Oursin de feu"
+    ]
+  },
+  {
+    "slug": "lima-scabra",
+    "commonName": "Flame scallop",
+    "scientificName": "Ctenoides scaber",
+    "family": "Limidae",
+    "order": "Limida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 8,
+    "minTankL": 114,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Builds nest of rocks, and coral to imbed itself in or will wedge itself into a crevice",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Hard",
+      "feeding_regime": "Daily",
+      "habitat": "It lives wedged into crevices and among rubble on coral reef and rocky marine habitat, using fine byssal threads to anchor itself.",
+      "identification": "It has a ribbed, elongated shell and extends a frilled, bright red-orange mantle with fine tentacles when open.",
+      "notes": "It filter-feeds on marine snow, dissolved organic matter, bacteria and phytoplankton.",
+      "sexing": "Not sexually dimorphic",
+      "tank_compatibility": "Filter feeder"
+    },
+    "synonyms": [
+      "Lima scabra"
+    ],
+    "otherNames": [
+      "Flame scallop",
+      "File shell clam",
+      "Lime"
+    ]
+  },
+  {
+    "slug": "cyphoma-gibbosum",
+    "commonName": "Flamingo tongue snail",
+    "scientificName": "Cyphoma gibbosum",
+    "family": "Ovulidae",
+    "order": "Littorinimorpha",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 2.5,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It lays egg masses on the corals it feeds on, though rearing is not achieved in home aquaria.",
+      "diet": "Feeds on soft corals.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Very hard\n- Aggressiveness: Low",
+      "habitat": "It is found on reef areas supporting the soft corals it feeds on. Keeping it in captivity means providing a continuous supply of that living food, which few systems can manage.",
+      "identification": "A small snail whose smooth shell is covered in life by a boldly spotted mantle.",
+      "notes": "Careful: it eats some gorgonian species. Keep it only with living gorgonians of the genus Plexaurella. Not suitable for a reef aquarium.",
+      "tank_compatibility": "Soft corals are food for this snail, making it unsuitable for most reef tanks. Without that food, it is unlikely to live long in captivity."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Flamingo tongue snail",
+      "Langue de Flamant",
+      "Monnaie",
+      "Cyphome"
+    ]
+  },
+  {
+    "slug": "tridacna-crocea",
+    "commonName": "Giant clam",
+    "scientificName": "Tridacna crocea",
+    "family": "Cardiidae",
+    "order": "Cardiida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.022,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "breeding": "Broadcast spawners.  Life cycle:  Embryos develop into free-swimming trocophore larvae, succeeded by the bivalve veliger, resembling a miniature clam (Ref. 833).",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "habitat": "It bores into coral rock on reefs across the Indo-Pacific, unlike free-living giant clam species that sit on open substrate.",
+      "identification": "It is the smallest giant clam species, with a boldly coloured mantle in shades that give it the name saffron-coloured clam.",
+      "notes": "Calcium: 400-450\nMagnesium: 1350-1450"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Giant clam",
+      "Bénitier"
+    ]
+  },
+  {
+    "slug": "tridacna-derasa",
+    "commonName": "Giant clam",
+    "scientificName": "Tridacna derasa",
+    "family": "Cardiidae",
+    "order": "Cardiida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.022,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": 757,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Life cycle:  Embryos develop into free-swimming trocophore larvae, succeeded by the bivalve veliger, resembling a miniature clam (Ref. 833).",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "notes": "Calcium: 400-450\nMagnesium: 1350-1400"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Giant clam",
+      "Bénitier",
+      "Tridacne",
+      "Manteau de lumière"
+    ]
+  },
+  {
+    "slug": "tridacna-maxima",
+    "commonName": "Giant clam",
+    "scientificName": "Tridacna maxima",
+    "family": "Cardiidae",
+    "order": "Cardiida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.022,
+    "sgMax": 1.026,
+    "maxSizeCm": 200,
+    "minTankL": 568,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Life cycle:  Embryos develop into free-swimming trocophore larvae, succeeded by the bivalve veliger, resembling a miniature clam (Ref. 833).",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "habitat": "Shallow Indo-Pacific reefs.",
+      "identification": "Comes several colour variations including blue, purple, brown and green.",
+      "notes": "Calcium: 400-450\nMagnesium: 1350-1400"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Giant clam",
+      "Bénitier"
+    ]
+  },
+  {
+    "slug": "sabellastarte-magnifica",
+    "commonName": "Giant feather duster",
+    "scientificName": "Sabellastarte magnifica",
+    "family": "Sabellidae",
+    "order": "Sabellida",
+    "className": "Polychaeta",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "detritivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Hard",
+      "habitat": "It lives among sandy reef substrate in the Caribbean, anchored within a self-built tube.",
+      "identification": "It builds a tough tube and extends a crown of colourful, feathery tentacles used to filter feed, retracting instantly into the tube if disturbed.",
+      "notes": "Not recommended for beginners."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Giant feather duster",
+      "Sabelle"
+    ]
+  },
+  {
+    "slug": "mespilla-globulus",
+    "commonName": "Globe urchin",
+    "scientificName": "Mespilia globulus",
+    "family": "Temnopleuridae",
+    "order": "Camarodonta",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 7,
+    "minTankL": 76,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "This is a herbivorous Urchin and will graze on algae and phytoplankton. It can be supplemented with dry seaweed.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "Harmful or dangerous to some corals."
+    },
+    "synonyms": [
+      "Mespilla globulus"
+    ],
+    "otherNames": [
+      "Globe urchin"
+    ]
+  },
+  {
+    "slug": "glossodoris-atromarginata",
+    "commonName": "Glossodoris atromarginata",
+    "scientificName": "Doriprismatica atromarginata",
+    "family": "Chromodorididae",
+    "order": "Nudibranchia",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Nudibranchs of this group lay coiled ribbon-like egg masses, though the larvae are not raised in captivity.",
+      "diet": "Feeds on sponges.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: Yes\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy",
+      "habitat": "It is found on reefs with the encrusting sponges it feeds on. Keeping it means maintaining a supply of those sponges, which is rarely practical in a home system.",
+      "identification": "A soft-bodied nudibranch with a pale cream body edged by a dark band around the mantle and gills."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Glossodoris atromarginata",
+      "Nudibranche"
+    ]
+  },
+  {
+    "slug": "bohadschia-graeffei",
+    "commonName": "Graeff's sea cucumber",
+    "scientificName": "Pearsonothuria graeffei",
+    "family": "Holothuriidae",
+    "order": "Holothuriida",
+    "className": "Holothuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Reproduction is by broadcast spawning and is not managed in home aquaria.",
+      "diet": "Grazes organic film and detritus from hard surfaces.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: Yes\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "It occurs on reefs and neighbouring sand in the tropical Indo-Pacific. A suitable aquarium is large and mature, with extensive rock and sand surfaces to browse.",
+      "identification": "A soft-bodied sea cucumber with a branched feeding crown around the mouth."
+    },
+    "synonyms": [
+      "Bohadschia graeffei"
+    ],
+    "otherNames": [
+      "Graeff's sea cucumber",
+      "Concombre de mer"
+    ]
+  },
+  {
+    "slug": "haliclona-sp",
+    "commonName": "Haliclona sp",
+    "scientificName": "Haliclona sp.",
+    "family": "Chalinidae",
+    "order": "Haplosclerida",
+    "className": "Demospongiae",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.022,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Haliclona sp",
+      "Haliclona"
+    ]
+  },
+  {
+    "slug": "hymenocera-elegans",
+    "commonName": "Harlequin shrimp",
+    "scientificName": "Hymenocera elegans",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 5,
+    "minTankL": 114,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A very social animal it will often be seen out in the open or under an overhang when intense lighting is on. They seem to not mind how close you are to the glass and don't mind you watching them eat.",
+      "breeding": "The shrimps live in pairs and females carry eggs, though the larvae are demanding to rear.",
+      "diet": "Feeds exclusively on starfish.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Very hard\n- Aggressiveness: Low",
+      "feeding_regime": "If no nuisance stars are available for them to dine, Chocolate Chip Starfish are available at most pet stores. Because Stars can regenerate limbs some have had success in keeping a couple stars in a separate tank and cutting off a leg for their shrimp now and then.",
+      "habitat": "It lives on tropical coral reefs in the Indian Ocean and western Pacific, usually hidden in crevices with its partner. Aquaria should provide caves and overhangs in a quiet tank without predatory fish.",
+      "identification": "A small shrimp of about 5 cm with broad flattened claws and brownish, blue-edged spots over a pale body.",
+      "notes": "Keep as a pair. Dangerous to starfish.\nFood: starfish.\nCan be used to control Asterina spp.\nFood: starfish.",
+      "sexing": "Females are larger than males.",
+      "tank_compatibility": "Reef-compatible. Keep with starfish only if you intend the stars to be eaten! These shrimp do best in pairs as long as you can provide food for them."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Harlequin shrimp",
+      "Crevette arlequin"
+    ]
+  },
+  {
+    "slug": "hymenocera-picta",
+    "commonName": "Harlequin shrimp",
+    "scientificName": "Hymenocera picta",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 4,
+    "minTankL": 114,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A very social animal it will often be seen out in the open or under an overhang when intense lighting is on. They seem to not mind how close you are to the glass and don't mind you watching them eat.",
+      "breeding": "Pairs remain together and the female carries eggs, but rearing the larvae is difficult.",
+      "diet": "Feeds exclusively on starfish.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Very hard\n- Aggressiveness: Low",
+      "feeding_regime": "If no nuisance stars are available for them to dine, Chocolate Chip Starfish are available at most pet stores. Because Stars can regenerate limbs some have had success in keeping a couple stars in a separate tank and cutting off a leg for their shrimp now and then.",
+      "habitat": "It occupies tropical coral reefs in the Pacific, sheltering in crevices with its partner. A suitable aquarium provides caves and rockwork and no fish likely to harass it.",
+      "identification": "A small shrimp about 5 cm long with flattened paddle-like claws and deep pinkish-purple, yellow-edged spots over a cream body.",
+      "notes": "Keep as a pair.\nFood: starfish.\nCan be used to control Asterina spp.\nFood: starfish and some sea urchin species.",
+      "sexing": "Females are larger than males.",
+      "tank_compatibility": "Reef-compatible. Keep with starfish only if you intend the stars to be eaten! These shrimp do best in pairs as long as you can provide food for them."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Harlequin shrimp",
+      "Crevette arlequin orientale"
+    ]
+  },
+  {
+    "slug": "halocaridina-rubra",
+    "commonName": "Hawaiian Red Shrimp",
+    "scientificName": "Halocaridina rubra",
+    "family": "Atyidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Brackish"
+    ],
+    "phMin": 7.5,
+    "phMax": 8,
+    "tempMinC": 22.2,
+    "tempMaxC": 27.8,
+    "ghMin": 2,
+    "ghMax": 15,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.008,
+    "sgMax": 1.016,
+    "maxSizeCm": 1.5,
+    "minTankL": 19,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Will often hide during the day and come out once the lights are turned off.",
+      "diet": "Eats mostly algae. Can also eat carrots, zucchini.",
+      "environment_specifics": "This shrimp requires brackish water in the long run and will thrive best in salty conditions rather than freshwater.",
+      "identification": "Unknown.",
+      "sexing": "Will only breed in brackish water.",
+      "tank_compatibility": "Due to this shrimp being exceptionally tiny it's best kept in a species tank without fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Hawaiian Red Shrimp",
+      "Hawaiian Volcano Shrimp",
+      "Anchialine Shrimp",
+      "Opae ula"
+    ]
+  },
+  {
+    "slug": "hippopus-hippopus",
+    "commonName": "Horse's hoof clam",
+    "scientificName": "Hippopus hippopus",
+    "family": "Cardiidae",
+    "order": "Cardiida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.022,
+    "maxSizeCm": 40,
+    "minTankL": 568,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Sedentary, like its tridacnid relatives.",
+      "breeding": "Giant clams spawn by releasing gametes into the water and are propagated commercially rather than in home tanks.",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: Low",
+      "feeding_regime": "Daily.",
+      "habitat": "It occurs on shallow reef flats and sand where light penetration is strong. A tank should provide a firm, well-lit position on sand or rubble with stable calcium and alkalinity.",
+      "identification": "A heavy-shelled giant clam with a thick, hoof-shaped shell and a comparatively modest mantle.",
+      "sexing": "Not sexually dimorphic",
+      "tank_compatibility": "Position so it can receive enough light."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Horse's hoof clam",
+      "China clam",
+      "Bénitier",
+      "Patte d'ours"
+    ]
+  },
+  {
+    "slug": "urocaridella-sp",
+    "commonName": "Jelly cleaner shrimp",
+    "scientificName": "Urocaridella sp.",
+    "family": "Palaemonidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "notes": "Calcium 400-450, magnesium 1200-1350."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Jelly cleaner shrimp",
+      "Crevette nettoyeuse",
+      "Crevette associée"
+    ]
+  },
+  {
+    "slug": "lopha-folium",
+    "commonName": "Leaf Oyster",
+    "scientificName": "Dendostrea folium",
+    "family": "Ostreidae",
+    "order": "Ostreida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: Yes\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Median"
+    },
+    "synonyms": [
+      "Lopha folium"
+    ],
+    "otherNames": [
+      "Leaf Oyster",
+      "Zig Zag Oyster",
+      "Huître zigzag",
+      "Huitre crête de coq"
+    ]
+  },
+  {
+    "slug": "lysmata-californica",
+    "commonName": "Lined shrimp",
+    "scientificName": "Lysmata californica",
+    "family": "Lysmatidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.022,
+    "sgMax": 1.025,
+    "maxSizeCm": 7,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other Lysmata shrimp, it scavenges detritus and may clean parasites from fish.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Median\n- Aggressiveness: Low",
+      "habitat": "It lives among rocky reef habitat along the East Pacific coast, typically sheltering in crevices during the day.",
+      "identification": "As its common names suggest, the body is reddish and marked with fine lines.",
+      "notes": "For the best moults, add iodine to the tank.\nIt can be dangerous to small clams.\nVery sensitive to copper and to changes in salinity and pH.\nIn good conditions it can moult every two weeks."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Lined shrimp",
+      "Red rock shrimp",
+      "Crevette nettoyeuse"
+    ]
+  },
+  {
+    "slug": "diadema-setosum",
+    "commonName": "Long spine sea urchin",
+    "scientificName": "Diadema setosum",
+    "family": "Diadematidae",
+    "order": "Diadematoida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 20,
+    "minTankL": 208,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A primarily nocturnal creature with excellent defences against predators. When approached by a fish, these urchins will sense their presence, and will defend itself by directing its spines towards its offender.",
+      "breeding": "It reproduces by releasing gametes into open water; larvae are not reared in aquaria.",
+      "diet": "Grazes algae from hard surfaces.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives on reefs and rubble bottoms throughout the Indo-Pacific, sheltering by day and grazing at night. Aquaria need open rock and sand where the long spines will not be damaged.",
+      "identification": "An urchin with very long hollow spines and five distinctive white dots on the test.",
+      "notes": "Harmful or dangerous to corals (Acropora palmata).\nOne urchin per 190 litres.",
+      "tank_compatibility": "Due to this Urchin's excellent defences, it is an excellent algae-controller in a tank with semi-aggressive or aggressive fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Long spine sea urchin",
+      "Oursin diadème"
+    ]
+  },
+  {
+    "slug": "heteractis-sp",
+    "commonName": "Long tentacle anemone",
+    "scientificName": "Heteractis sp.",
+    "family": "Heteractidae",
+    "order": "Actiniaria",
+    "className": "Hexacorallia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 50,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "aggressive",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on fish & invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: No\n- Acclimatisation: Very hard\n- Aggressiveness: High\n- Water flow: Intense",
+      "notes": "Lives in symbiosis with clownfish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Long tentacle anemone",
+      "Heteractis"
+    ]
+  },
+  {
+    "slug": "macrodactyla-doreensis",
+    "commonName": "Long tentacle anemone",
+    "scientificName": "Radianthus doreensis",
+    "family": "Stichodactylidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 20,
+    "minTankL": 379,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "The Long Tentacle Anemone rarely moves around the tank unless it is unhappy with its surrounding, which is a bad sign.",
+      "diet": "Feeds on fish & invertebrates, filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: No\n- Filter feeder: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None\n- Water flow: Median",
+      "feeding_regime": "About three times a week with a baster or a refugium that is incorporated with the tank.",
+      "habitat": "It settles on sandy or rubble ground rather than open rock, pushing its long column down into the substrate until only the disc and tentacles show. Bright light suits the algae it carries.",
+      "identification": "The tentacles are long and tapering, sometimes held in a loosely twisted form that gives rise to the corkscrew name, and they spread outwards from a comparatively small disc.",
+      "tank_compatibility": "The Long Tentacle Anemone does best when it is the only Long Tentacle Anemone. The exception to this are clones. This is an anemone that is a host to the Amphiprion perideraion, Amphiprion clarkii, Premnas biaculeatus, Amphiprion percula, Amphiprion polymus."
+    },
+    "synonyms": [
+      "Macrodactyla doreensis",
+      "Condylactis doreensis"
+    ],
+    "otherNames": [
+      "Long tentacle anemone",
+      "Corkscrew anemone",
+      "Anémone tire-bouchon"
+    ]
+  },
+  {
+    "slug": "astropyga-magnifica",
+    "commonName": "Long-spine sea urchin",
+    "scientificName": "Astropyga magnifica",
+    "family": "Diadematidae",
+    "order": "Diadematoida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It spawns by releasing gametes into open water; larvae are not raised at home.",
+      "diet": "Grazes algae and organic material.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives on open bottom ground close to reef structure. Aquaria should give it clear sand or rubble areas where its long spines will not be damaged against decor.",
+      "identification": "An urchin whose test is covered in long, slender spines.",
+      "notes": "The long, sharp spines are venomous. Do not handle it."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Long-spine sea urchin",
+      "Oursin magnifique"
+    ]
+  },
+  {
+    "slug": "astropyga-radiata",
+    "commonName": "Long-spine sea urchin",
+    "scientificName": "Astropyga radiata",
+    "family": "Diadematidae",
+    "order": "Diadematoida",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Gametes are shed into the water column and larvae are not reared in aquaria.",
+      "diet": "Grazes algae and organic debris.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It occurs on open soft bottoms throughout the tropical Indo-Pacific, often away from heavy structure. Aquaria should provide a broad sand or rubble area at normal tropical marine values.",
+      "identification": "A large urchin with long spines and blue markings on the test that give it one of its common names.",
+      "notes": "The long, sharp spines are venomous. Do not handle it."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Long-spine sea urchin",
+      "Oursin rouge",
+      "Oursin à doubles piquants"
+    ]
+  },
+  {
+    "slug": "procambarus-clarkii",
+    "commonName": "Louisiana crayfish",
+    "scientificName": "Procambarus clarkii",
+    "family": "Cambaridae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7,
+    "phMax": 7,
+    "tempMinC": 15,
+    "tempMaxC": 28,
+    "ghMin": 8,
+    "ghMax": 18,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 20,
+    "minTankL": 76,
+    "difficulty": "very_difficult",
+    "temperament": "aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "An aggressive species of crayfish that will harass the other inhabitants of the aquarium. Thus crayfish should be given a lot of room with an adequate amount of hiding places. These Crayfish are cannibalistic.",
+      "breeding": "Females carry fertilised eggs and, later, the hatched young attached beneath the tail until the juveniles are large enough to fend for themselves.",
+      "diet": "It is an opportunistic omnivore, eating plant matter, detritus and small animals.",
+      "environment_specifics": "As the common name implies, red swamp crayfish are found mainly in swamps, sloughs, and ditches. This species avoids streams and areas with strong current. During periods of drought or cold, the red swamp crayfish burrows itself for survival (McDonald 1996). It prefers substrates of mud or sand, often where there is plenty of organic debris such as logs, sticks or water-soaked tree leaves. It generally avoids streams and ditches with strong flow, where it is replaced by the White River crayfish. The red swamp crayfish burrows during periods of drought or cold. These Crayfish will seriously disrupt any vegetation or decoration. They can be very active and will often attempt to escape. It is imperative that these animals are provided with a substrate they can burrow in as well as adequate hiding spaces such as a clay pipe or hollow bogwood.",
+      "feeding_regime": "Feed once or twice a day.",
+      "habitat": "In the wild it is found in a wide range of still and slow freshwater habitats, including swamps, marshes, ditches and rice fields, and it can burrow into banks to survive dry spells.",
+      "identification": "It is a robust crayfish, typically reddish in colour with darker mottling, armed with a pair of prominent claws.",
+      "sexing": "The male's first swimmerets are elongated and shaped like prongs. Females have a receptacle for sperm; their ovaries are usually orange, while the testes in males are usually white.",
+      "tank_compatibility": "These Crayfish can be furiously territorial and aggressive to other Crayfish and any other inhabitants that don't get out of their way. A large tank is thus required and only compatible with species that will give it a wide berth. This species should not be kept with long finned fish or slow fish because those fish are easy targets for the crayfish. Do not mix with other species of crayfish. In addition multiple crayfish should only be kept together if they are roughly the same size otherwise the larger and more powerful crayfish will eat the smaller one. They are also alleged to be nocturnal predators that ambush and devour fish that sleep on the tank bottom at night. Therefore, fish that exclusively inhabit the top strata such as hatchet fish are recommended."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Louisiana crayfish",
+      "Ecrevisse rouge de Louisiane"
+    ]
+  },
+  {
+    "slug": "heteractis-magnifica",
+    "commonName": "Magnificent anemone",
+    "scientificName": "Radianthus magnifica",
+    "family": "Stichodactylidae",
+    "order": "Actiniaria",
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 50,
+    "minTankL": 189,
+    "difficulty": "difficult",
+    "temperament": "aggressive",
+    "diet": "piscivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Asexual reproduction primarily occurs during winter.",
+      "diet": "Feeds on fish & invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: Yes\n- Filter feeder: No\n- Acclimatisation: Hard\n- Aggressiveness: High\n- Water flow: Intense",
+      "habitat": "It attaches to reef rock, often on a raised outcrop where light and current are strong, rather than burying itself in sediment. The column can be drawn down out of sight when the animal contracts.",
+      "identification": "A broad oral disc carries dense, finger-like tentacles, and the column beneath is often brightly coloured in contrast to them.",
+      "notes": "Lives in symbiosis with clownfish.",
+      "tank_compatibility": "This creature will sting nearby corals, and will consume anything that swims in its grasp. Clownfish have a symbiotic relationship with this creature."
+    },
+    "synonyms": [
+      "Heteractis magnifica"
+    ],
+    "otherNames": [
+      "Magnificent anemone",
+      "Anémone magnifique"
+    ]
+  },
+  {
+    "slug": "cambarellus-patzcuarensis",
+    "commonName": "Mexican Dwarf Crayfish",
+    "scientificName": "Cambarellus patzcuarensis",
+    "family": "Cambaridae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7.5,
+    "phMax": 8,
+    "tempMinC": 22,
+    "tempMaxC": 24,
+    "ghMin": 12,
+    "ghMax": 14,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 5.1,
+    "minTankL": 38,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Largely peaceful to other species sharing their tank but some aquarium hobbyists have experiences that they devour dwarf shrimp if provided with the opportunity to do so.",
+      "diet": "They tend to thrive on a varied diet that contains both meaty (live or frozen worms and pellets formulated for scavenging crustaceans) and herbivorous foods (vegetables or algae-based foods). They also appreciate leaf litter that they can graze on. To ensure that their colors remain bright, incorporate occasional meals of color-enhancing foods rich in natural carotenoid pigments such as the astaxanthene found in Cyclop-Eeze.",
+      "environment_specifics": "Although harmless to most tank inhabitants, these crayfish can nevertheless pose a danger to each other, especially after molting. This makes it imperative to provide ample hiding places or cover in the form of plants, small stacked driftwood, or caves of clay or PVC. A pair will flourish in a five gallon (20-L) tank, or can be part of a larger, peaceful community of small fish and invertebrates.",
+      "feeding_regime": "Feed them small servings of crustacean pellets and vegetable matter on a daily basis.",
+      "habitat": "Lake Pátzcuaro in central Mexico is home to this bottom-dwelling crayfish. Its habitats include lakes and small streams, as well as rivers with a slow current.",
+      "identification": "Most specimens found in the wild are brown, sometimes with a grey or blue tint. Cambarellus patzcuarensis var. \"Orange\" is an orange-coloured mutation often held in aquariums, but this form is rarely found in the wild.",
+      "origin": "They inhabit Lake Patzcuaro in Central Mexico as well as the southern parts of the U.S. Their preferred habitats consist of lakes, small streams and slow-flowing rivers",
+      "sexing": "Adult males are distinguished by the first pair of pleopods, which are rigid with terminal hooks at the forward end (between the last pair of walking legs). In females the first pleopods are flexible and similar to the other four pairs of pleopods.",
+      "tank_compatibility": "They generally coexist harmoniously with small fish and typically refrain from attacking even newborn guppies. However, they may prey on fish eggs or non-swimming larvae, and will scavenge on dead fish. Additionally, some aquarium hobbyists have experienced that these crayfish will also attempt to devour dwarf shrimp such as cherries. It is absolutely essential to provide them with hiding places when they commence molting, as the new shell is soft, allowing even small fish (or other crayfish) to kill them during this period. Volcanic rock riddled with numerous small holes, or short segments of waterlogged bamboo furnish useful molting refuges. Never keep them with loaches or similar fish that explore nooks and crannies since such fish will devour the crayfish during their molt."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Mexican Dwarf Crayfish",
+      "CPO"
+    ]
+  },
+  {
+    "slug": "nassarius-reticulatus",
+    "commonName": "Nassa snail",
+    "scientificName": "Tritia reticulata",
+    "family": "Nassariidae",
+    "order": "Neogastropoda",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "This species is a non-broadcast spawner.  Life cycle does not include trocophore stage.  Also Ref. 833.",
+      "diet": "It is a scavenger, feeding on detritus and leftover food in the sand.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Very easy\n- Aggressiveness: None",
+      "habitat": "It lives on sandy or muddy coastal seabed, typically burying itself in the substrate between feeding bouts.",
+      "identification": "Its 'netted' name refers to a fine, net-like pattern on the shell.",
+      "notes": "It lives in coastal waters in most oceans."
+    },
+    "synonyms": [
+      "Nassarius reticulatus"
+    ],
+    "otherNames": [
+      "Nassa snail",
+      "Nasse réticulée"
+    ]
+  },
+  {
+    "slug": "pentaceraster-cf-cumingi",
+    "commonName": "Panamic cushion star",
+    "scientificName": "Pentaceraster cf. cumingi",
+    "family": "Oreasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Median\n- Aggressiveness: Median",
+      "notes": "Harmful to clams, sponges, molluscs, sea urchins, anemones and algae."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Panamic cushion star",
+      "Etoile coussin"
+    ]
+  },
+  {
+    "slug": "lysmata-wurdemanni",
+    "commonName": "Peppermint Shrimp",
+    "scientificName": "Lysmata wurdemanni",
+    "family": "Lysmatidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 22.2,
+    "tempMaxC": 25.6,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 5.1,
+    "minTankL": 76,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A generally peaceful nocturnal shrimp, they are shy during the day and will hide.",
+      "diet": "Scavenges the bottom, and sifts sand looking for food. Will accept most flake food, live food, and frozen food. Will also eat those pesky Aiptasia Anemones. However, make sure the anemones are no larger than one inch, or else the shrimp will ignore them. If they still ignore them, you can train them by adding to their diet during quarantine. Known to pick dead tissue off of fish and other invertebrates, as well as the dead skin around the cuticles of human hands reaching into the tank.",
+      "environment_specifics": "Keep ammonia and nitrite at 0. Nitrate should be under 10 ppm. Cannot tolerate copper-based medications. Supplement iodine to help aid in moulting.",
+      "feeding_regime": "Feed once per day.",
+      "habitat": "It and its close look-alike relatives occupy reef and coastal marine habitat across the western Atlantic.",
+      "identification": "Creamy-clear in colour with red stripes running down length of body. Can be confused with Camel Shrimp.",
+      "notes": "For the best moults, add iodine to the tank.\nVery sensitive to copper and to changes in salinity and pH.",
+      "sexing": "These shrimp are hermaphrodites.",
+      "tank_compatibility": "Peaceful with most fish, but may be aggressive towards Coral Banded Shrimp."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Peppermint Shrimp",
+      "Veined Shrimp",
+      "Caribbean Cleaner Shrimp",
+      "Crevette barbier de Wurdemann"
+    ]
+  },
+  {
+    "slug": "lysmata-debelius",
+    "commonName": "Peppermint shrimp",
+    "scientificName": "Lysmata debelius",
+    "family": "Lysmatidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 5,
+    "minTankL": 95,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A peaceful shrimp, will set up a 'cleaning station' where passing fish will pause to have parasites and dead tissue removed.",
+      "breeding": "Any two individuals can mate, as these shrimp are hermaphrodites. They brood their eggs and produce batches of larvae each week.",
+      "diet": "Like other cleaner shrimp, it feeds on parasites and dead tissue picked from fish, as well as scavenged detritus.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Median\n- Aggressiveness: None",
+      "feeding_regime": "They will clean passing fish.",
+      "habitat": "It is native to Indo-Pacific coral reef habitat, typically sheltering in caves and crevices during the day.",
+      "identification": "It is coloured a vivid red, the feature behind its alternative names of fire shrimp and blood shrimp.",
+      "notes": "Keep as a pair.",
+      "sexing": "These shrimp are hermaphroditic. L. debelius is a hermaphrodite and therefore any two individuals may mate. The hatching of eggs, moulting, and copulation cycle is identical to that of Lysmata wurdemanni, yielding weekly batches of zoeae from each pair.",
+      "tank_compatibility": "They are best kept in pairs. More can result in territory problems. Less can lead to the shrimp being shy. Do not keep with aggressive fish or invertebrates that may harm it."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Peppermint shrimp",
+      "Crevette cardinale"
+    ]
+  },
+  {
+    "slug": "rhynchocinetes-durbanensis",
+    "commonName": "Peppermint shrimp",
+    "scientificName": "Rhynchocinetes durbanensis",
+    "family": "Rhynchocinetidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 5,
+    "minTankL": 95,
+    "difficulty": "challenging",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Peaceful towards fish and other invertebrates.",
+      "breeding": "Females carry several hundred to well over a thousand eggs at a time, with the eggs hatching after about nine days in warmer water or up to eighteen days in cooler conditions.",
+      "diet": "Like other shrimp of this type, it scavenges detritus and small food particles from the reef.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No",
+      "feeding_regime": "Once a day.",
+      "habitat": "It lives in hollows and crevices on reef habitat at depths from 5 to 35 metres, usually in groups of dozens of individuals.",
+      "identification": "The body is translucent, marked with red and white lines and numerous white spots, with a distinctive Y-shaped white mark on the front of the carapace; dominant males develop noticeably larger front claws than females.",
+      "sexing": "The males of this species tend to have larger claws than the females.",
+      "tank_compatibility": "Not entirely reef-safe, do not keep with zooanthids or other soft corals. Can be a target for aggressive fish or other invertebrates. Prefers to be kept in groups."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Peppermint shrimp",
+      "Camel shrimp",
+      "Crevette danseuse"
+    ]
+  },
+  {
+    "slug": "rhynchocinetes-sp",
+    "commonName": "Peppermint shrimp",
+    "scientificName": "Rhynchocinetes sp.",
+    "family": "Rhynchocinetidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": 5,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Peppermint shrimp",
+      "Camel shrimp",
+      "Crevette danseuse"
+    ]
+  },
+  {
+    "slug": "alpheus-djiddensis",
+    "commonName": "Pistol shrimp",
+    "scientificName": "Alpheus djeddensis",
+    "family": "Alpheidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "Dangerous to small fish."
+    },
+    "synonyms": [
+      "Alpheus djiddensis"
+    ],
+    "otherNames": [
+      "Pistol shrimp",
+      "Snapping shrimp",
+      "Crevette pistolet",
+      "Crevette-clap"
+    ]
+  },
+  {
+    "slug": "alpheus-randalli",
+    "commonName": "Pistol shrimp",
+    "scientificName": "Alpheus randalli",
+    "family": "Alpheidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Females carry eggs beneath the abdomen, but the larvae are rarely reared in home aquaria.",
+      "diet": "Scavenges small food items around its burrow.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It occupies burrows in sand and rubble near reefs in the Indian Ocean and the Marquesas. A tank should provide a deep bed of mixed sand and rubble so that a stable burrow can be excavated.",
+      "identification": "A small shrimp with a transparent or white body carrying conspicuous red markings.",
+      "notes": "Dangerous to small fish. Lives in symbiosis with a goby of the genus Stenogobiops.",
+      "tank_compatibility": "Give this shrimp its goby partner and a deep bed of sand mixed with rubble. It digs and maintains the burrow the pair shares."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Pistol shrimp",
+      "Snapping shrimp",
+      "Crevette pistolet de Randall"
+    ]
+  },
+  {
+    "slug": "alpheus",
+    "commonName": "Pistol shrimp",
+    "scientificName": "Alpheus",
+    "family": "Alpheidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "Dangerous to small fish. Lives in symbiosis with a goby of the genus Stenogobiops."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Pistol shrimp",
+      "Snapping shrimp",
+      "Crevette pistolet",
+      "Crevette-clap"
+    ]
+  },
+  {
+    "slug": "polycarpa",
+    "commonName": "Polycarpa",
+    "scientificName": "Polycarpa",
+    "family": "Styelidae",
+    "order": "Stolidobranchia",
+    "className": "Ascidiacea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Polycarpa",
+      "Ascidie géante"
+    ]
+  },
+  {
+    "slug": "neopetrolisthes-maculatus",
+    "commonName": "Porcelain crabs",
+    "scientificName": "Neopetrolisthes maculatus",
+    "family": "Porcellanidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives closely associated with a host sea anemone on coral reef habitat across the Indo-Pacific, rarely straying far from its shelter.",
+      "identification": "It is small and delicately built, with a smooth, porcelain-like shell and colourful markings.",
+      "notes": "Keep as a pair. It will live in symbiosis with large anemones (Heteractis, Entacmaea, Stichodactyla).",
+      "tank_compatibility": "A host anemone's stinging tentacles shelter this crab, providing protection without harming it. Keep it with a suitable host anemone or a coral that offers similar shelter."
+    },
+    "synonyms": [
+      "Neopetrolisthes oshimai"
+    ],
+    "otherNames": [
+      "Porcelain crabs",
+      "Crabe porcelaine des anémones",
+      "Crabe porcelaine"
+    ]
+  },
+  {
+    "slug": "procambarus-sp",
+    "commonName": "Procambarus sp",
+    "scientificName": "Procambarus sp.",
+    "family": "Cambaridae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7,
+    "phMax": 7,
+    "tempMinC": 18,
+    "tempMaxC": 30,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 12,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "notes": "Note: this species reproduces by parthenogenesis (there are only females)."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Procambarus sp",
+      "Ecrevisse marbrée"
+    ]
+  },
+  {
+    "slug": "enoplometopus-daumi",
+    "commonName": "Purple lobster",
+    "scientificName": "Enoplometopus daumi",
+    "family": "Enoplometopidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 8,
+    "minTankL": 132,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Should not be trusted with small fishes, and invertebrates.",
+      "diet": "Omnivorous; it will not bother sleeping wrasses, however, it is not to be trusted with small fishes, and invertebrates.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "feeding_regime": "Daily.",
+      "identification": "Is purple to orange with red spots; unlike Enoplometopus debelius, it is a lighter purple, and has less purple, which is most prominent on the chelae.",
+      "notes": "Dangerous to fish smaller than 2 cm.\nCalcium 400-450, magnesium 1200-1350.",
+      "sexing": "Requires close examination."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Purple lobster",
+      "Homard violet"
+    ]
+  },
+  {
+    "slug": "enoplometopus-debelius",
+    "commonName": "Purple lobster",
+    "scientificName": "Enoplometopus debelius",
+    "family": "Enoplometopidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 8,
+    "minTankL": 189,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Will not bother sleeping wrasses; however, be careful when keeping it, as it may eat small fishes, and invertebrates.",
+      "diet": "Omnivorous; will scavenge, but supplementation is best.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "feeding_regime": "Daily.",
+      "identification": "Is white to lavender, with violet or orange spots; unlike Enoplometopus daumi, this lobster is more purple, with the purple being darker.",
+      "notes": "Dangerous to fish smaller than 2 cm.\nCalcium 400-450, magnesium 1200-1350.",
+      "sexing": "Requires close examination",
+      "tank_compatibility": "Peaceful"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Purple lobster",
+      "Homard violet"
+    ]
+  },
+  {
+    "slug": "lysmata-rathbunae",
+    "commonName": "Rathbun cleaner shrimp",
+    "scientificName": "Lysmata rathbunae",
+    "family": "Lysmatidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 5,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Median\n- Aggressiveness: None",
+      "notes": "Keep as a pair. For the best moults, add iodine to the tank.\nVery sensitive to copper and to changes in salinity and pH."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Rathbun cleaner shrimp",
+      "Crevette nettoyeuse"
+    ]
+  },
+  {
+    "slug": "perisesarma-bidens",
+    "commonName": "Red Claw Crab",
+    "scientificName": "Parasesarma bidens",
+    "family": "Sesarmidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Brackish"
+    ],
+    "phMin": 7.5,
+    "phMax": 8.5,
+    "tempMinC": 20,
+    "tempMaxC": 28,
+    "ghMin": 8,
+    "ghMax": 12,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": 1.001,
+    "sgMax": 1.025,
+    "maxSizeCm": 10.2,
+    "minTankL": 76,
+    "difficulty": "challenging",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Red Claw Crabs are very good escape artists, and will take advantage of any opportunity to escape from the aquarium they are kept in. They can easily climb up airline tubing and filter tubes, so a tight fitting lid is essential. They can be kept with fish, but it is not a good idea to do this. They will catch and eat small fish if given the opportunity. Avoid keeping them with bottom dwellers or long finned fish at all costs. In a planted tank they will snip pieces off the plants and eat them. Adding a weighted piece of lettuce will allow them to drag it off and graze in private.",
+      "diet": "An omnivorous crab which will take most foods including blanched vegetables, flakes and pellets, brine shrimp, bloodworm and fish.",
+      "environment_specifics": "Must have access to an area above the water line, and prefers brackish conditions, an SG of 1.005 is sufficient. A secure fitting lid is essential as these are excellent escape artists. Red crabs are particularly sensitive to copper, which is an ingredient in many fish-disease treatments and snail-eradication chemicals, avoid at all costs.",
+      "feeding_regime": "Feed once or twice a day.",
+      "identification": "Flattened deep red/brown shell with protruding eye stalks and 2 equal-sized orange to bright red claws.",
+      "sexing": "Males are more brightly coloured than females. Visible from the inferior surface, females have a wide abdomen, nearly the width of the abdomen, in which she carries her eggs, when gravid, whereas males have a very narrow abdomen.",
+      "tank_compatibility": "Really best kept in species tanks and can live with other crabs but may fight with other crabs if not enough space to set up territories, but if kept with fish they must not be kept with long-finned fish, bottom dwellers or small fish species. Top dwelling and fast-swimming fish that prefer brackish conditions only."
+    },
+    "synonyms": [
+      "Sesarma bidens",
+      "Perisesarma bidens"
+    ],
+    "otherNames": [
+      "Red Claw Crab",
+      "Red Crab",
+      "Thai Crab"
+    ]
+  },
+  {
+    "slug": "cherax-quadricarinatus",
+    "commonName": "Red Claw Crayfish",
+    "scientificName": "Cherax quadricarinatus",
+    "family": "Parastacidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7,
+    "phMax": 8.5,
+    "tempMinC": 23,
+    "tempMaxC": 28,
+    "ghMin": 5,
+    "ghMax": 25,
+    "khMin": 3,
+    "khMax": 18,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 35,
+    "minTankL": 95,
+    "difficulty": "easy",
+    "temperament": "semi_aggressive",
+    "diet": "omnivore",
+    "groupMin": 1,
+    "texts": {
+      "behaviour": "- Big and opportunistic\n- Escape artist\n- Males flash red claws",
+      "breeding": "Crayfish mature at 6–12 months. The female approaches the male to start courtship. She carries 300–1,000 eggs under her tail for six to eight weeks. After hatching, the young stay with her for 7–10 days before becoming independent.\n\nMature at 6–12 months; 300–1,000 eggs incubated 6–8 weeks; juveniles cannibalistic.",
+      "diet": "Opportunistic — plant and animal matter",
+      "environment_specifics": "In their native range, Redclaw inhabit a diversity of freshwater habitats including still ponds, small creeks, isolated rock pools and fast flowing rivers. Although native to tropical and subtropical bioregions, they can tolerate a broad temperature range, low dissolved oxygen concentrations and crowded conditions. Plenty of cover should be included in the aquarium, including both rocks and plants (Although the plants will not last long as the cray gets larger). After moulting the crayfish is vulnerable to attack and consumption by others. If the exuvia (shed exoskeleton) is removed from the tank after shedding, the crayfish will likely die as this shed will be consumed for vital calcium. If your water has enough calcium in it this will not be an issue however.",
+      "feeding_regime": "Feed once or twice a day - supplementing when necessary.",
+      "habitat": "Lives in slow rivers, lakes and still waters around the Gulf of Carpentaria. It prefers murky water and rocky ground with plenty of caves, but also turns up in irrigation channels, fast streams and even brackish lagoons.",
+      "identification": "Dark blue body with beige and red-brown spots; males carry a red patch on the claws.",
+      "sexing": "Males grow larger, with bigger, longer claws that carry a red patch on the outer edge. Males have genital openings at the base of the fifth pair of legs and females at the third pair. Compare crayfish of the same size for the clearest difference.\n**Male** — Larger, broad claws with a red patch\n**Female** — Smaller claws, no red patch",
+      "tank_compatibility": "**Good with** — Species-only tanks\n\n**Avoid** — Frogs; Snails; Fish; Smaller crayfish",
+      "tank_setup": "- 120 L+ with a secure lid\n- Many shelters for juveniles\n- 15–20 % weekly water changes"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Red Claw Crayfish",
+      "Australian Red Clawed Crayfish",
+      "Redclaw Crayfish",
+      "Red Clawed Yabby",
+      "Queensland Red Claw",
+      "Tropical Blue Crayfish",
+      "Freshwater Blueclaw Crayfish"
+    ]
+  },
+  {
+    "slug": "caridina-gracilirostris",
+    "commonName": "Red Nose Shrimp",
+    "scientificName": "Caridina gracilirostris",
+    "family": "Atyidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7,
+    "phMax": 8,
+    "tempMinC": 23,
+    "tempMaxC": 27,
+    "ghMin": 4,
+    "ghMax": 15,
+    "khMin": 1,
+    "khMax": 10,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 4.5,
+    "minTankL": 19,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": 10,
+    "texts": {
+      "behaviour": "- Groups of 10+\n- Unmistakable red rostrum\n- Not for beginner shrimp keepers",
+      "breeding": "Sexual maturity occurs around six months of age. Females produce 130-700 oblong eggs that shift from greenish to yellow-green during development. Larvae undergo five to six stages before maturing into adults. Rearing presents challenges since larvae require microscopic foods and can be raised using green algae water or commercial microfoods.\n\n130–700 larvae per hatch; 5–6 larval stages.",
+      "diet": "Scavenger — algae, biofilm, vegetables, shrimp pellets",
+      "environment_specifics": "This Shrimp prefers planted aquariums. Slightly soft (GH 6-10dh) water is preferred (if the GH is too low they can't make their carapace). They are extremely sensitive to ammonia, nitrite and an excess of nitrate, and as such should only be added to a cycled tank. A small level of Iodine in the water is probably recommend to help them moult. This can be supplied via normal fish food or via typical health food shop Kelp tablets.",
+      "feeding_regime": "Supplementary feedings when necessary depending on the algae content and amount of excess fish food in the environment.",
+      "habitat": "This species inhabits slow-moving freshwater regions across Southeast Asia, Madagascar, and the Pacific, preferring streams, rivers, lakes and marshy areas densely populated with submerged, floating or emergent aquatic vegetation in locations like Malaysia, Indonesia, Thailand and surrounding regions.",
+      "identification": "Semi-transparent slender body, yellow dorsal stripe, red lateral line and a long upturned red rostrum.",
+      "sexing": "Female Red Nose Shrimp are noticeably larger with more expansive abdomens and longer pleopods compared to males. Males are smaller and slimmer in body shape, and typically display slightly brighter striping patterns than their female counterparts.\n**Male** — Smaller, slimmer, brighter stripes\n**Female** — Larger, expanded abdomen, longer pleopods",
+      "tank_compatibility": "**Good with** — Small peaceful fish; Other shrimp\n\n**Avoid** — Predatory fish",
+      "tank_setup": "- Large, thoroughly cycled tank\n- Varied diet incl. microfoods\n- Green water/microfoods for larvae"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Red Nose Shrimp",
+      "Pinocchio Shrimp",
+      "Rhino Shrimp",
+      "Rudolph Shrimp",
+      "Mosquito Shrimp",
+      "Rocket Shrimp",
+      "Needlenose Caridina"
+    ]
+  },
+  {
+    "slug": "sesarma-mederi",
+    "commonName": "Red claw",
+    "scientificName": "Episesarma mederi",
+    "family": "Sesarmidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "phMin": 7,
+    "phMax": 8,
+    "tempMinC": 21,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": null,
+    "khMax": null,
+    "sgMin": null,
+    "sgMax": null,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "notes": "Keep in an aqua-terrarium."
+    },
+    "synonyms": [
+      "Sesarma mederi"
+    ],
+    "otherNames": [
+      "Red claw",
+      "Crabe des mangroves",
+      "Crabe rouge"
+    ]
+  },
+  {
+    "slug": "calcinus-elegans",
+    "commonName": "Red leg hermit",
+    "scientificName": "Calcinus elegans",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 2,
+    "minTankL": 114,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Part of the clean-up crew, it will eat many kinds of algae and sift the sand. Its diet can be supplemented with dried seaweed.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "identification": "Blue legs striped with black bands. Long eye stalks, lower half blue, upper half orange. Bright orange antennae. A colour variant of this species can be found in the Hawaiian Islands. It sports black and orange legs instead of the normal black and blue legs. This variation is commonly known as the \"Halloween Hermit\".",
+      "notes": "Calcium 400-450, magnesium 1200-1350.",
+      "tank_compatibility": "Can be aggressive towards snails."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Red leg hermit",
+      "Hermite élégant"
+    ]
+  },
+  {
+    "slug": "calcinus",
+    "commonName": "Red leg hermit",
+    "scientificName": "Calcinus",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 4,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Very easy\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Red leg hermit",
+      "Hermite à pinces oranges"
+    ]
+  },
+  {
+    "slug": "enoplometopus-sp",
+    "commonName": "Reef lobster",
+    "scientificName": "Enoplometopus sp.",
+    "family": "Enoplometopidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "Dangerous to fish smaller than 2 cm.\nCalcium 400-450, magnesium 1200-1350."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Reef lobster",
+      "Homard"
+    ]
+  },
+  {
+    "slug": "echinometra-lucunter",
+    "commonName": "Rock boring urchin",
+    "scientificName": "Echinometra lucunter",
+    "family": "Echinometridae",
+    "order": "Camarodonta",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It spawns by releasing gametes into the water and is not reared in home aquaria.",
+      "diet": "Grazes algae from rock surfaces.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It occupies very shallow rock in the western Atlantic and Caribbean, wearing a burrow into the substrate. Captive systems should provide solid rock and algal growth to graze.",
+      "identification": "A stout urchin with relatively short, thick spines suited to life wedged in rock.",
+      "notes": "Harmful or dangerous to corals.",
+      "tank_compatibility": "This urchin bores a hollow in rock, emerging from it to graze. Its gradual rasping of the rockwork makes a tank centred on fish a better choice than a delicate reef."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Rock boring urchin",
+      "Oursin perforant"
+    ]
+  },
+  {
+    "slug": "echinometra-viridis",
+    "commonName": "Rock boring urchin",
+    "scientificName": "Echinometra viridis",
+    "family": "Echinometridae",
+    "order": "Camarodonta",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 20,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Reproduction is by broadcast spawning, and larvae are not raised at home.",
+      "diet": "Grazes algae from reef rock.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It is found on shallow reefs in the western Atlantic and Caribbean, tucked into crevices between feeding bouts. Aquaria should provide solid rock with plenty of hiding places.",
+      "identification": "A small urchin with moderately short spines, often greenish in tone.",
+      "notes": "Harmful or dangerous to corals.",
+      "tank_compatibility": "Daytime shelter in crevices lets this urchin graze over the surrounding rock. That grazing wears at the rockwork, so robust systems suit it better than a finely arranged reef."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Rock boring urchin",
+      "Oursin perforant"
+    ]
+  },
+  {
+    "slug": "archaster-typicus",
+    "commonName": "Sand Sifting Star",
+    "scientificName": "Archaster typicus",
+    "family": "Archasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 7,
+    "khMax": 7,
+    "sgMin": 1.021,
+    "sgMax": 1.026,
+    "maxSizeCm": 15,
+    "minTankL": 757,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Will sift through substrate looking for food.",
+      "breeding": "Pairs are often seen in a pseudo-copulatory position before spawning, though larvae are not reared at home.",
+      "diet": "Feeds on detritus and small organisms taken from sand.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "feeding_regime": "Archaster typicus feeds by sifting through substrate. If there's not enough food it will starve, an unfortunately common occurrence in captivity.",
+      "habitat": "It lives in shallow Indo-Pacific waters on sand and silty bottoms, frequently burrowing below the surface. Aquaria need a deep, established sand bed rather than a thin decorative layer.",
+      "identification": "A five-armed starfish with a flattened profile and sand-toned mottling that suits life in soft substrate.",
+      "tank_compatibility": "The Sand Sifting Sea Star is reef compatible."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sand Sifting Star"
+    ]
+  },
+  {
+    "slug": "lysmata-amboinensis",
+    "commonName": "Scarlet Skunk Cleaner Shrimp",
+    "scientificName": "Lysmata amboinensis",
+    "family": "Lysmatidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.2,
+    "phMax": 8.4,
+    "tempMinC": 22.2,
+    "tempMaxC": 25.6,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 5.1,
+    "minTankL": 57,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "A peaceful shrimp, will set up a 'cleaning station' where passing fish will pause to have parasites and dead tissue removed.",
+      "diet": "Removes dead tissue and parasites from passing fish. They will also clean your hand while you do tank maintenance.",
+      "environment_specifics": "It will not tolerate copper or high levels of nitrates in the aquarium, but will require correct levels of iodine in the water to promote proper moulting.",
+      "feeding_regime": "Will pick at passing fish.",
+      "habitat": "It is widespread across tropical reef ecosystems, generally found at depths between 5 and 40 metres.",
+      "identification": "This shrimp has a pale yellow body and legs with two bold red stripes running down its back with a white stripe dividing the two. There are two white spots at the end of its tail. It can be mistaken for the Lysmata grabhami, but the L. grabhami does not have these spots.",
+      "notes": "For the best moults, add iodine to the tank.\nIt can be dangerous to small clams.\nVery sensitive to copper and to changes in salinity and pH.\nIn good conditions it can moult every two weeks.",
+      "sexing": "These shrimp are hermaphroditic.",
+      "tank_compatibility": "Peaceful shrimp that will 'clean' fish. Do not keep with aggressive fish or other invertebrates that may eat or attack it. The shrimp can be kept singly or in groups."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Scarlet Skunk Cleaner Shrimp",
+      "Indo-Pacific White-Banded Cleaner Shrimp",
+      "Indo-Pacific White-Striped Cleaner Shrimp",
+      "Scarlet Cleaner Shrimp",
+      "Skunk Cleaner Shrimp",
+      "Crevette nettoyeuse"
+    ]
+  },
+  {
+    "slug": "pseudocolochirus-violaceus",
+    "commonName": "Sea apple",
+    "scientificName": "Pseudocolochirus violaceus",
+    "family": "Cucumariidae",
+    "order": "Dendrochirotida",
+    "className": "Holothuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "It is a filter feeder, using its tentacles to capture plankton and fine organic particles from the water.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: Yes\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Very hard\n- Aggressiveness: None",
+      "habitat": "It lives on reef substrate across the Indo-Pacific, typically in areas with good water flow to support its filter feeding.",
+      "identification": "It has a rounded, colourful body and a crown of branched, feathery tentacles used for feeding, along with numerous tube feet.",
+      "notes": "Toxic or dangerous to fish."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sea apple"
+    ]
+  },
+  {
+    "slug": "tripneustes-gratilla",
+    "commonName": "Sea egg",
+    "scientificName": "Tripneustes gratilla",
+    "family": "Toxopneustidae",
+    "order": "Camarodonta",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 8,
+    "minTankL": 208,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Like other sea urchins, it grazes algae from rock and reef surfaces.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives on reef substrate at depths of 2 to 30 metres across a wide range spanning the Indo-Pacific, Hawaii, the Red Sea and the Bahamas.",
+      "identification": "It grows to 10 to 15 cm across, with relatively short spines compared with some other sea urchins.",
+      "notes": "Harmful or dangerous to corals.\nIt does not tolerate high nitrate levels."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sea egg",
+      "Oursin bonnet de prêtre",
+      "Oursin blanc"
+    ]
+  },
+  {
+    "slug": "didemnum-molle",
+    "commonName": "Sea squirt",
+    "scientificName": "Didemnum molle",
+    "family": "Didemnidae",
+    "order": "Aplousobranchia",
+    "className": "Ascidiacea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "breeding": "Colonies increase by budding and can slowly spread in a settled aquarium.",
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No",
+      "habitat": "It grows on reef surfaces in the Red Sea and the tropical Indo-Pacific. Aquaria should offer moderate flow and a mature system with a good level of suspended particles.",
+      "identification": "A barrel-shaped colonial tunicate with a greenish tinge and a single opening at the top of each urn.",
+      "notes": "It feeds on suspended and dissolved organic matter, bacteria and cultured phytoplankton. Add iodine and trace elements."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sea squirt",
+      "Synascidie"
+    ]
+  },
+  {
+    "slug": "thor-amboinensis",
+    "commonName": "Sexy shrimp",
+    "scientificName": "Thor amboinensis",
+    "family": "Thoridae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 3,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "It feeds on small particles of food and mucus produced by its host invertebrate, as well as scavenged debris.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "habitat": "It lives symbiotically on corals, anemones and other invertebrates in shallow reef communities across the Indo-West Pacific and parts of the Atlantic.",
+      "identification": "It is small, with a habit of holding its abdomen raised and rocking it side to side while perched on its host.",
+      "notes": "It is sensitive to changes in pH and salinity, and to a lack of oxygen.",
+      "tank_compatibility": "This shrimp lives with host corals, anemones and other invertebrates on shallow reefs. A corkscrew anemone is one suitable aquarium host."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sexy shrimp",
+      "Crevette Thor d'Amboine"
+    ]
+  },
+  {
+    "slug": "calappa",
+    "commonName": "Shame-faced crab",
+    "scientificName": "Calappa",
+    "family": "Calappidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 12,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "aggressive",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: High",
+      "notes": "Unsuitable for a reef tank. Dangerous to invertebrates (snails) and small fish.\nFound in warm and temperate seas worldwide."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Shame-faced crab",
+      "Fountain crab",
+      "Crabe honteux"
+    ]
+  },
+  {
+    "slug": "heterocentrotus-mammillatus",
+    "commonName": "Slate pencil urchin",
+    "scientificName": "Heterocentrotus mamillatus",
+    "family": "Echinometridae",
+    "order": "Camarodonta",
+    "className": "Echinoidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "It spawns by releasing gametes into the water; larvae are not reared at home.",
+      "diet": "Grazes algae and encrusting growth.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "habitat": "It lives on tropical Indo-Pacific reefs, jamming itself into holes and crevices by day. Aquaria should provide firm rockwork with gaps sized for it to shelter in.",
+      "identification": "A distinctive urchin with stout, cylindrical, blunt-ended spines, usually reddish in colour.",
+      "notes": "Harmful or dangerous to corals."
+    },
+    "synonyms": [
+      "Heterocentrotus mammillatus"
+    ],
+    "otherNames": [
+      "Slate pencil urchin",
+      "Oursin crayon"
+    ]
+  },
+  {
+    "slug": "camposcia-retusa",
+    "commonName": "Spider crab",
+    "scientificName": "Camposcia retusa",
+    "family": "Inachidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "semi_aggressive",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Females carry eggs beneath the abdomen, but the larvae are not reared in home aquaria.",
+      "diet": "An omnivorous scavenger.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: Median",
+      "habitat": "It lives among reef rubble and rock where sponges and other encrusting organisms are plentiful for decoration. Aquaria should provide caves and overhangs plus material it can attach to itself.",
+      "identification": "A long-legged spider crab whose body is obscured by living sponges and corals it fixes to itself.",
+      "notes": "Dangerous to some invertebrates. It cuts pieces from sponges, algae, zoanthids and soft corals to camouflage itself.",
+      "tank_compatibility": "Living sponges and corals are attached to this crab's body as camouflage, so small coral fragments may be taken from the aquascape. A reef crowded with corals is a poor choice for it."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Spider crab",
+      "Decorator crab",
+      "Araignée camouflée"
+    ]
+  },
+  {
+    "slug": "ophiothrix-fragilis",
+    "commonName": "Sponge brittle star",
+    "scientificName": "Ophiothrix fragilis",
+    "family": "Ophiotrichidae",
+    "order": "Amphilepidida",
+    "className": "Ophiuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "detritivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Very hard\n- Aggressiveness: None",
+      "habitat": "It lives on coastal seabed habitat around western Europe and South Africa, often forming dense aggregations on suitable substrate.",
+      "identification": "As one of its names suggests, the arms have a fine, hair-like texture.",
+      "notes": "Offer sponges or gorgonians."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sponge brittle star",
+      "Ophiure des éponges"
+    ]
+  },
+  {
+    "slug": "ophiothrix-sp",
+    "commonName": "Sponge brittle star",
+    "scientificName": "Ophiothrix sp.",
+    "family": "Ophiotrichidae",
+    "order": "Amphilepidida",
+    "className": "Ophiuroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "detritivore",
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Very hard\n- Aggressiveness: None",
+      "habitat": "Related Ophiothrix species live on coral reef habitat such as that of the Caribbean Sea and Gulf of Mexico, sheltering in rock crevices by day.",
+      "notes": "Offer sponges or gorgonians."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Sponge brittle star",
+      "Ophiure des éponges"
+    ]
+  },
+  {
+    "slug": "linckia-multiflora",
+    "commonName": "Spotted Linckia",
+    "scientificName": "Linckia multifora",
+    "family": "Ophidiasteridae",
+    "order": "Valvatida",
+    "className": "Asteroidea",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.026,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: Yes\n- Acclimatisation: Hard\n- Aggressiveness: None",
+      "notes": "May be harmful to sponges."
+    },
+    "synonyms": [
+      "Linckia multiflora"
+    ],
+    "otherNames": [
+      "Spotted Linckia",
+      "Comète de mer"
+    ]
+  },
+  {
+    "slug": "dardanus-gemmatus",
+    "commonName": "Spotted hermit crab",
+    "scientificName": "Dardanus gemmatus",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Females carry eggs beneath the abdomen; the larvae are not reared in home aquaria.",
+      "diet": "An omnivorous scavenger that also takes small live prey.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: High",
+      "habitat": "It occurs around tropical reefs throughout the Indo-Pacific at depths of about 2 to 100 m. Aquaria should offer stable rockwork, open sand and a supply of large spare shells.",
+      "identification": "A sizeable hermit crab with a spotted body and stout claws.",
+      "notes": "It lives with a commensal anemone. Unsuitable for a reef tank, and dangerous to invertebrates and to slow or sluggish fish.\nCalcium 400-450, magnesium 1200-1350.",
+      "tank_compatibility": "Snails are potential prey, and loose rockwork can be overturned by this large hermit crab. It is unsuitable for a reef tank and needs a roomy aquarium with large empty shells to choose from."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Spotted hermit crab",
+      "Bernard l'hermite à bijoux"
+    ]
+  },
+  {
+    "slug": "dardanus-megistos",
+    "commonName": "Spotted hermit crab",
+    "scientificName": "Dardanus megistos",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 30,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "aggressive",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: High",
+      "notes": "Unsuitable for a reef tank, and dangerous to invertebrates.\nIt uses the shells of Turbo and Strombus snails.\nCalcium 400-450, magnesium 1200-1350."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Spotted hermit crab",
+      "Bernard l'hermite rouge",
+      "Bernard l'hermite à taches blanches"
+    ]
+  },
+  {
+    "slug": "dardanus-pedunculatus",
+    "commonName": "Spotted hermit crab",
+    "scientificName": "Dardanus pedunculatus",
+    "family": "Diogenidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 15,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "aggressive",
+    "diet": "omnivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "Eggs are carried by the female on the abdomen, but the larvae are not raised in home aquaria.",
+      "diet": "An omnivorous scavenger.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: No\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: Yes\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: High",
+      "habitat": "It is found in the Indo-Pacific at depths of up to roughly 27 m on reef and sandy ground. A tank should provide open sand, stable rock and larger shells to grow into.",
+      "identification": "A robust hermit crab, typically carrying one or more sea anemones fixed to its shell.",
+      "notes": "It lives with a commensal anemone. Unsuitable for a reef tank, and dangerous to invertebrates and to slow or sluggish fish.\nCalcium 400-450, magnesium 1200-1350.",
+      "tank_compatibility": "A large, destructive hermit crab that is unsuitable for a reef tank, it needs ample space and big spare shells. It carries protective anemones on its shell and transfers them when moving to a larger one."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Spotted hermit crab",
+      "Hermite à yeux verts"
+    ]
+  },
+  {
+    "slug": "astraea",
+    "commonName": "Star nail",
+    "scientificName": "Astraea",
+    "family": "Turbinidae",
+    "order": "Trochida",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "very_easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "breeding": "They spawn by releasing gametes into the water, and are not reared in home aquaria.",
+      "diet": "Grazes film and short filamentous algae.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: Yes\n- Acclimatisation: Very easy\n- Aggressiveness: None",
+      "habitat": "These snails live on rock and reef surfaces in warm seas, where they graze the algal film. In the aquarium they need plenty of rock and glass carrying algae to work over.",
+      "identification": "A turban snail with a conical, often ridged shell and a broad muscular foot.",
+      "notes": "Careful, it may be attacked and killed by hermit crabs. Commonly used to control algae."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Star nail",
+      "Astrée"
+    ]
+  },
+  {
+    "slug": "spondylus-varius",
+    "commonName": "Thorny oyster",
+    "scientificName": "Spondylus varius",
+    "family": "Spondylidae",
+    "order": "Pectinida",
+    "className": "Bivalvia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.024,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "difficult",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on filter feeder.",
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: Yes\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Hard\n- Aggressiveness: None"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Thorny oyster",
+      "Spondyle"
+    ]
+  },
+  {
+    "slug": "cerianthus",
+    "commonName": "Tube dwelling anemone",
+    "scientificName": "Cerianthus",
+    "family": "Cerianthidae",
+    "order": null,
+    "className": "Anthozoa",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 26,
+    "tempMaxC": 28,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": null,
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on phytoplankton.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: No\n- Filter feeder: No\n- Aggressiveness: None\n- Water flow: Median",
+      "habitat": "Members of the genus occur worldwide, living with the body sunk into a fibrous tube set in sand or mud. Only the tentacle crown is normally visible above the sea bed.",
+      "identification": "Two sets of tentacles surround the mouth, a long outer ring and a shorter inner one, spreading above the buried tube."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Tube dwelling anemone",
+      "Cérianthe",
+      "Anémone tube"
+    ]
+  },
+  {
+    "slug": "pachycerianthus-spp",
+    "commonName": "Tube dwelling anemone",
+    "scientificName": "Pachycerianthus spp.",
+    "family": "Cerianthidae",
+    "order": "Ceriantharia",
+    "className": "Hexacorallia",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": null,
+    "minTankL": null,
+    "difficulty": "moderate",
+    "temperament": "peaceful",
+    "diet": null,
+    "groupMin": null,
+    "texts": {
+      "diet": "Feeds on phytoplankton.",
+      "environment_specifics": "**Reef & compatibility**\n- Photosynthetic: No\n- Filter feeder: No\n- Acclimatisation: Median\n- Water flow: Median"
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Tube dwelling anemone",
+      "Pachycérianthe",
+      "Anémone tube"
+    ]
+  },
+  {
+    "slug": "turbo-fluctuosa",
+    "commonName": "Turbo Snail",
+    "scientificName": "Turbo fluctuosus",
+    "family": "Turbinidae",
+    "order": "Trochida",
+    "className": "Gastropoda",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.2,
+    "phMax": 8.5,
+    "tempMinC": 22.2,
+    "tempMaxC": 26.7,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.023,
+    "sgMax": 1.025,
+    "maxSizeCm": 5.1,
+    "minTankL": 45,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "herbivore",
+    "groupMin": null,
+    "texts": {
+      "behaviour": "Will be found constantly grazing around the tank. Must be observed regularly as if this snail falls on it's back, it will not be able to right itself.",
+      "diet": "Grazes on algae, mainly cyanobacteria and diatoms. Diet can be supplemented with blanched spinach or lettuce, vegetable based tablet foods and dried seaweed.",
+      "environment_specifics": "Can be sensitive to water quality, will not tolerate high nitrates or any copper-based medication in the tank. All rock work in the tank should be well secured, since this snail is capable of rearranging your aquascaping[1].",
+      "identification": "Similar to the Astraea tecta, but the shell is shorter and is generally larger.",
+      "sexing": "Not possible to distinguish between males and females.",
+      "tank_compatibility": "Peaceful reef-friendly snail. An essential part of the clean-up crew. Avoid keeping with aggressive invertebrates such as Mantis shrimp."
+    },
+    "synonyms": [
+      "Turbo fluctuosa"
+    ],
+    "otherNames": [
+      "Turbo Snail",
+      "Top Shell",
+      "Turban Snail",
+      "Turbo"
+    ]
+  },
+  {
+    "slug": "enoplometopus-voigtmanni",
+    "commonName": "Voigtmann's reef lobster",
+    "scientificName": "Enoplometopus voigtmanni",
+    "family": "Enoplometopidae",
+    "order": "Decapoda",
+    "className": "Malacostraca",
+    "waterTypes": [
+      "Seawater"
+    ],
+    "phMin": 8.1,
+    "phMax": 8.4,
+    "tempMinC": 24,
+    "tempMaxC": 26,
+    "ghMin": null,
+    "ghMax": null,
+    "khMin": 8,
+    "khMax": 12,
+    "sgMin": 1.02,
+    "sgMax": 1.025,
+    "maxSizeCm": 10,
+    "minTankL": null,
+    "difficulty": "easy",
+    "temperament": "peaceful",
+    "diet": "carnivore",
+    "groupMin": null,
+    "texts": {
+      "environment_specifics": "**Reef & compatibility**\n- Reef compatible: Yes\n- Photosynthetic: No\n- Filter feeder: No\n- Toxic: No\n- Harmful: No\n- Beneficial: No\n- Acclimatisation: Easy\n- Aggressiveness: None",
+      "notes": "Dangerous to fish smaller than 2 cm.\nCalcium 400-450, magnesium 1200-1350."
+    },
+    "synonyms": [],
+    "otherNames": [
+      "Voigtmann's reef lobster",
+      "Homard"
+    ]
+  }
+]

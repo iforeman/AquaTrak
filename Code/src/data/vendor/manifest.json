@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "fish": 816,
+    "plants": 173,
+    "tanks": 141,
+    "setups": 14,
+    "slugMap": 816,
+    "speciesPages": 815,
+    "speciesImages": 816,
+    "sos-tank": {
+      "questions": 14,
+      "results": 29
+    },
+    "sos-axolotl": {
+      "questions": 8,
+      "results": 14
+    },
+    "algae": {
+      "hubSections": 10,
+      "types": 11,
+      "treeResults": 10
+    }
+  },
+  "generatedAt": "2026-10-28T10:29:35.532Z",
+  "AQ_SRC": "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/appaquatic-aquatrak/source/app-aquatic.com"
+}

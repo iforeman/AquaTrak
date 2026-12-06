@@ -1,0 +1,765 @@
+[
+  {
+    "slug": "stomatella",
+    "file": "stomatella.webp",
+    "thumb": null,
+    "alt": "Abalone (Stomatella)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "acanthopleura-vaillantii",
+    "file": "acanthopleura-vaillantii.webp",
+    "thumb": null,
+    "alt": "Acanthopleura vaillantii (Acanthopleura vaillantii)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "cryptodendrum-adhaesivum",
+    "file": "cryptodendrum-adhaesivum.webp",
+    "thumb": null,
+    "alt": "Adhaesive sea anemone (Cryptodendrum adhaesivum)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "periclimenes-brevicarpalis",
+    "file": "periclimenes-brevicarpalis.webp",
+    "thumb": null,
+    "alt": "Anemone shrimp (Ancylocaris brevicarpalis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "periclimenes-pedersoni",
+    "file": "periclimenes-pedersoni.webp",
+    "thumb": null,
+    "alt": "Anemone shrimp (Ancylomenes pedersoni)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "periclimenes-sp",
+    "file": "periclimenes-sp.webp",
+    "thumb": null,
+    "alt": "Anemone shrimp (Periclimenes sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "asterina-cepheus",
+    "file": "asterina-cepheus.webp",
+    "thumb": null,
+    "alt": "Asterina (Aquilonastra cepheus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "echinothrix-calamaris",
+    "file": "echinothrix-calamaris.webp",
+    "thumb": null,
+    "alt": "Banded sea urchin (Echinothrix calamaris)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "echinothrix-sp",
+    "file": "echinothrix-sp.webp",
+    "thumb": null,
+    "alt": "Banded sea urchin (Echinothrix sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "heteractis-aurora",
+    "file": "heteractis-aurora.webp",
+    "thumb": null,
+    "alt": "Beaded anemone (Heteractis aurora)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "neocaridina-davidi-black-rose",
+    "file": "neocaridina-davidi-black-rose.webp",
+    "thumb": null,
+    "alt": "Black Rose Shrimp (Neocaridina davidi Black Rose)",
+    "source": "AquaDex · CC BY-SA 4.0 · Atulbhats"
+  },
+  {
+    "slug": "holothuria-atra",
+    "file": "holothuria-atra.webp",
+    "thumb": null,
+    "alt": "Black sea cucumber (Holothuria atra)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "clibanarius-tricolor",
+    "file": "clibanarius-tricolor.webp",
+    "thumb": null,
+    "alt": "Blue leg hermit (Clibanarius tricolor)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "linckia-laevigata",
+    "file": "linckia-laevigata.webp",
+    "thumb": null,
+    "alt": "Blue star (Linckia laevigata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "stenopus-hispidus",
+    "file": "stenopus-hispidus.webp",
+    "thumb": null,
+    "alt": "Boxer shrimp (Stenopus hispidus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "lybia-tessellata",
+    "file": "lybia-tessellata.webp",
+    "thumb": null,
+    "alt": "Boxing crab (Lybia tessellata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "ophiarachna-incrassata",
+    "file": "ophiarachna-incrassata.webp",
+    "thumb": null,
+    "alt": "Brittle star (Ophiarachna incrassata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "entacmaea-quadricolor",
+    "file": "entacmaea-quadricolor.webp",
+    "thumb": null,
+    "alt": "Bubble Tip Anemone (Entacmaea quadricolor)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "heteractis-crispa",
+    "file": "heteractis-crispa.webp",
+    "thumb": null,
+    "alt": "Bull-tip anemone (Radianthus crispa)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "stichodactyla-haddoni",
+    "file": "stichodactyla-haddoni.webp",
+    "thumb": null,
+    "alt": "Carpet anemone (Stichodactyla haddoni)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "stichodactyla-mertensii",
+    "file": "stichodactyla-mertensii.webp",
+    "thumb": null,
+    "alt": "Carpet anemone (Stichodactyla mertensii)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "nautilus-pompilius",
+    "file": "nautilus-pompilius.webp",
+    "thumb": null,
+    "alt": "Chambered nautilus (Nautilus pompilius)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "protoreaster-nodosus",
+    "file": "protoreaster-nodosus.webp",
+    "thumb": null,
+    "alt": "Chocolate chip star (Protoreaster nodosus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "clavelina",
+    "file": "clavelina.webp",
+    "thumb": null,
+    "alt": "Clavelina (Clavelina)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "bispira-brunnea",
+    "file": "bispira-brunnea.webp",
+    "thumb": null,
+    "alt": "Cluster duster (Bispira brunnea)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "ovula-ovum",
+    "file": "ovula-ovum.webp",
+    "thumb": null,
+    "alt": "Common Egg Cowrie (Ovula ovum)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "palinurellus-wieneckii",
+    "file": "palinurellus-wieneckii.webp",
+    "thumb": null,
+    "alt": "Copper lobster (Palinurellus wieneckii)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "stenopus-scutellatus",
+    "file": "stenopus-scutellatus.webp",
+    "thumb": null,
+    "alt": "Coral banded shrimp (Stenopus scutellatus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "cypraea-tigris",
+    "file": "cypraea-tigris.webp",
+    "thumb": null,
+    "alt": "Cowries (Cypraea tigris)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "cypraea",
+    "file": "cypraea.webp",
+    "thumb": null,
+    "alt": "Cowries (Cypraea)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "bartholomea-annulata",
+    "file": "bartholomea-annulata.webp",
+    "thumb": null,
+    "alt": "Curley-cue anemone (Bartholomea annulata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "protoreaster-lincki",
+    "file": "protoreaster-lincki.webp",
+    "thumb": null,
+    "alt": "Cushion star (Protoreaster lincki)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "fromia-indica",
+    "file": "fromia-indica.webp",
+    "thumb": null,
+    "alt": "Elegant sea star (Fromia indica)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "fromia-monilis",
+    "file": "fromia-monilis.webp",
+    "thumb": null,
+    "alt": "Elegant sea star (Fromia monilis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "fromia-sp",
+    "file": "fromia-sp.webp",
+    "thumb": null,
+    "alt": "Elegant sea star (Fromia sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "mithraculus-sculptus",
+    "file": "mithraculus-sculptus.webp",
+    "thumb": null,
+    "alt": "Emerald Crab (Mithraculus sculptus)",
+    "source": "AquaDex · CC BY-SA 2.0 · Mark Loch"
+  },
+  {
+    "slug": "bohadschia-argus",
+    "file": "bohadschia-argus.webp",
+    "thumb": null,
+    "alt": "Eyed sea cucumber (Bohadschia argus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "uca-pugnax",
+    "file": "uca-pugnax.webp",
+    "thumb": null,
+    "alt": "Fiddler Crab (Minuca pugnax)",
+    "source": "AquaDex · CC BY 3.0 · B. Schoenmakers (Observation.org)"
+  },
+  {
+    "slug": "asthenosoma-varium",
+    "file": "asthenosoma-varium.webp",
+    "thumb": null,
+    "alt": "Fire urchin (Asthenosoma varium)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lima-scabra",
+    "file": "lima-scabra.webp",
+    "thumb": null,
+    "alt": "Flame scallop (Ctenoides scaber)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "cyphoma-gibbosum",
+    "file": "cyphoma-gibbosum.webp",
+    "thumb": null,
+    "alt": "Flamingo tongue snail (Cyphoma gibbosum)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "tridacna-crocea",
+    "file": "tridacna-crocea.webp",
+    "thumb": null,
+    "alt": "Giant clam (Tridacna crocea)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "tridacna-derasa",
+    "file": "tridacna-derasa.webp",
+    "thumb": null,
+    "alt": "Giant clam (Tridacna derasa)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "tridacna-maxima",
+    "file": "tridacna-maxima.webp",
+    "thumb": null,
+    "alt": "Giant clam (Tridacna maxima)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "sabellastarte-magnifica",
+    "file": "sabellastarte-magnifica.webp",
+    "thumb": null,
+    "alt": "Giant feather duster (Sabellastarte magnifica)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "mespilla-globulus",
+    "file": "mespilla-globulus.webp",
+    "thumb": null,
+    "alt": "Globe urchin (Mespilia globulus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "glossodoris-atromarginata",
+    "file": "glossodoris-atromarginata.webp",
+    "thumb": null,
+    "alt": "Glossodoris atromarginata (Doriprismatica atromarginata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "bohadschia-graeffei",
+    "file": "bohadschia-graeffei.webp",
+    "thumb": null,
+    "alt": "Graeff's sea cucumber (Pearsonothuria graeffei)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "haliclona-sp",
+    "file": "haliclona-sp.webp",
+    "thumb": null,
+    "alt": "Haliclona sp (Haliclona sp.)",
+    "source": "AquaDex · AquarioGest — personal use · AquarioGest"
+  },
+  {
+    "slug": "hymenocera-elegans",
+    "file": "hymenocera-elegans.webp",
+    "thumb": null,
+    "alt": "Harlequin shrimp (Hymenocera elegans)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "hymenocera-picta",
+    "file": "hymenocera-picta.webp",
+    "thumb": null,
+    "alt": "Harlequin shrimp (Hymenocera picta)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "halocaridina-rubra",
+    "file": "halocaridina-rubra.webp",
+    "thumb": null,
+    "alt": "Hawaiian Red Shrimp (Halocaridina rubra)",
+    "source": "AquaDex · CC BY 2.0 · Carnat Joel"
+  },
+  {
+    "slug": "hippopus-hippopus",
+    "file": "hippopus-hippopus.webp",
+    "thumb": null,
+    "alt": "Horse's hoof clam (Hippopus hippopus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "urocaridella-sp",
+    "file": "urocaridella-sp.webp",
+    "thumb": null,
+    "alt": "Jelly cleaner shrimp (Urocaridella sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lopha-folium",
+    "file": "lopha-folium.webp",
+    "thumb": null,
+    "alt": "Leaf Oyster (Dendostrea folium)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lysmata-californica",
+    "file": "lysmata-californica.webp",
+    "thumb": null,
+    "alt": "Lined shrimp (Lysmata californica)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "diadema-setosum",
+    "file": "diadema-setosum.webp",
+    "thumb": null,
+    "alt": "Long spine sea urchin (Diadema setosum)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "heteractis-sp",
+    "file": "heteractis-sp.webp",
+    "thumb": null,
+    "alt": "Long tentacle anemone (Heteractis sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "macrodactyla-doreensis",
+    "file": "macrodactyla-doreensis.webp",
+    "thumb": null,
+    "alt": "Long tentacle anemone (Radianthus doreensis)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "astropyga-magnifica",
+    "file": "astropyga-magnifica.webp",
+    "thumb": null,
+    "alt": "Long-spine sea urchin (Astropyga magnifica)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "astropyga-radiata",
+    "file": "astropyga-radiata.webp",
+    "thumb": null,
+    "alt": "Long-spine sea urchin (Astropyga radiata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "procambarus-clarkii",
+    "file": "procambarus-clarkii.webp",
+    "thumb": null,
+    "alt": "Louisiana crayfish (Procambarus clarkii)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "heteractis-magnifica",
+    "file": "heteractis-magnifica.webp",
+    "thumb": null,
+    "alt": "Magnificent anemone (Radianthus magnifica)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "cambarellus-patzcuarensis",
+    "file": "cambarellus-patzcuarensis.webp",
+    "thumb": null,
+    "alt": "Mexican Dwarf Crayfish (Cambarellus patzcuarensis)",
+    "source": "AquaDex · CC BY-SA 3.0 · Tommy Kronkvist"
+  },
+  {
+    "slug": "nassarius-reticulatus",
+    "file": "nassarius-reticulatus.webp",
+    "thumb": null,
+    "alt": "Nassa snail (Tritia reticulata)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "pentaceraster-cf-cumingi",
+    "file": "pentaceraster-cf-cumingi.webp",
+    "thumb": null,
+    "alt": "Panamic cushion star (Pentaceraster cf. cumingi)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lysmata-wurdemanni",
+    "file": "lysmata-wurdemanni.webp",
+    "thumb": null,
+    "alt": "Peppermint Shrimp (Lysmata wurdemanni)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lysmata-debelius",
+    "file": "lysmata-debelius.webp",
+    "thumb": null,
+    "alt": "Peppermint shrimp (Lysmata debelius)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "rhynchocinetes-durbanensis",
+    "file": "rhynchocinetes-durbanensis.webp",
+    "thumb": null,
+    "alt": "Peppermint shrimp (Rhynchocinetes durbanensis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "rhynchocinetes-sp",
+    "file": "rhynchocinetes-sp.webp",
+    "thumb": null,
+    "alt": "Peppermint shrimp (Rhynchocinetes sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "alpheus-djiddensis",
+    "file": "alpheus-djiddensis.webp",
+    "thumb": null,
+    "alt": "Pistol shrimp (Alpheus djeddensis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "alpheus-randalli",
+    "file": "alpheus-randalli.webp",
+    "thumb": null,
+    "alt": "Pistol shrimp (Alpheus randalli)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "alpheus",
+    "file": "alpheus.webp",
+    "thumb": null,
+    "alt": "Pistol shrimp (Alpheus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "polycarpa",
+    "file": "polycarpa.webp",
+    "thumb": null,
+    "alt": "Polycarpa (Polycarpa)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "neopetrolisthes-maculatus",
+    "file": "neopetrolisthes-maculatus.webp",
+    "thumb": null,
+    "alt": "Porcelain crabs (Neopetrolisthes maculatus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "procambarus-sp",
+    "file": "procambarus-sp.webp",
+    "thumb": null,
+    "alt": "Procambarus sp (Procambarus sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "enoplometopus-daumi",
+    "file": "enoplometopus-daumi.webp",
+    "thumb": null,
+    "alt": "Purple lobster (Enoplometopus daumi)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "enoplometopus-debelius",
+    "file": "enoplometopus-debelius.webp",
+    "thumb": null,
+    "alt": "Purple lobster (Enoplometopus debelius)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "lysmata-rathbunae",
+    "file": "lysmata-rathbunae.webp",
+    "thumb": null,
+    "alt": "Rathbun cleaner shrimp (Lysmata rathbunae)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "perisesarma-bidens",
+    "file": "perisesarma-bidens.webp",
+    "thumb": null,
+    "alt": "Red Claw Crab (Parasesarma bidens)",
+    "source": "AquaDex · CC BY-SA 3.0 · Björn König"
+  },
+  {
+    "slug": "cherax-quadricarinatus",
+    "file": "cherax-quadricarinatus.webp",
+    "thumb": null,
+    "alt": "Red Claw Crayfish (Cherax quadricarinatus)",
+    "source": "AquaDex · CC BY-SA 4.0 · nature.catcher"
+  },
+  {
+    "slug": "caridina-gracilirostris",
+    "file": "caridina-gracilirostris.webp",
+    "thumb": null,
+    "alt": "Red Nose Shrimp (Caridina gracilirostris)",
+    "source": "AquaDex · Public domain · Oorenotsoo"
+  },
+  {
+    "slug": "sesarma-mederi",
+    "file": "sesarma-mederi.webp",
+    "thumb": null,
+    "alt": "Red claw (Episesarma mederi)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "calcinus-elegans",
+    "file": "calcinus-elegans.webp",
+    "thumb": null,
+    "alt": "Red leg hermit (Calcinus elegans)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "calcinus",
+    "file": "calcinus.webp",
+    "thumb": null,
+    "alt": "Red leg hermit (Calcinus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "enoplometopus-sp",
+    "file": "enoplometopus-sp.webp",
+    "thumb": null,
+    "alt": "Reef lobster (Enoplometopus sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "echinometra-lucunter",
+    "file": "echinometra-lucunter.webp",
+    "thumb": null,
+    "alt": "Rock boring urchin (Echinometra lucunter)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "echinometra-viridis",
+    "file": "echinometra-viridis.webp",
+    "thumb": null,
+    "alt": "Rock boring urchin (Echinometra viridis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "archaster-typicus",
+    "file": "archaster-typicus.webp",
+    "thumb": null,
+    "alt": "Sand Sifting Star (Archaster typicus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "lysmata-amboinensis",
+    "file": "lysmata-amboinensis.webp",
+    "thumb": null,
+    "alt": "Scarlet Skunk Cleaner Shrimp (Lysmata amboinensis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "pseudocolochirus-violaceus",
+    "file": "pseudocolochirus-violaceus.webp",
+    "thumb": null,
+    "alt": "Sea apple (Pseudocolochirus violaceus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "tripneustes-gratilla",
+    "file": "tripneustes-gratilla.webp",
+    "thumb": null,
+    "alt": "Sea egg (Tripneustes gratilla)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "didemnum-molle",
+    "file": "didemnum-molle.webp",
+    "thumb": null,
+    "alt": "Sea squirt (Didemnum molle)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "thor-amboinensis",
+    "file": "thor-amboinensis.webp",
+    "thumb": null,
+    "alt": "Sexy shrimp (Thor amboinensis)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "calappa",
+    "file": "calappa.webp",
+    "thumb": null,
+    "alt": "Shame-faced crab (Calappa)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "heterocentrotus-mammillatus",
+    "file": "heterocentrotus-mammillatus.webp",
+    "thumb": null,
+    "alt": "Slate pencil urchin (Heterocentrotus mamillatus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "camposcia-retusa",
+    "file": "camposcia-retusa.webp",
+    "thumb": null,
+    "alt": "Spider crab (Camposcia retusa)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "ophiothrix-fragilis",
+    "file": "ophiothrix-fragilis.webp",
+    "thumb": null,
+    "alt": "Sponge brittle star (Ophiothrix fragilis)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "ophiothrix-sp",
+    "file": "ophiothrix-sp.webp",
+    "thumb": null,
+    "alt": "Sponge brittle star (Ophiothrix sp.)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "linckia-multiflora",
+    "file": "linckia-multiflora.webp",
+    "thumb": null,
+    "alt": "Spotted Linckia (Linckia multifora)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "dardanus-gemmatus",
+    "file": "dardanus-gemmatus.webp",
+    "thumb": null,
+    "alt": "Spotted hermit crab (Dardanus gemmatus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "dardanus-megistos",
+    "file": "dardanus-megistos.webp",
+    "thumb": null,
+    "alt": "Spotted hermit crab (Dardanus megistos)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "dardanus-pedunculatus",
+    "file": "dardanus-pedunculatus.webp",
+    "thumb": null,
+    "alt": "Spotted hermit crab (Dardanus pedunculatus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "astraea",
+    "file": "astraea.webp",
+    "thumb": null,
+    "alt": "Star nail (Astraea)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "spondylus-varius",
+    "file": "spondylus-varius.webp",
+    "thumb": null,
+    "alt": "Thorny oyster (Spondylus varius)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "cerianthus",
+    "file": "cerianthus.webp",
+    "thumb": null,
+    "alt": "Tube dwelling anemone (Cerianthus)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "pachycerianthus-spp",
+    "file": "pachycerianthus-spp.webp",
+    "thumb": null,
+    "alt": "Tube dwelling anemone (Pachycerianthus spp.)",
+    "source": "AquaDex · AquarioGest — personal use · Andrzej Zabawski"
+  },
+  {
+    "slug": "turbo-fluctuosa",
+    "file": "turbo-fluctuosa.webp",
+    "thumb": null,
+    "alt": "Turbo Snail (Turbo fluctuosus)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  },
+  {
+    "slug": "enoplometopus-voigtmanni",
+    "file": "enoplometopus-voigtmanni.webp",
+    "thumb": null,
+    "alt": "Voigtmann's reef lobster (Enoplometopus voigtmanni)",
+    "source": "AquaDex · AquarioGest — personal use · Yvette Tavernier"
+  }
+]

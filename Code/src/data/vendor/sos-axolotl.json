@@ -1,0 +1,943 @@
+{
+  "start": "start",
+  "flow": {
+    "start": {
+      "type": "question",
+      "text": "What's going on with your axolotl?",
+      "options": [
+        {
+          "label": "Something on the skin, gills, or colour looks wrong",
+          "next": "a_skin"
+        },
+        {
+          "label": "It's floating oddly, bloated, or won't stay down",
+          "next": "b_floating"
+        },
+        {
+          "label": "It's stopped eating",
+          "next": "c_eating"
+        },
+        {
+          "label": "It's losing its gills or looking less aquatic than before",
+          "next": "d_morph"
+        },
+        {
+          "label": "It has an injury, bite mark, or missing limb",
+          "next": "e_injury"
+        },
+        {
+          "label": "Swimming looks off - twitchy, spinning, or glass-surfing",
+          "next": "f_erratic"
+        }
+      ]
+    },
+    "a_skin": {
+      "type": "question",
+      "text": "What does it look like?",
+      "options": [
+        {
+          "label": "Fluffy white or cottony patches",
+          "result": "fungal-infection"
+        },
+        {
+          "label": "Gills curled tight, clamped flat, or unusually red/inflamed",
+          "next": "a_gills_water"
+        },
+        {
+          "label": "Red streaks or pinpoint red spots on the legs or belly",
+          "result": "red-leg-bacterial-infection"
+        },
+        {
+          "label": "Pale, washed out, or unusually dark, with no marks",
+          "result": "stress-or-nitrite-color-change"
+        }
+      ]
+    },
+    "a_gills_water": {
+      "type": "question",
+      "text": "Have you tested ammonia and nitrite recently?",
+      "options": [
+        {
+          "label": "No, or I don't have a kit",
+          "result": "gills-ammonia-nitrite-untested"
+        },
+        {
+          "label": "Yes, both read zero",
+          "result": "gills-flow-or-oxygen-stress"
+        }
+      ]
+    },
+    "b_floating": {
+      "type": "question",
+      "text": "Is the belly swollen, and has it had access to gravel or small substrate?",
+      "options": [
+        {
+          "label": "Yes to both",
+          "result": "impaction-substrate"
+        },
+        {
+          "label": "No swelling, just buoyancy trouble",
+          "result": "buoyancy-gas-ascites"
+        }
+      ]
+    },
+    "c_eating": {
+      "type": "question",
+      "text": "How long has it refused food?",
+      "options": [
+        {
+          "label": "Under a week",
+          "result": "not-eating-under-week"
+        },
+        {
+          "label": "More than a week",
+          "result": "not-eating-over-week"
+        }
+      ]
+    },
+    "d_morph": {
+      "type": "question",
+      "text": "Is its skin also looking drier or duller, developing gradually over weeks?",
+      "options": [
+        {
+          "label": "Yes",
+          "result": "morphing-land-form"
+        },
+        {
+          "label": "No, gills just look shorter or curled, nothing else has changed",
+          "result": "gills-flow-or-oxygen-stress"
+        }
+      ]
+    },
+    "e_injury": {
+      "type": "question",
+      "text": "Do you keep more than one axolotl, or any fish, in that tank?",
+      "options": [
+        {
+          "label": "Yes",
+          "result": "injury-tankmate-aggression"
+        },
+        {
+          "label": "No, it's alone",
+          "result": "injury-self-or-decor"
+        }
+      ]
+    },
+    "f_erratic": {
+      "type": "question",
+      "text": "Have you added anything new recently - decor, medication, or cleaning products nearby?",
+      "options": [
+        {
+          "label": "Yes",
+          "result": "erratic-chemical-irritation"
+        },
+        {
+          "label": "No",
+          "result": "erratic-temperature-spike"
+        }
+      ]
+    }
+  },
+  "results": {
+    "fungal-infection": {
+      "verdict": "This looks like: a fungal infection (most likely Saprolegnia), almost always secondary to a water-quality problem or an injury",
+      "why": "Saprolegnia is a waterborne fungus that's present in most tanks at low levels and only takes hold on tissue that's already damaged, stressed, or immune-compromised - usually from ammonia/nitrite exposure, a temperature spike, or a physical injury. The fungus itself is rarely the root cause; the water or the wound underneath it is.",
+      "confidence": "Fluffy white/grey cottony growth is a fairly distinctive fungal pattern, but bacterial infections can look similar on gills specifically - test water and look closely before treating.",
+      "steps": [
+        "Test ammonia, nitrite, and temperature immediately - fungus this visible is almost always riding on an underlying water problem, and treating the fungus alone won't fix that.",
+        "Do a water change and correct whatever's off. If temperature is high, cooling it is part of the treatment, not a separate task.",
+        "If you want to treat the patch directly, a brief (10-15 minute), dilute aquarium-salt bath is a widely used axolotl-specific approach - but axolotls are far more sensitive to salt than fish, so get the concentration right or skip it and go straight to the next step.",
+        "Move to a bare-bottom hospital tank if you have other axolotls or fish, so you can monitor closely and control the water precisely.",
+        "If the patch spreads past a small area, reaches the gills significantly, or doesn't improve in 2-3 days, see an exotic/aquatic vet - prescription antifungals exist and are worth it once home measures stall."
+      ],
+      "not_do": [
+        "Don't reach for standard fish antifungal medications without checking axolotl safety first - many contain malachite green or copper, both toxic to amphibians through their skin.",
+        "Don't scrub, pick at, or net-drag the patch - you'll strip more slime coat and open more sites for infection."
+      ],
+      "followup": "If it keeps coming back even with clean, stable water, the fungus is a symptom of something chronic - check for a slow ammonia creep, an old unhealed injury, or overcrowding stress, and consider a vet visit to rule those out properly.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Saprolegnia is a waterborne fungus that's present in most tanks at low levels and only takes hold on tissue that's already damaged, stressed, or immune-compromised - usually from ammonia/nitrite exposure, a temperature spike, or a physical injury. The fungus itself is rarely the root cause; the water or the wound underneath it is."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia, nitrite, and temperature immediately - fungus this visible is almost always riding on an underlying water problem, and treating the fungus alone won't fix that.",
+            "Do a water change and correct whatever's off. If temperature is high, cooling it is part of the treatment, not a separate task.",
+            "If you want to treat the patch directly, a brief (10-15 minute), dilute aquarium-salt bath is a widely used axolotl-specific approach - but axolotls are far more sensitive to salt than fish, so get the concentration right or skip it and go straight to the next step.",
+            "Move to a bare-bottom hospital tank if you have other axolotls or fish, so you can monitor closely and control the water precisely.",
+            "If the patch spreads past a small area, reaches the gills significantly, or doesn't improve in 2-3 days, see an exotic/aquatic vet - prescription antifungals exist and are worth it once home measures stall."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't reach for standard fish antifungal medications without checking axolotl safety first - many contain malachite green or copper, both toxic to amphibians through their skin.",
+            "Don't scrub, pick at, or net-drag the patch - you'll strip more slime coat and open more sites for infection."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep water quality stable and treat injuries promptly - fungus almost always follows stress or an open wound, so preventing those prevents this."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If it keeps coming back even with clean, stable water, the fungus is a symptom of something chronic - check for a slow ammonia creep, an old unhealed injury, or overcrowding stress, and consider a vet visit to rule those out properly."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "red-leg-bacterial-infection": {
+      "verdict": "This looks like: bacterial dermatosepticemia (\"red-leg\" syndrome) - a systemic bacterial infection, most often from Aeromonas or related gram-negative bacteria",
+      "why": "Red-leg is caused by opportunistic bacteria that are normally present in tank water and only cause serious illness when an axolotl is already stressed, injured, or kept in poor water quality. In axolotls specifically it can also cause scale shedding and gill-area hemorrhage, not just the legs. It's a genuine emergency-vet condition, not a home-treatable one - the standard treatment is injectable antibiotics.",
+      "confidence": "Pinpoint red hemorrhages and streaking on the legs or belly is a fairly specific pattern for bacterial septicemia, per veterinary amphibian references (Merck Veterinary Manual) - this is not a symptom to wait out.",
+      "steps": [
+        "Contact an exotic or aquatic vet today - this is the one diagnosis on this tool where home treatment alone is not considered adequate.",
+        "While arranging that, do a water change and test ammonia/nitrite/temperature - correcting water quality now won't cure an established infection, but it stops the situation getting worse and helps any treatment work.",
+        "Isolate the affected axolotl in a bare-bottom tank if you keep more than one - this is a systemic infection risk, and stress from cohabitation makes recovery harder.",
+        "Photograph the affected areas now, dated - useful for the vet and for tracking whether it's spreading before your appointment.",
+        "Keep handling to an absolute minimum until you've spoken to a vet - stress accelerates this kind of infection."
+      ],
+      "not_do": [
+        "Don't dose fish antibiotics from a pet shop on your own - dosing for amphibians is different from fish, and the wrong product or dose can do real harm on top of an existing infection.",
+        "Don't assume it will resolve with just a water change - malnourished or already-weakened axolotls are especially at risk, and this specific pattern is one where waiting costs real ground."
+      ],
+      "followup": "If a vet isn't reachable immediately, most veterinary amphibian references still list injectable antibiotics (not oral or topical alone) as the standard of care - an aquatic vet or an exotic-animal vet who'll see amphibians is worth calling around for rather than treating this one yourself.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Red-leg is caused by opportunistic bacteria that are normally present in tank water and only cause serious illness when an axolotl is already stressed, injured, or kept in poor water quality. In axolotls specifically it can also cause scale shedding and gill-area hemorrhage, not just the legs. It's a genuine emergency-vet condition, not a home-treatable one - the standard treatment is injectable antibiotics."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Contact an exotic or aquatic vet today - this is the one diagnosis on this tool where home treatment alone is not considered adequate.",
+            "While arranging that, do a water change and test ammonia/nitrite/temperature - correcting water quality now won't cure an established infection, but it stops the situation getting worse and helps any treatment work.",
+            "Isolate the affected axolotl in a bare-bottom tank if you keep more than one - this is a systemic infection risk, and stress from cohabitation makes recovery harder.",
+            "Photograph the affected areas now, dated - useful for the vet and for tracking whether it's spreading before your appointment.",
+            "Keep handling to an absolute minimum until you've spoken to a vet - stress accelerates this kind of infection."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't dose fish antibiotics from a pet shop on your own - dosing for amphibians is different from fish, and the wrong product or dose can do real harm on top of an existing infection.",
+            "Don't assume it will resolve with just a water change - malnourished or already-weakened axolotls are especially at risk, and this specific pattern is one where waiting costs real ground."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep ammonia and nitrite at zero, avoid overcrowding and rough handling, and quarantine any new axolotl - stressed, injured, or overcrowded animals are what let this bacteria take hold."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If a vet isn't reachable immediately, most veterinary amphibian references still list injectable antibiotics (not oral or topical alone) as the standard of care - an aquatic vet or an exotic-animal vet who'll see amphibians is worth calling around for rather than treating this one yourself."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "stress-or-nitrite-color-change": {
+      "verdict": "This looks like: a stress or water-quality colour response, most commonly nitrite exposure or a recent disturbance",
+      "why": "Axolotls can shift shade noticeably in response to stress, lighting changes, or water chemistry, independent of any infection. A sudden washed-out or unusually dark change with no fungus, redness, or sores present usually points to something environmental rather than a pathogen.",
+      "confidence": "Colour alone is a weak signal on its own - worth checking water first before assuming illness, since healthy axolotls do shift shade for ordinary reasons too.",
+      "steps": [
+        "Test ammonia, nitrite, and nitrate - nitrite specifically is a well-documented trigger for visible colour and behaviour changes in axolotls.",
+        "Think back over the last 24-48 hours: new decor, a move, a water change, a loud environment, or a new tankmate can all trigger a stress response.",
+        "Check the axolotl is eating and behaving normally otherwise - colour change alongside normal appetite and activity is far less concerning than colour change plus lethargy.",
+        "If water tests clean and there's an obvious recent disturbance, give it a few quiet days and recheck rather than intervening further."
+      ],
+      "not_do": [
+        "Don't add medication for a colour change alone with no other symptoms - you'll be treating a guess, and most colour shifts resolve once the environmental trigger is addressed."
+      ],
+      "followup": "If colour stays off for more than a week with clean water and no clear stressor, or lethargy/appetite changes join in, that combination is worth a vet check rather than continued waiting.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls can shift shade noticeably in response to stress, lighting changes, or water chemistry, independent of any infection. A sudden washed-out or unusually dark change with no fungus, redness, or sores present usually points to something environmental rather than a pathogen."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia, nitrite, and nitrate - nitrite specifically is a well-documented trigger for visible colour and behaviour changes in axolotls.",
+            "Think back over the last 24-48 hours: new decor, a move, a water change, a loud environment, or a new tankmate can all trigger a stress response.",
+            "Check the axolotl is eating and behaving normally otherwise - colour change alongside normal appetite and activity is far less concerning than colour change plus lethargy.",
+            "If water tests clean and there's an obvious recent disturbance, give it a few quiet days and recheck rather than intervening further."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't add medication for a colour change alone with no other symptoms - you'll be treating a guess, and most colour shifts resolve once the environmental trigger is addressed."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep the tank cycled and stable, and minimise disturbances (moves, loud environments, frequent decor changes) - most colour swings trace back to one of those two."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If colour stays off for more than a week with clean water and no clear stressor, or lethargy/appetite changes join in, that combination is worth a vet check rather than continued waiting."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "gills-ammonia-nitrite-untested": {
+      "verdict": "This looks like: ammonia or nitrite exposure - but you need a test result to know, not a guess",
+      "why": "Ammonia is a direct cell poison that damages gill tissue on contact, and low oxygen makes gills curl or fan out as the axolotl tries to extract more from the water. Both produce visible gill changes fast, and both are fixed differently, so guessing which one it is without testing wastes time the gills don't have.",
+      "confidence": "Gill appearance changes are a reliable early warning sign, but the cause (ammonia, nitrite, low oxygen, or flow) needs a test kit to pin down - this result assumes you haven't tested yet.",
+      "steps": [
+        "Test ammonia and nitrite right now with a liquid test kit - strips are less reliable for this decision.",
+        "If either reads above zero, do an immediate partial water change (25-50%) with dechlorinated, temperature-matched water to bring levels down.",
+        "Stop feeding for 24 hours to reduce the waste load while the tank recovers, then resume at a lighter amount.",
+        "Recheck ammonia/nitrite the next day to confirm the trend is heading back to zero, not still climbing.",
+        "If both test at zero, the cause is more likely flow or oxygen-related - see the flow/oxygen result for next steps."
+      ],
+      "not_do": [
+        "Don't add fresh axolotls or increase feeding until ammonia and nitrite are confirmed at zero on two separate tests."
+      ],
+      "followup": "If ammonia or nitrite keeps reappearing after water changes, the tank likely isn't fully cycled yet - treat this as an active fishless-cycle situation and test daily until it stabilises at zero.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Ammonia is a direct cell poison that damages gill tissue on contact, and low oxygen makes gills curl or fan out as the axolotl tries to extract more from the water. Both produce visible gill changes fast, and both are fixed differently, so guessing which one it is without testing wastes time the gills don't have."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia and nitrite right now with a liquid test kit - strips are less reliable for this decision.",
+            "If either reads above zero, do an immediate partial water change (25-50%) with dechlorinated, temperature-matched water to bring levels down.",
+            "Stop feeding for 24 hours to reduce the waste load while the tank recovers, then resume at a lighter amount.",
+            "Recheck ammonia/nitrite the next day to confirm the trend is heading back to zero, not still climbing.",
+            "If both test at zero, the cause is more likely flow or oxygen-related - see the flow/oxygen result for next steps."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't add fresh axolotls or increase feeding until ammonia and nitrite are confirmed at zero on two separate tests."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Test ammonia and nitrite weekly, especially in a tank's first few months - gill damage from toxins is one of the most preventable emergencies on this list."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If ammonia or nitrite keeps reappearing after water changes, the tank likely isn't fully cycled yet - treat this as an active fishless-cycle situation and test daily until it stabilises at zero."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "gills-flow-or-oxygen-stress": {
+      "verdict": "This looks like: strong water flow stress, or low dissolved oxygen - not a toxin problem",
+      "why": "With ammonia and nitrite ruled out, the two next-most-common causes of gill changes are current that's too strong for an axolotl's slow-moving, low-flow preference, or low oxygen levels (more likely in warm water, since warm water holds less dissolved oxygen).",
+      "confidence": "This is the right next step once toxins are ruled out by testing, but it's worth rechecking temperature at the same time, since heat and oxygen are directly linked.",
+      "steps": [
+        "Check your filter's output - axolotls generally do best with gentle, baffled flow rather than a direct current across the tank. Redirect the outlet toward the glass or add a baffle if it's blasting straight across.",
+        "Check the temperature - if it's crept above the safe range, dissolved oxygen drops at the same time gill stress rises, compounding the problem.",
+        "Add extra surface agitation (an air stone, or angling the filter return toward the surface) to boost oxygen without adding direct current at axolotl level.",
+        "Watch for a few days after adjusting flow - gill posture should visibly relax once the current is more comfortable."
+      ],
+      "not_do": [
+        "Don't remove the filter or drastically cut flow to zero - the tank still needs filtration; the goal is gentler flow, not none."
+      ],
+      "followup": "If gills stay curled after adjusting flow and confirming a safe temperature, retest ammonia and nitrite again - levels can shift between checks, and it's worth ruling toxins back in before looking elsewhere.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "With ammonia and nitrite ruled out, the two next-most-common causes of gill changes are current that's too strong for an axolotl's slow-moving, low-flow preference, or low oxygen levels (more likely in warm water, since warm water holds less dissolved oxygen)."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Check your filter's output - axolotls generally do best with gentle, baffled flow rather than a direct current across the tank. Redirect the outlet toward the glass or add a baffle if it's blasting straight across.",
+            "Check the temperature - if it's crept above the safe range, dissolved oxygen drops at the same time gill stress rises, compounding the problem.",
+            "Add extra surface agitation (an air stone, or angling the filter return toward the surface) to boost oxygen without adding direct current at axolotl level.",
+            "Watch for a few days after adjusting flow - gill posture should visibly relax once the current is more comfortable."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't remove the filter or drastically cut flow to zero - the tank still needs filtration; the goal is gentler flow, not none."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Set up gentle, baffled flow from the start and keep temperature in range - both are one-time setup decisions that prevent ongoing gill stress."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If gills stay curled after adjusting flow and confirming a safe temperature, retest ammonia and nitrite again - levels can shift between checks, and it's worth ruling toxins back in before looking elsewhere."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "impaction-substrate": {
+      "verdict": "This looks like: intestinal impaction from swallowed substrate - a real emergency, not a wait-and-see symptom",
+      "why": "Axolotls feed by suction and routinely gulp whatever's under their food. Gravel, small stones, or anything not fine sand or bare glass can lodge in the gut, causing a blockage. Left untreated, impaction can be fatal - toes turning red is another sign sometimes seen alongside it.",
+      "confidence": "Bloating plus known gravel/substrate access is a strong pattern for impaction, but bloating can also mean gas buoyancy or (rarely) ascites - a vet can confirm with an X-ray if home measures don't resolve it quickly.",
+      "steps": [
+        "Stop feeding immediately - more food behind a blockage makes things worse.",
+        "If you can get one, a vet-prescribed laxative (lactulose) is the actual medical treatment for impaction and works faster and more reliably than home options.",
+        "Pureed pumpkin (a small amount, unseasoned, offered as food) is a genuinely commonly-used fiber aid for impaction in exotic pet care - but it's a supplement to proper treatment, not a replacement for a vet if the axolotl doesn't pass the blockage within a day or two.",
+        "Keep water quality pristine during this - a stressed, impacted animal is more vulnerable to secondary infection.",
+        "If there's no improvement within 24-48 hours, or the axolotl seems to be in distress, this needs an emergency vet - severe impactions sometimes require surgical removal."
+      ],
+      "not_do": [
+        "Don't keep feeding normally hoping it'll pass on its own with food in the gut - stopping food is the first, not optional, step.",
+        "Don't leave gravel or small substrate in the tank going forward - switch to bare bottom or fine sand permanently once this resolves; this is not a one-time accident risk."
+      ],
+      "followup": "Whatever the outcome, this is the moment to fix the substrate for good - bare glass or fine sand only, checked in our care guide's substrate section, so this doesn't happen again.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls feed by suction and routinely gulp whatever's under their food. Gravel, small stones, or anything not fine sand or bare glass can lodge in the gut, causing a blockage. Left untreated, impaction can be fatal - toes turning red is another sign sometimes seen alongside it."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Stop feeding immediately - more food behind a blockage makes things worse.",
+            "If you can get one, a vet-prescribed laxative (lactulose) is the actual medical treatment for impaction and works faster and more reliably than home options.",
+            "Pureed pumpkin (a small amount, unseasoned, offered as food) is a genuinely commonly-used fiber aid for impaction in exotic pet care - but it's a supplement to proper treatment, not a replacement for a vet if the axolotl doesn't pass the blockage within a day or two.",
+            "Keep water quality pristine during this - a stressed, impacted animal is more vulnerable to secondary infection.",
+            "If there's no improvement within 24-48 hours, or the axolotl seems to be in distress, this needs an emergency vet - severe impactions sometimes require surgical removal."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't keep feeding normally hoping it'll pass on its own with food in the gut - stopping food is the first, not optional, step.",
+            "Don't leave gravel or small substrate in the tank going forward - switch to bare bottom or fine sand permanently once this resolves; this is not a one-time accident risk."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Bare bottom or fine sand only, permanently - this is the single most important substrate rule in axolotl care, and it's a one-time fix."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Whatever the outcome, this is the moment to fix the substrate for good - bare glass or fine sand only, checked in our care guide's substrate section, so this doesn't happen again."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "buoyancy-gas-ascites": {
+      "verdict": "This looks like: swallowed air or a minor gas-related buoyancy issue - usually less serious than impaction, but still worth watching closely",
+      "why": "Axolotls can gulp air at the surface (especially if startled or feeding aggressively near the top), which gets trapped and causes temporary floating. This is different from impaction, which usually comes with visible belly swelling and a known substrate cause.",
+      "confidence": "Floating without swelling is generally the less urgent of the two floating patterns on this tool, but persistent cases still deserve a vet look if they don't self-resolve.",
+      "steps": [
+        "Confirm there's no belly swelling and no gravel/small substrate access - if either is present, treat this as impaction instead.",
+        "Feed from a turkey baster or by placing food low in the water rather than letting it hit the surface, which reduces air-gulping during feeding.",
+        "Give it a day or two in a calm, undisturbed tank - many mild air-gulping cases resolve on their own as the trapped air works out.",
+        "Keep water shallow-ish and add a gentle current to help it stay submerged and orient normally while it recovers."
+      ],
+      "not_do": [
+        "Don't handle it repeatedly trying to \"help\" it submerge - that adds stress and slime-coat risk without fixing the underlying air."
+      ],
+      "followup": "If floating continues past a few days, or a belly swelling develops, move to the impaction result on this tool and treat it as the more serious possibility.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls can gulp air at the surface (especially if startled or feeding aggressively near the top), which gets trapped and causes temporary floating. This is different from impaction, which usually comes with visible belly swelling and a known substrate cause."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Confirm there's no belly swelling and no gravel/small substrate access - if either is present, treat this as impaction instead.",
+            "Feed from a turkey baster or by placing food low in the water rather than letting it hit the surface, which reduces air-gulping during feeding.",
+            "Give it a day or two in a calm, undisturbed tank - many mild air-gulping cases resolve on their own as the trapped air works out.",
+            "Keep water shallow-ish and add a gentle current to help it stay submerged and orient normally while it recovers."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't handle it repeatedly trying to \"help\" it submerge - that adds stress and slime-coat risk without fixing the underlying air."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Feed low in the water rather than letting food hit the surface, to reduce air-gulping during feeding."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If floating continues past a few days, or a belly swelling develops, move to the impaction result on this tool and treat it as the more serious possibility."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "not-eating-under-week": {
+      "verdict": "This looks like: a stress, temperature, or adjustment response - not yet a strong illness signal on its own",
+      "why": "Axolotls commonly go off food after any change - a new tank, new tankmates, decor changes, handling, or a temperature swing above their comfort range. Loss of appetite is one of the first, least specific signs of stress, which makes it common and usually not urgent this early on.",
+      "confidence": "Under a week of refusing food, with no other symptoms, is a low-urgency pattern in most axolotl-keeping references - but worth actively ruling out the obvious causes rather than just waiting blindly.",
+      "steps": [
+        "Check the temperature - anything above roughly 22°C is a common, correctable reason for appetite loss on its own.",
+        "Test ammonia, nitrite, and nitrate - water quality issues suppress appetite before other symptoms show.",
+        "Think through recent changes: new tank, new tankmate, a move, décor changes, or excess handling can all cause a temporary hunger strike.",
+        "Try a different food (earthworms are usually the most tempting option even for a fussy or stressed axolotl) rather than assuming it's a permanent refusal.",
+        "Don't panic yet - axolotls can safely go a week or more without eating; the goal now is ruling out obvious fixable causes, not force-feeding."
+      ],
+      "not_do": [
+        "Don't keep offering large amounts of uneaten food - remove what's not eaten so it doesn't foul the water on top of the original problem."
+      ],
+      "followup": "If it's still refusing food as you approach a week, or lethargy joins in before then, move to the over-a-week result on this tool for the next level of concern.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls commonly go off food after any change - a new tank, new tankmates, decor changes, handling, or a temperature swing above their comfort range. Loss of appetite is one of the first, least specific signs of stress, which makes it common and usually not urgent this early on."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Check the temperature - anything above roughly 22°C is a common, correctable reason for appetite loss on its own.",
+            "Test ammonia, nitrite, and nitrate - water quality issues suppress appetite before other symptoms show.",
+            "Think through recent changes: new tank, new tankmate, a move, décor changes, or excess handling can all cause a temporary hunger strike.",
+            "Try a different food (earthworms are usually the most tempting option even for a fussy or stressed axolotl) rather than assuming it's a permanent refusal.",
+            "Don't panic yet - axolotls can safely go a week or more without eating; the goal now is ruling out obvious fixable causes, not force-feeding."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't keep offering large amounts of uneaten food - remove what's not eaten so it doesn't foul the water on top of the original problem."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep changes to the tank infrequent and gradual, and keep temperature and water quality stable - most short appetite dips trace back to one avoidable disturbance."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If it's still refusing food as you approach a week, or lethargy joins in before then, move to the over-a-week result on this tool for the next level of concern."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "not-eating-over-week": {
+      "verdict": "This looks like: a persistent stressor, water-quality problem, or early illness - worth escalating past home guesswork now",
+      "why": "A single week of reduced appetite is common and usually resolves itself, but going past that without eating starts to draw down real energy reserves, especially in younger or thinner animals, and increases the odds that something more specific than simple stress is going on.",
+      "confidence": "This duration threshold is a reasonable, widely used rule of thumb rather than a hard medical cutoff - a visibly thin or lethargic axolotl at any duration is more urgent than this timeline alone suggests.",
+      "steps": [
+        "Test ammonia, nitrite, nitrate, pH, and temperature - a full panel, not just a spot check, since a subtle chronic issue is more likely at this point than an obvious acute one.",
+        "Check the animal itself closely for gill colour/posture, skin marks, weight loss, or lethargy - any of these alongside prolonged appetite loss raises the urgency.",
+        "Try offering food at a different time of day and with the lights dimmed - some axolotls feed more readily in low light.",
+        "If you have more than one axolotl, confirm this one specifically isn't being outcompeted or bullied at feeding time.",
+        "If there's no improvement, no obvious cause, or any weight loss/lethargy alongside it, this is the point to involve an exotic/aquatic vet rather than continuing to wait."
+      ],
+      "not_do": [
+        "Don't force-feed - it's stressful and risks injury; work through the environmental checklist and get professional input instead."
+      ],
+      "followup": "A vet visit at this stage is genuinely appropriate, not an overreaction - prolonged anorexia in an amphibian is exactly the kind of thing worth a professional look rather than more waiting.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "A single week of reduced appetite is common and usually resolves itself, but going past that without eating starts to draw down real energy reserves, especially in younger or thinner animals, and increases the odds that something more specific than simple stress is going on."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia, nitrite, nitrate, pH, and temperature - a full panel, not just a spot check, since a subtle chronic issue is more likely at this point than an obvious acute one.",
+            "Check the animal itself closely for gill colour/posture, skin marks, weight loss, or lethargy - any of these alongside prolonged appetite loss raises the urgency.",
+            "Try offering food at a different time of day and with the lights dimmed - some axolotls feed more readily in low light.",
+            "If you have more than one axolotl, confirm this one specifically isn't being outcompeted or bullied at feeding time.",
+            "If there's no improvement, no obvious cause, or any weight loss/lethargy alongside it, this is the point to involve an exotic/aquatic vet rather than continuing to wait."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't force-feed - it's stressful and risks injury; work through the environmental checklist and get professional input instead."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Catch appetite loss early (see the under-a-week result) and act on it, rather than letting it run past a week before addressing water quality and stress."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "A vet visit at this stage is genuinely appropriate, not an overreaction - prolonged anorexia in an amphibian is exactly the kind of thing worth a professional look rather than more waiting."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "morphing-land-form": {
+      "verdict": "This looks like: metamorphosis into a terrestrial (land) form - a real but uncommon event, usually triggered by chronic stress or prolonged warm water",
+      "why": "Axolotls are neotenic: they normally keep their aquatic, gilled form for life instead of the land-based metamorphosis other salamanders go through. Occasionally, chronic stress, sustained warm water, or (rarely) iodine/hormone exposure triggers a real metamorphosis anyway - gills recede, lungs develop, and the skin becomes thicker and drier. It's not reversible once well underway, and it genuinely shortens a healthy axolotl's typical lifespan.",
+      "confidence": "Gradual gill loss alongside visibly drier, duller skin over multiple weeks is a fairly distinctive pattern - this is different from short-term gill curling or clamping from ammonia or flow stress, which doesn't come with skin texture changes.",
+      "steps": [
+        "Check and fix the temperature immediately - sustained warm water is one of the most common triggers, and stopping the trigger early is the only real way to slow this down.",
+        "Reduce every source of chronic stress you can identify - overcrowding, aggressive tankmates, excessive handling, or a consistently disturbed environment.",
+        "If gill loss is already well advanced, start preparing a partial land setup (moist substrate, a shallow water dish, escape-proof cover) - a morphing or morphed axolotl needs somewhere to haul out, which a normal aquatic setup doesn't provide.",
+        "Keep humidity high and skin from drying out completely during the transition - a morphing animal is vulnerable during the changeover.",
+        "Talk to an exotic vet experienced with amphibians - care for a morphed axolotl is genuinely different (terrestrial husbandry, different feeding), and getting guidance early helps."
+      ],
+      "not_do": [
+        "Don't assume this reverses on its own once significantly underway - by the time gill loss is obvious, treat it as likely progressing rather than waiting to see.",
+        "Don't keep it in a fully aquatic setup with no way to reach air once it's morphed - a fully land-formed axolotl can drown in a tank with no haul-out space."
+      ],
+      "followup": "This is one of the few outcomes on this tool that changes the animal's care needs permanently rather than resolving back to normal - if you're not confident setting up terrestrial housing, an exotic vet or experienced amphibian keeper is worth consulting directly.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls are neotenic: they normally keep their aquatic, gilled form for life instead of the land-based metamorphosis other salamanders go through. Occasionally, chronic stress, sustained warm water, or (rarely) iodine/hormone exposure triggers a real metamorphosis anyway - gills recede, lungs develop, and the skin becomes thicker and drier. It's not reversible once well underway, and it genuinely shortens a healthy axolotl's typical lifespan."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Check and fix the temperature immediately - sustained warm water is one of the most common triggers, and stopping the trigger early is the only real way to slow this down.",
+            "Reduce every source of chronic stress you can identify - overcrowding, aggressive tankmates, excessive handling, or a consistently disturbed environment.",
+            "If gill loss is already well advanced, start preparing a partial land setup (moist substrate, a shallow water dish, escape-proof cover) - a morphing or morphed axolotl needs somewhere to haul out, which a normal aquatic setup doesn't provide.",
+            "Keep humidity high and skin from drying out completely during the transition - a morphing animal is vulnerable during the changeover.",
+            "Talk to an exotic vet experienced with amphibians - care for a morphed axolotl is genuinely different (terrestrial husbandry, different feeding), and getting guidance early helps."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't assume this reverses on its own once significantly underway - by the time gill loss is obvious, treat it as likely progressing rather than waiting to see.",
+            "Don't keep it in a fully aquatic setup with no way to reach air once it's morphed - a fully land-formed axolotl can drown in a tank with no haul-out space."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep water reliably cool and minimise chronic stress - both are the known triggers, and both are within your control from day one."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "This is one of the few outcomes on this tool that changes the animal's care needs permanently rather than resolving back to normal - if you're not confident setting up terrestrial housing, an exotic vet or experienced amphibian keeper is worth consulting directly."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "injury-tankmate-aggression": {
+      "verdict": "This looks like: injury from another axolotl (or fish, if any are present) - regeneration will likely handle the physical repair, but the cause needs addressing",
+      "why": "Axolotls, especially juveniles, do nip at each other's limbs and gills, and any fish sharing the tank pose a similar risk. The good news is genuine limb and gill regeneration - the bad news is that repeated injury from an ongoing aggression source is a real stress and infection burden, not something to just let keep happening because it grows back.",
+      "confidence": "An injury pattern consistent with a bite (clean-ish wound, missing digit or gill filament) in a shared tank is a strong signal for tankmate aggression, especially with juveniles or size-mismatched axolotls.",
+      "steps": [
+        "Separate the injured axolotl into its own tank while it heals - this protects it from further injury and reduces infection risk.",
+        "Keep the water especially clean during recovery - regenerating tissue is vulnerable to infection until it's closed over.",
+        "Reassess the original tank setup: axolotls housed together should be a similar size, and even then, some pairs simply don't get along and need permanent separation.",
+        "If fish are present in that tank, this is also a sign to remove them - see our guide on axolotl tank mates for why fish and axolotls don't mix safely.",
+        "Watch the wound over the following weeks - clean, gradual regrowth is normal; redness, swelling, or no progress after a couple of weeks is worth a vet check."
+      ],
+      "not_do": [
+        "Don't put the same animals back together assuming it was a one-off - repeat aggression is common once it's started, especially with a size mismatch."
+      ],
+      "followup": "Regeneration typically takes weeks to a few months depending on what was lost - track healing progress rather than expecting it back to normal quickly, and keep the pairing separated in the meantime.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Axolotls, especially juveniles, do nip at each other's limbs and gills, and any fish sharing the tank pose a similar risk. The good news is genuine limb and gill regeneration - the bad news is that repeated injury from an ongoing aggression source is a real stress and infection burden, not something to just let keep happening because it grows back."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Separate the injured axolotl into its own tank while it heals - this protects it from further injury and reduces infection risk.",
+            "Keep the water especially clean during recovery - regenerating tissue is vulnerable to infection until it's closed over.",
+            "Reassess the original tank setup: axolotls housed together should be a similar size, and even then, some pairs simply don't get along and need permanent separation.",
+            "If fish are present in that tank, this is also a sign to remove them - see our guide on axolotl tank mates for why fish and axolotls don't mix safely.",
+            "Watch the wound over the following weeks - clean, gradual regrowth is normal; redness, swelling, or no progress after a couple of weeks is worth a vet check."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't put the same animals back together assuming it was a one-off - repeat aggression is common once it's started, especially with a size mismatch."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Only house similarly-sized axolotls together, watch new pairings closely, and separate permanently at the first sign of repeated aggression."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Regeneration typically takes weeks to a few months depending on what was lost - track healing progress rather than expecting it back to normal quickly, and keep the pairing separated in the meantime."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "injury-self-or-decor": {
+      "verdict": "This looks like: injury from sharp decor, a filter intake, or handling - not another animal",
+      "why": "With no tankmate to blame, the usual culprits are rough or sharp decorations, an unguarded filter intake catching a limb or gill, or slime-coat/skin damage from handling. Axolotls are soft-bodied and injure fairly easily on hardscape that would never trouble a fish.",
+      "confidence": "Without a tankmate in the picture, decor and equipment are the most common causes - worth a full tank check even if the specific culprit isn't obvious yet.",
+      "steps": [
+        "Inspect every piece of decor and hardscape for sharp edges, and check the filter intake has a sponge or guard covering it.",
+        "Keep the water clean while it heals - regenerating tissue is vulnerable to infection during recovery.",
+        "Reduce handling to the minimum necessary until the injury has visibly closed over.",
+        "If you can't identify a cause, consider whether recent tank maintenance (netting, moving decor) may have caused an accidental scrape."
+      ],
+      "not_do": [
+        "Don't leave a suspect sharp edge or unguarded intake in place \"for now\" - it will cause this again."
+      ],
+      "followup": "Track healing over the following weeks; regeneration is normal and expected, but no visible progress after a couple of weeks, or signs of infection (redness, swelling, fuzzy growth), is worth a vet check.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "With no tankmate to blame, the usual culprits are rough or sharp decorations, an unguarded filter intake catching a limb or gill, or slime-coat/skin damage from handling. Axolotls are soft-bodied and injure fairly easily on hardscape that would never trouble a fish."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Inspect every piece of decor and hardscape for sharp edges, and check the filter intake has a sponge or guard covering it.",
+            "Keep the water clean while it heals - regenerating tissue is vulnerable to infection during recovery.",
+            "Reduce handling to the minimum necessary until the injury has visibly closed over.",
+            "If you can't identify a cause, consider whether recent tank maintenance (netting, moving decor) may have caused an accidental scrape."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't leave a suspect sharp edge or unguarded intake in place \"for now\" - it will cause this again."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Check every piece of decor for sharp edges and guard filter intakes before adding an axolotl to a tank, not after an injury."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Track healing over the following weeks; regeneration is normal and expected, but no visible progress after a couple of weeks, or signs of infection (redness, swelling, fuzzy growth), is worth a vet check."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "erratic-chemical-irritation": {
+      "verdict": "This looks like: chemical irritation from something newly introduced to the tank or the room around it",
+      "why": "New decor that wasn't rinsed or cured, aerosols and cleaning sprays used near an open tank, scented candles, or medication dosed incorrectly can all irritate an axolotl's skin and gills and cause visibly erratic, distressed swimming very quickly.",
+      "confidence": "A clear time link - new item or product, then erratic behaviour shortly after - is a strong signal, and this is one of the more urgent patterns on this tool because the exposure is ongoing until you act.",
+      "steps": [
+        "Do a large water change immediately (50% or more) with dechlorinated, temperature-matched water to dilute whatever's in the water.",
+        "Remove whatever was newly added if it's still identifiable - unrinsed decor, a dosed product, anything that timeline-matches.",
+        "Run carbon or fresh mechanical/chemical filter media if you have it on hand - it helps pull dissolved contaminants out faster.",
+        "Ventilate the room and stop using any aerosols, sprays, or scented products nearby going forward - even airborne exposure near an open-top tank can reach the water.",
+        "Watch closely over the next few hours; if erratic behaviour continues past a large water change, this crosses into a vet-emergency situation."
+      ],
+      "not_do": [
+        "Don't add anything else to \"help\" (salt, more medication) before you've confirmed the water is clean - you could compound the problem."
+      ],
+      "followup": "Going forward, rinse or soak new decor before adding it, and keep aerosols and sprays away from an open tank permanently - this is a fully preventable category of emergency.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "New decor that wasn't rinsed or cured, aerosols and cleaning sprays used near an open tank, scented candles, or medication dosed incorrectly can all irritate an axolotl's skin and gills and cause visibly erratic, distressed swimming very quickly."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Do a large water change immediately (50% or more) with dechlorinated, temperature-matched water to dilute whatever's in the water.",
+            "Remove whatever was newly added if it's still identifiable - unrinsed decor, a dosed product, anything that timeline-matches.",
+            "Run carbon or fresh mechanical/chemical filter media if you have it on hand - it helps pull dissolved contaminants out faster.",
+            "Ventilate the room and stop using any aerosols, sprays, or scented products nearby going forward - even airborne exposure near an open-top tank can reach the water.",
+            "Watch closely over the next few hours; if erratic behaviour continues past a large water change, this crosses into a vet-emergency situation."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't add anything else to \"help\" (salt, more medication) before you've confirmed the water is clean - you could compound the problem."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Rinse or soak all new decor before adding it, and keep aerosols, sprays, and scented products away from an open tank permanently."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Going forward, rinse or soak new decor before adding it, and keep aerosols and sprays away from an open tank permanently - this is a fully preventable category of emergency."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "erratic-temperature-spike": {
+      "verdict": "This looks like: a temperature spike - axolotls react quickly and visibly once water gets too warm",
+      "why": "With no new products or decor to explain sudden erratic behaviour, temperature is the next most common and most urgent cause. Axolotls are cold-water animals with a narrow comfort range, and heat stress shows up fast as distressed, erratic swimming, not a gradual decline.",
+      "confidence": "Erratic swimming with no other obvious trigger, especially during warm weather or after any change to cooling equipment, points strongly at temperature - check it first.",
+      "steps": [
+        "Check the thermometer right now - if it reads above roughly 22-24°C, this is very likely the cause and needs immediate action.",
+        "Cool the tank fast: ice packs in a sealed bag floated in the water, a fan blowing across the surface, or moving the tank to a cooler room if that's feasible.",
+        "If you rely on a chiller, check it's actually running and set correctly - a failed or misconfigured chiller is a common cause of this exact scenario.",
+        "Increase surface agitation to help with oxygen, since warm water holds less of it on top of the direct heat stress.",
+        "Once temperature is back in range, expect behaviour to calm within a few hours - if it doesn't, treat this as escalating and involve a vet."
+      ],
+      "not_do": [
+        "Don't cool the water too fast with a large volume of cold tap water - a big, sudden temperature swing is its own stressor. Ice packs and fans are safer than a cold-water dump."
+      ],
+      "followup": "If this happens repeatedly in warm weather, a proper aquarium chiller is worth the investment rather than relying on fans and ice packs as your main defence - see our care guide's temperature section.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "With no new products or decor to explain sudden erratic behaviour, temperature is the next most common and most urgent cause. Axolotls are cold-water animals with a narrow comfort range, and heat stress shows up fast as distressed, erratic swimming, not a gradual decline."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Check the thermometer right now - if it reads above roughly 22-24°C, this is very likely the cause and needs immediate action.",
+            "Cool the tank fast: ice packs in a sealed bag floated in the water, a fan blowing across the surface, or moving the tank to a cooler room if that's feasible.",
+            "If you rely on a chiller, check it's actually running and set correctly - a failed or misconfigured chiller is a common cause of this exact scenario.",
+            "Increase surface agitation to help with oxygen, since warm water holds less of it on top of the direct heat stress.",
+            "Once temperature is back in range, expect behaviour to calm within a few hours - if it doesn't, treat this as escalating and involve a vet."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't cool the water too fast with a large volume of cold tap water - a big, sudden temperature swing is its own stressor. Ice packs and fans are safer than a cold-water dump."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Invest in a proper aquarium chiller if your room runs warm, rather than relying on fans and ice packs as your only defence."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If this happens repeatedly in warm weather, a proper aquarium chiller is worth the investment rather than relying on fans and ice packs as your main defence - see our care guide's temperature section."
+          ],
+          "items": []
+        }
+      ]
+    }
+  }
+}

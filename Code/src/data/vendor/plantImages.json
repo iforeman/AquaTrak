@@ -1,0 +1,1266 @@
+[
+  {
+    "name": "Java Fern",
+    "slug": "java-fern",
+    "file": "java-fern.webp",
+    "alt": "Java Fern (Microsorum pteropus)",
+    "source": "Wikimedia Commons · Public domain · Tsunamicarlos at English Wikipedia",
+    "title": "File:Microsorum pteropus.jpg"
+  },
+  {
+    "name": "Java Fern Windelov",
+    "slug": "java-fern-windelov",
+    "file": "java-fern-windelov.webp",
+    "alt": "Java Fern Windelov (Microsorum pteropus 'Windelov')",
+    "source": "Wikimedia Commons · Public domain · Tsunamicarlos at English Wikipedia",
+    "title": "File:Microsorum pteropus.jpg"
+  },
+  {
+    "name": "Java Fern Narrow Leaf",
+    "slug": "java-fern-narrow-leaf",
+    "file": "java-fern-narrow-leaf.webp",
+    "alt": "Java Fern Narrow Leaf (Microsorum pteropus 'Narrow')",
+    "source": "Wikimedia Commons · Public domain · Tsunamicarlos at English Wikipedia",
+    "title": "File:Microsorum pteropus.jpg"
+  },
+  {
+    "name": "Java Moss",
+    "slug": "java-moss",
+    "file": "java-moss.webp",
+    "alt": "Java Moss (Taxiphyllum barbieri)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Javamoos.jpg"
+  },
+  {
+    "name": "Christmas Moss",
+    "slug": "christmas-moss",
+    "file": "christmas-moss.webp",
+    "alt": "Christmas Moss (Vesicularia montagnei)",
+    "source": "Wikimedia Commons · CC BY-SA 2.0 · Storm from Canada",
+    "title": "File:Christmas moss and riccia (14441185564).jpg"
+  },
+  {
+    "name": "Weeping Moss",
+    "slug": "weeping-moss",
+    "file": "weeping-moss.webp",
+    "alt": "Weeping Moss (Vesicularia ferriei)",
+    "source": "iNaturalist · (c) animaluki, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/225312333"
+  },
+  {
+    "name": "Anubias Nana",
+    "slug": "anubias-nana",
+    "file": "anubias-nana.webp",
+    "alt": "Anubias Nana (Anubias barteri var. nana)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Anubias barteri var. nana kz01.jpg"
+  },
+  {
+    "name": "Anubias Nana Petite",
+    "slug": "anubias-nana-petite",
+    "file": "anubias-nana-petite.webp",
+    "alt": "Anubias Nana Petite (Anubias barteri var. nana 'Petite')",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Anubias Barteri",
+    "slug": "anubias-barteri",
+    "file": "anubias-barteri.webp",
+    "alt": "Anubias Barteri (Anubias barteri)",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Anubias Coffeefolia",
+    "slug": "anubias-coffeefolia",
+    "file": "anubias-coffeefolia.webp",
+    "alt": "Anubias Coffeefolia (Anubias barteri 'Coffeefolia')",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Anubias barteri 'Coffeefolia' kz01.jpg"
+  },
+  {
+    "name": "Anubias Hastifolia",
+    "slug": "anubias-hastifolia",
+    "file": "anubias-hastifolia.webp",
+    "alt": "Anubias Hastifolia (Anubias hastifolia)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Anubias hastifolia.jpg"
+  },
+  {
+    "name": "Amazon Sword",
+    "slug": "amazon-sword",
+    "file": "amazon-sword.webp",
+    "alt": "Amazon Sword (Echinodorus bleheri)",
+    "source": "Wikimedia Commons · Public domain · Salvatore vitale",
+    "title": "File:Echinodorus bleheri.jpg"
+  },
+  {
+    "name": "Ozelot Sword",
+    "slug": "ozelot-sword",
+    "file": "ozelot-sword.webp",
+    "alt": "Ozelot Sword (Echinodorus 'Ozelot')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Marrabbio2",
+    "title": "File:Echinodorus ozelot.jpg"
+  },
+  {
+    "name": "Dwarf Sagittaria",
+    "slug": "dwarf-sagittaria",
+    "file": "dwarf-sagittaria.webp",
+    "alt": "Dwarf Sagittaria (Sagittaria subulata)",
+    "source": "Wikimedia Commons · CC0 · Daderot",
+    "title": "File:Sagittaria subulata - Copenhagen Botanical Garden - DSC07957.JPG"
+  },
+  {
+    "name": "Vallisneria",
+    "slug": "vallisneria",
+    "file": "vallisneria.webp",
+    "alt": "Vallisneria (Vallisneria spiralis)",
+    "source": "Wikimedia Commons · Public domain",
+    "title": "File:Vallisneria spiralis Erasmus Darwin 1789.jpg"
+  },
+  {
+    "name": "Dwarf Vallisneria",
+    "slug": "dwarf-vallisneria",
+    "file": "dwarf-vallisneria.webp",
+    "alt": "Dwarf Vallisneria (Vallisneria nana)",
+    "source": "Wikimedia Commons · CC BY 2.0 · Kevin Thiele from Perth, Australia",
+    "title": "File:Vallisneria nana (6968943781).jpg"
+  },
+  {
+    "name": "Jungle Val",
+    "slug": "jungle-val",
+    "file": "jungle-val.webp",
+    "alt": "Jungle Val (Vallisneria americana)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Fredlyfish4",
+    "title": "File:Vallisneria americana UMFS 1.JPG"
+  },
+  {
+    "name": "Crypt Wendtii",
+    "slug": "crypt-wendtii",
+    "file": "crypt-wendtii.webp",
+    "alt": "Crypt Wendtii (Cryptocoryne wendtii)",
+    "source": "Wikimedia Commons · CC BY 2.5 · Haplochromis",
+    "title": "File:Cryptocoryne wendtii.JPG"
+  },
+  {
+    "name": "Crypt Undulata",
+    "slug": "crypt-undulata",
+    "file": "crypt-undulata.webp",
+    "alt": "Crypt Undulata (Cryptocoryne undulata)",
+    "source": "iNaturalist · (c) Sakuntha Shehara, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/217101898"
+  },
+  {
+    "name": "Crypt Parva",
+    "slug": "crypt-parva",
+    "file": "crypt-parva.webp",
+    "alt": "Crypt Parva (Cryptocoryne parva)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Cryptocoryne parva.jpg"
+  },
+  {
+    "name": "Crypt Balansae",
+    "slug": "crypt-balansae",
+    "file": "crypt-balansae.webp",
+    "alt": "Crypt Balansae (Cryptocoryne balansae)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Cryptocoryne crispatula kz01.jpg"
+  },
+  {
+    "name": "Crypt Lucens",
+    "slug": "crypt-lucens",
+    "file": "crypt-lucens.webp",
+    "alt": "Crypt Lucens (Cryptocoryne lucens)",
+    "source": "Wikimedia Commons · CC BY 4.0 · Yercaud-elango",
+    "title": "File:Cryptocoryne lucens-2-veda aquarium-bengaluru-India.jpg"
+  },
+  {
+    "name": "Crypt Spiralis",
+    "slug": "crypt-spiralis",
+    "file": "crypt-spiralis.webp",
+    "alt": "Crypt Spiralis (Cryptocoryne spiralis)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Ruppia2000",
+    "title": "File:Fig. 06 Cryptocoryne spiralis.jpg"
+  },
+  {
+    "name": "Water Wisteria",
+    "slug": "water-wisteria",
+    "file": "water-wisteria.webp",
+    "alt": "Water Wisteria (Hygrophila difformis)",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Hygrophila difformis.jpg"
+  },
+  {
+    "name": "Dwarf Hygrophila",
+    "slug": "dwarf-hygrophila",
+    "file": "dwarf-hygrophila.webp",
+    "alt": "Dwarf Hygrophila (Hygrophila polysperma)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila polysperma.JPG"
+  },
+  {
+    "name": "Hygrophila Siamensis 53B",
+    "slug": "hygrophila-siamensis-53b",
+    "file": "hygrophila-siamensis-53b.webp",
+    "alt": "Hygrophila Siamensis 53B (Hygrophila corymbosa 'Siamensis 53B')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila corymbosa siamensis.JPG"
+  },
+  {
+    "name": "Hygrophila Pinnatifida",
+    "slug": "hygrophila-pinnatifida",
+    "file": "hygrophila-pinnatifida.webp",
+    "alt": "Hygrophila Pinnatifida (Hygrophila pinnatifida)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Hygrophila pinnatifida kz01.jpg"
+  },
+  {
+    "name": "Rotala Rotundifolia",
+    "slug": "rotala-rotundifolia",
+    "file": "rotala-rotundifolia.webp",
+    "alt": "Rotala Rotundifolia (Rotala rotundifolia)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Vinayaraj",
+    "title": "File:Rotala rotundifolia.jpg"
+  },
+  {
+    "name": "Rotala Indica",
+    "slug": "rotala-indica",
+    "file": "rotala-indica.webp",
+    "alt": "Rotala Indica (Rotala indica)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show_ryu",
+    "title": "File:Rotala indica var. uliginosa.JPG"
+  },
+  {
+    "name": "Rotala Macrandra",
+    "slug": "rotala-macrandra",
+    "file": "rotala-macrandra.webp",
+    "alt": "Rotala Macrandra (Rotala macrandra)",
+    "source": "Wikimedia Commons · CC BY-SA 2.0 · Dinesh Valke from Thane, India",
+    "title": "File:Rotala macrandra (8583650062).jpg"
+  },
+  {
+    "name": "Ludwigia Repens",
+    "slug": "ludwigia-repens",
+    "file": "ludwigia-repens.webp",
+    "alt": "Ludwigia Repens (Ludwigia repens)",
+    "source": "Wikimedia Commons · Public domain · Show_ryu",
+    "title": "File:Ludwigia repens.JPG"
+  },
+  {
+    "name": "Ludwigia Super Red",
+    "slug": "ludwigia-super-red",
+    "file": "ludwigia-super-red.webp",
+    "alt": "Ludwigia Super Red (Ludwigia palustris 'Super Red')",
+    "source": "Wikimedia Commons · CC BY 3.0 · Forest &amp; Kim Starr",
+    "title": "File:Starr 070515-7067 Ludwigia palustris.jpg"
+  },
+  {
+    "name": "Ludwigia Arcuata",
+    "slug": "ludwigia-arcuata",
+    "file": "ludwigia-arcuata.webp",
+    "alt": "Ludwigia Arcuata (Ludwigia arcuata)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Kudapan21",
+    "title": "File:Ludwigia arcuata submerged form.jpg"
+  },
+  {
+    "name": "Bacopa Caroliniana",
+    "slug": "bacopa-caroliniana",
+    "file": "bacopa-caroliniana.webp",
+    "alt": "Bacopa Caroliniana (Bacopa caroliniana)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · User:BotBln",
+    "title": "File:Bacopa caroliniana BotGardBln07122011B.JPG"
+  },
+  {
+    "name": "Moneywort",
+    "slug": "moneywort",
+    "file": "moneywort.webp",
+    "alt": "Moneywort (Bacopa monnieri)",
+    "source": "Wikimedia Commons · CC BY 3.0 · Forest &amp; Kim Starr",
+    "title": "File:Starr 010818-0007 Bacopa monnieri.jpg"
+  },
+  {
+    "name": "Green Cabomba",
+    "slug": "green-cabomba",
+    "file": "green-cabomba.webp",
+    "alt": "Green Cabomba (Cabomba caroliniana)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show ryu",
+    "title": "File:Cabomba caroliniana leaves.jpg"
+  },
+  {
+    "name": "Hornwort",
+    "slug": "hornwort",
+    "file": "hornwort.webp",
+    "alt": "Hornwort (Ceratophyllum demersum)",
+    "source": "Wikimedia Commons · Public domain · S.Tanaka",
+    "title": "File:Ceratophyllum demersum var.demersum..JPG"
+  },
+  {
+    "name": "Elodea",
+    "slug": "elodea",
+    "file": "elodea.webp",
+    "alt": "Elodea (Egeria densa)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kristian Peters -- Fabelfroh 15:13, 16 March 2006 (UTC)",
+    "title": "File:Egeria densa detail.jpeg"
+  },
+  {
+    "name": "Water Sprite",
+    "slug": "water-sprite",
+    "file": "water-sprite.webp",
+    "alt": "Water Sprite (Ceratopteris thalictroides)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show_ryu",
+    "title": "File:Ceratopteris thalictroides.JPG"
+  },
+  {
+    "name": "Indian Fern",
+    "slug": "indian-fern",
+    "file": "indian-fern.webp",
+    "alt": "Indian Fern (Ceratopteris cornuta)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · 16toki",
+    "title": "File:Ceratopteris cornuta.JPG"
+  },
+  {
+    "name": "African Water Fern",
+    "slug": "african-water-fern",
+    "file": "african-water-fern.webp",
+    "alt": "African Water Fern (Bolbitis heudelotii)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Bolbitis heudelotii kz01.jpg"
+  },
+  {
+    "name": "Dwarf Hairgrass",
+    "slug": "dwarf-hairgrass",
+    "file": "dwarf-hairgrass.webp",
+    "alt": "Dwarf Hairgrass (Eleocharis parvula)",
+    "source": "Wikimedia Commons · Public domain · Robert H. Mohlenbrock",
+    "title": "File:Eleocharis parvula NRCS-1.jpg"
+  },
+  {
+    "name": "Hairgrass",
+    "slug": "hairgrass",
+    "file": "hairgrass.webp",
+    "alt": "Hairgrass (Eleocharis acicularis)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kristian Peters -- Fabelfroh 07:18, 1 July 2007 (UTC)",
+    "title": "File:Eleocharis acicularis.jpeg"
+  },
+  {
+    "name": "Monte Carlo",
+    "slug": "monte-carlo",
+    "file": "monte-carlo.webp",
+    "alt": "Monte Carlo (Micranthemum tweediei)",
+    "source": "Wikimedia Commons · CC BY 4.0 · Yercaud-elango",
+    "title": "File:Micranthemum tweediei-1-veda aquarium-bengaluru-India.jpg"
+  },
+  {
+    "name": "HC Cuba",
+    "slug": "hc-cuba",
+    "file": "hc-cuba.webp",
+    "alt": "HC Cuba (Hemianthus callitrichoides)",
+    "source": "iNaturalist · (c) Octavio Rivera Hernández, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/191696167"
+  },
+  {
+    "name": "Glossostigma",
+    "slug": "glossostigma",
+    "file": "glossostigma.webp",
+    "alt": "Glossostigma (Glossostigma elatinoides)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Miriam Serrano Álvarez",
+    "title": "File:Glossostigma elatinoides.jpg"
+  },
+  {
+    "name": "Dwarf Four Leaf Clover",
+    "slug": "dwarf-four-leaf-clover",
+    "file": "dwarf-four-leaf-clover.webp",
+    "alt": "Dwarf Four Leaf Clover (Marsilea hirsuta)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Jeffdelonge",
+    "title": "File:Marsilea azorica01.jpg"
+  },
+  {
+    "name": "Marsilea Crenata",
+    "slug": "marsilea-crenata",
+    "file": "marsilea-crenata.webp",
+    "alt": "Marsilea Crenata (Marsilea crenata)",
+    "source": "Wikimedia Commons · Public domain · Show ryu",
+    "title": "File:Marsilea crenata.JPG"
+  },
+  {
+    "name": "Staurogyne Repens",
+    "slug": "staurogyne-repens",
+    "file": "staurogyne-repens.webp",
+    "alt": "Staurogyne Repens (Staurogyne repens)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · 호로조",
+    "title": "File:S. repens in a tank.jpg"
+  },
+  {
+    "name": "Alternanthera Reineckii",
+    "slug": "alternanthera-reineckii",
+    "file": "alternanthera-reineckii.webp",
+    "alt": "Alternanthera Reineckii (Alternanthera reineckii)",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. Rchampagne assumed (based on copyright claims).",
+    "title": "File:Alternanthera 02.jpg"
+  },
+  {
+    "name": "AR Mini",
+    "slug": "ar-mini",
+    "file": "ar-mini.webp",
+    "alt": "AR Mini (Alternanthera reineckii 'Mini')",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. Rchampagne assumed (based on copyright claims).",
+    "title": "File:Alternanthera 02.jpg"
+  },
+  {
+    "name": "Ambulia",
+    "slug": "ambulia",
+    "file": "ambulia.webp",
+    "alt": "Ambulia (Limnophila sessiliflora)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · kajuko",
+    "title": "File:Limnophila sessiliflora.jpg"
+  },
+  {
+    "name": "Downoi",
+    "slug": "downoi",
+    "file": "downoi.webp",
+    "alt": "Downoi (Pogostemon helferi)",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. S.Tanaka~commonswiki assumed (based on copyright claims).",
+    "title": "File:Pogostemon3.jpg"
+  },
+  {
+    "name": "Pogostemon Erectus",
+    "slug": "pogostemon-erectus",
+    "file": "pogostemon-erectus.webp",
+    "alt": "Pogostemon Erectus (Pogostemon erectus)",
+    "source": "iNaturalist · (c) Vaishnavi patil, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/329031681"
+  },
+  {
+    "name": "Bucephalandra",
+    "slug": "bucephalandra",
+    "file": "bucephalandra.webp",
+    "alt": "Bucephalandra (Bucephalandra sp.)",
+    "source": "iNaturalist · (c) Hazimah Din, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/381502976"
+  },
+  {
+    "name": "Amazon Frogbit",
+    "slug": "amazon-frogbit",
+    "file": "amazon-frogbit.webp",
+    "alt": "Amazon Frogbit (Limnobium laevigatum)",
+    "source": "Wikimedia Commons · Public domain · Cardex",
+    "title": "File:Limnobium laevigatum.JPG"
+  },
+  {
+    "name": "Duckweed",
+    "slug": "duckweed",
+    "file": "duckweed.webp",
+    "alt": "Duckweed (Lemna minor)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kurt Stüber [1]",
+    "title": "File:Lemna minor1.jpg"
+  },
+  {
+    "name": "Red Root Floater",
+    "slug": "red-root-floater",
+    "file": "red-root-floater.webp",
+    "alt": "Red Root Floater (Phyllanthus fluitans)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Agnieszka Kwiecień, Nova",
+    "title": "File:Phyllanthus fluitans 2010-06-20 01.jpg"
+  },
+  {
+    "name": "Water Spangles",
+    "slug": "water-spangles",
+    "file": "water-spangles.webp",
+    "alt": "Water Spangles (Salvinia minima)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kurt Stüber [1]",
+    "title": "File:Salvinia minima 1.jpg"
+  },
+  {
+    "name": "Dwarf Water Lettuce",
+    "slug": "dwarf-water-lettuce",
+    "file": "dwarf-water-lettuce.webp",
+    "alt": "Dwarf Water Lettuce (Pistia stratiotes 'Dwarf')",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. Haplochromis assumed (based on copyright claims).",
+    "title": "File:Pistia stratiotes 1a.jpg"
+  },
+  {
+    "name": "Crystalwort",
+    "slug": "crystalwort",
+    "file": "crystalwort.webp",
+    "alt": "Crystalwort (Riccia fluitans)",
+    "source": "Wikimedia Commons · CC BY 2.5",
+    "title": "File:RicciaFluitans1.jpg"
+  },
+  {
+    "name": "Dwarf Aquarium Lily",
+    "slug": "dwarf-aquarium-lily",
+    "file": "dwarf-aquarium-lily.webp",
+    "alt": "Dwarf Aquarium Lily (Nymphaea stellata)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Diego Delso",
+    "title": "File:Nenúfar de Sri Lanka (Nymphaea nouchali), Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 02.jpg"
+  },
+  {
+    "name": "Tiger Lotus",
+    "slug": "tiger-lotus",
+    "file": "tiger-lotus.webp",
+    "alt": "Tiger Lotus (Nymphaea lotus)",
+    "source": "Wikimedia Commons · Public domain",
+    "title": "File:Nymphaea lotus 1.jpg"
+  },
+  {
+    "name": "Banana Plant",
+    "slug": "banana-plant",
+    "file": "banana-plant.webp",
+    "alt": "Banana Plant (Nymphoides aquatica)",
+    "source": "Wikimedia Commons · Public domain · Show_ryu",
+    "title": "File:Nymphoides aquatica.JPG"
+  },
+  {
+    "name": "Aponogeton Ulvaceus",
+    "slug": "aponogeton-ulvaceus",
+    "file": "aponogeton-ulvaceus.webp",
+    "alt": "Aponogeton Ulvaceus (Aponogeton ulvaceus)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Aponogeton ulvaceus.jpg"
+  },
+  {
+    "name": "Aponogeton Crispus",
+    "slug": "aponogeton-crispus",
+    "file": "aponogeton-crispus.webp",
+    "alt": "Aponogeton Crispus (Aponogeton crispus)",
+    "source": "Wikimedia Commons · Public domain · Drhyperlaur at English Wikipedia",
+    "title": "File:Aponogeton crispus.jpg"
+  },
+  {
+    "name": "Madagascar Lace Plant",
+    "slug": "madagascar-lace-plant",
+    "file": "madagascar-lace-plant.webp",
+    "alt": "Madagascar Lace Plant (Aponogeton madagascariensis)",
+    "source": "Wikimedia Commons · Public domain · William Jackson Hooker",
+    "title": "File:Aponogeton madagascariensis.jpg"
+  },
+  {
+    "name": "Brazilian Pennywort",
+    "slug": "brazilian-pennywort",
+    "file": "brazilian-pennywort.webp",
+    "alt": "Brazilian Pennywort (Hydrocotyle leucocephala)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Wouter Hagens",
+    "title": "File:Hydrocotyle leucocephala B.jpg"
+  },
+  {
+    "name": "Hydrocotyle Japan",
+    "slug": "hydrocotyle-japan",
+    "file": "hydrocotyle-japan.webp",
+    "alt": "Hydrocotyle Japan (Hydrocotyle tripartita)",
+    "source": "Wikimedia Commons · Public domain · S.E. Thorpe",
+    "title": "File:Hydrocotyle tripartita.jpg"
+  },
+  {
+    "name": "Pogostemon Octopus",
+    "slug": "pogostemon-octopus",
+    "file": "pogostemon-octopus.webp",
+    "alt": "Pogostemon Octopus (Pogostemon stellatus)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Tsunamicarlos",
+    "title": "File:Pogostemon-stellatus.jpg"
+  },
+  {
+    "name": "Milfoil",
+    "slug": "milfoil",
+    "file": "milfoil.webp",
+    "alt": "Milfoil (Myriophyllum spicatum)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Myriophyllum spicatum kz01.jpg"
+  },
+  {
+    "name": "Ludwigia Ovalis",
+    "slug": "ludwigia-ovalis",
+    "file": "ludwigia-ovalis.webp",
+    "alt": "Ludwigia Ovalis (Ludwigia ovalis)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show ryu .",
+    "title": "File:Ludwigia repens with a water root - 20091016.jpg"
+  },
+  {
+    "name": "Nesaea Golden",
+    "slug": "nesaea-golden",
+    "file": "nesaea-golden.webp",
+    "alt": "Nesaea Golden (Nesaea pedicellata 'Golden')",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Nesaea pedicellata.jpg"
+  },
+  {
+    "name": "Blyxa Japonica",
+    "slug": "blyxa-japonica",
+    "file": "blyxa-japonica.webp",
+    "alt": "Blyxa Japonica (Blyxa japonica)",
+    "source": "Wikimedia Commons · CC BY 4.0 · 何小花",
+    "title": "File:Blyxa japonica 212748649.jpg"
+  },
+  {
+    "name": "Eriocaulon",
+    "slug": "eriocaulon",
+    "file": "eriocaulon.webp",
+    "alt": "Eriocaulon (Eriocaulon cinereum)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show_ryu",
+    "title": "File:Eriocaulon cinereum.JPG"
+  },
+  {
+    "name": "Pygmy Chain Sword",
+    "slug": "pygmy-chain-sword",
+    "file": "pygmy-chain-sword.webp",
+    "alt": "Pygmy Chain Sword (Helanthium tenellum)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Helanthium tenellum kz02.jpg"
+  },
+  {
+    "name": "Dwarf Chain Sword",
+    "slug": "dwarf-chain-sword",
+    "file": "dwarf-chain-sword.webp",
+    "alt": "Dwarf Chain Sword (Echinodorus tenellus)",
+    "source": "Wikimedia Commons · Public domain · USDA-NRCS PLANTS Database / Britton, N.L., and A. Brown. 1913. An illustrated flora of the northern United States, Canada and the British Possessions. Vol. 1: 95.",
+    "title": "File:Echinodorus tenellus BB-1913.jpg"
+  },
+  {
+    "name": "Shoreweed",
+    "slug": "shoreweed",
+    "file": "shoreweed.webp",
+    "alt": "Shoreweed (Littorella uniflora)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Christian Fischer",
+    "title": "File:LittorellaUniflora.jpg"
+  },
+  {
+    "name": "Cardinal Plant",
+    "slug": "cardinal-plant",
+    "file": "cardinal-plant.webp",
+    "alt": "Cardinal Plant (Lobelia cardinalis)",
+    "source": "Wikimedia Commons · Public domain · Barnes, Dr. Thomas G.",
+    "title": "File:Lobelia cardinalis - Cardinal Flower.jpg"
+  },
+  {
+    "name": "Ludwigia Brevipes",
+    "slug": "ludwigia-brevipes",
+    "file": "ludwigia-brevipes.webp",
+    "alt": "Ludwigia Brevipes (Ludwigia brevipes)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Ludwigia brevipes kz01.jpg"
+  },
+  {
+    "name": "Mermaid Weed",
+    "slug": "mermaid-weed",
+    "file": "mermaid-weed.webp",
+    "alt": "Mermaid Weed (Proserpinaca palustris)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Rudi77",
+    "title": "File:Proserpinaca palustris 003.jpg"
+  },
+  {
+    "name": "Giant Sagittaria",
+    "slug": "giant-sagittaria",
+    "file": "giant-sagittaria.webp",
+    "alt": "Giant Sagittaria (Sagittaria platyphylla)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Show_ryu",
+    "title": "File:Sagittaria platyphylla.JPG"
+  },
+  {
+    "name": "African Onion Plant",
+    "slug": "african-onion-plant",
+    "file": "african-onion-plant.webp",
+    "alt": "African Onion Plant (Crinum calamistratum)",
+    "source": "Wikimedia Commons · CC0 · Daderot",
+    "title": "File:Crinum calamistratum - Victoriahuset, Bergianska trädgården - Stockholm, Sweden - DSC00286.JPG"
+  },
+  {
+    "name": "Crinum Natans",
+    "slug": "crinum-natans",
+    "file": "crinum-natans.webp",
+    "alt": "Crinum Natans (Crinum natans)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Zaire at de.wikipedia",
+    "title": "File:Crinum natans.jpg"
+  },
+  {
+    "name": "Trident Java Fern",
+    "slug": "trident-java-fern",
+    "file": "trident-java-fern.webp",
+    "alt": "Trident Java Fern (Microsorum pteropus 'Trident')",
+    "source": "Wikimedia Commons · Public domain · Tsunamicarlos at English Wikipedia",
+    "title": "File:Microsorum pteropus.jpg"
+  },
+  {
+    "name": "Susswassertang",
+    "slug": "susswassertang",
+    "file": "susswassertang.webp",
+    "alt": "Susswassertang (Lomariopsis lineata)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Rǫgn",
+    "title": "File:Lomariopsis gametophyte in water.jpg"
+  },
+  {
+    "name": "Round Pellia",
+    "slug": "round-pellia",
+    "file": "round-pellia.webp",
+    "alt": "Round Pellia (Monosolenium tenerum)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Monosolenium tenerum kz01.jpg"
+  },
+  {
+    "name": "Willow Moss",
+    "slug": "willow-moss",
+    "file": "willow-moss.webp",
+    "alt": "Willow Moss (Fontinalis antipyretica)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kurt Stüber [1]",
+    "title": "File:Fontinalis antipyretica2.jpg"
+  },
+  {
+    "name": "Phoenix Moss",
+    "slug": "phoenix-moss",
+    "file": "phoenix-moss.webp",
+    "alt": "Phoenix Moss (Fissidens fontanus)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Njmeyer03",
+    "title": "File:F. fontanus frond.jpg"
+  },
+  {
+    "name": "Mini Pellia",
+    "slug": "mini-pellia",
+    "file": "mini-pellia.webp",
+    "alt": "Mini Pellia (Riccardia chamedryfolia)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Kristian Peters ( Fabelfroh )",
+    "title": "File:Riccardia chamedryfolia.jpeg"
+  },
+  {
+    "name": "Temple Plant",
+    "slug": "temple-plant",
+    "file": "temple-plant.webp",
+    "alt": "Temple Plant (Hygrophila corymbosa)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila corymbosa siamensis.JPG"
+  },
+  {
+    "name": "Temple Plant Compact",
+    "slug": "temple-plant-compact",
+    "file": "temple-plant-compact.webp",
+    "alt": "Temple Plant Compact (Hygrophila corymbosa 'Kompakt')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila corymbosa siamensis.JPG"
+  },
+  {
+    "name": "Temple Plant Stricta",
+    "slug": "temple-plant-stricta",
+    "file": "temple-plant-stricta.webp",
+    "alt": "Temple Plant Stricta (Hygrophila corymbosa 'Stricta')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila corymbosa siamensis.JPG"
+  },
+  {
+    "name": "Crypt Beckettii",
+    "slug": "crypt-beckettii",
+    "file": "crypt-beckettii.webp",
+    "alt": "Crypt Beckettii (Cryptocoryne beckettii)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Cryptocoryne beckettii kz1.jpg"
+  },
+  {
+    "name": "Crypt Albida",
+    "slug": "crypt-albida",
+    "file": "crypt-albida.webp",
+    "alt": "Crypt Albida (Cryptocoryne albida)",
+    "source": "Wikimedia Commons · CC0 · Daderot",
+    "title": "File:Cryptocoryne albida - Copenhagen Botanical Garden - DSC07958.JPG"
+  },
+  {
+    "name": "Crypt Willisii",
+    "slug": "crypt-willisii",
+    "file": "crypt-willisii.webp",
+    "alt": "Crypt Willisii (Cryptocoryne x willisii)",
+    "source": "Wikimedia Commons · CC0 · Hannob",
+    "title": "File:Cryptocoryne x Willisii.jpg"
+  },
+  {
+    "name": "Crypt Pontedera",
+    "slug": "crypt-pontedera",
+    "file": "crypt-pontedera.webp",
+    "alt": "Crypt Pontedera (Cryptocoryne pontederiifolia)",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. S.Tanaka~commonswiki assumed (based on copyright claims).",
+    "title": "File:Cryptocoryne Flower.JPG"
+  },
+  {
+    "name": "Crypt Nurii",
+    "slug": "crypt-nurii",
+    "file": "crypt-nurii.webp",
+    "alt": "Crypt Nurii (Cryptocoryne nurii)",
+    "source": "iNaturalist · (c) Edward, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/290615330"
+  },
+  {
+    "name": "Anubias Lanceolata",
+    "slug": "anubias-lanceolata",
+    "file": "anubias-lanceolata.webp",
+    "alt": "Anubias Lanceolata (Anubias lanceolata)",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Anubias Minima",
+    "slug": "anubias-minima",
+    "file": "anubias-minima.webp",
+    "alt": "Anubias Minima (Anubias gracilis)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Anubias gracilis x A. barteri var. glabra kz01.jpg"
+  },
+  {
+    "name": "Congo Anubias",
+    "slug": "congo-anubias",
+    "file": "congo-anubias.webp",
+    "alt": "Congo Anubias (Anubias heterophylla)",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. S.Tanaka~commonswiki assumed (based on copyright claims).",
+    "title": "File:Anubias heterophylla..JPG"
+  },
+  {
+    "name": "Giant Anubias",
+    "slug": "giant-anubias",
+    "file": "giant-anubias.webp",
+    "alt": "Giant Anubias (Anubias gigantea)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Ji-Elle",
+    "title": "File:Anubias gigantea-Jardin des Plantes de Paris.jpg"
+  },
+  {
+    "name": "Whorled Rotala",
+    "slug": "whorled-rotala",
+    "file": "whorled-rotala.webp",
+    "alt": "Whorled Rotala (Rotala wallichii)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Rotala wallichii.jpg"
+  },
+  {
+    "name": "Red Ammania",
+    "slug": "red-ammania",
+    "file": "red-ammania.webp",
+    "alt": "Red Ammania (Ammannia gracilis)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · User:Pmerino",
+    "title": "File:Ammannia gracilis.jpg"
+  },
+  {
+    "name": "Red Leaf Hygro",
+    "slug": "red-leaf-hygro",
+    "file": "red-leaf-hygro.webp",
+    "alt": "Red Leaf Hygro (Persicaria hydropiper)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Salicyna",
+    "title": "File:Persicaria hydropiper 2018-05-16 2101.jpg"
+  },
+  {
+    "name": "Mini Cardinal Plant",
+    "slug": "mini-cardinal-plant",
+    "file": "mini-cardinal-plant.webp",
+    "alt": "Mini Cardinal Plant (Lobelia cardinalis 'Mini')",
+    "source": "Wikimedia Commons · Public domain · Barnes, Dr. Thomas G.",
+    "title": "File:Lobelia cardinalis - Cardinal Flower.jpg"
+  },
+  {
+    "name": "Blyxa Aubertii",
+    "slug": "blyxa-aubertii",
+    "file": "blyxa-aubertii.webp",
+    "alt": "Blyxa Aubertii (Blyxa aubertii)",
+    "source": "Wikimedia Commons · CC BY 4.0 · coenobita",
+    "title": "File:Blyxa aubertii 18393352.jpg"
+  },
+  {
+    "name": "African Elodea",
+    "slug": "african-elodea",
+    "file": "african-elodea.webp",
+    "alt": "African Elodea (Lagarosiphon major)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Lorenz Seebauer",
+    "title": "File:Lagarosiphon major Detail.jpg"
+  },
+  {
+    "name": "River Buttercup",
+    "slug": "river-buttercup",
+    "file": "river-buttercup.webp",
+    "alt": "River Buttercup (Ranunculus inundatus)",
+    "source": "Wikimedia Commons · CC BY 2.0 · Harry Rose from South West Rocks, Australia",
+    "title": "File:Ranunculus inundatus flower1 (17958226506).jpg"
+  },
+  {
+    "name": "Bladderwort",
+    "slug": "bladderwort",
+    "file": "bladderwort.webp",
+    "alt": "Bladderwort (Utricularia graminifolia)",
+    "source": "Wikimedia Commons · Public domain · fischermans",
+    "title": "File:Utricularia graminifolia.jpg"
+  },
+  {
+    "name": "Narrow Trident Fern",
+    "slug": "narrow-trident-fern",
+    "file": "narrow-trident-fern.webp",
+    "alt": "Narrow Trident Fern (Microsorum pteropus 'Narrow Trident')",
+    "source": "Wikimedia Commons · Public domain · Tsunamicarlos at English Wikipedia",
+    "title": "File:Microsorum pteropus.jpg"
+  },
+  {
+    "name": "Leptochilus Fern",
+    "slug": "leptochilus-fern",
+    "file": "leptochilus-fern.webp",
+    "alt": "Leptochilus Fern (Leptochilus pteropus)",
+    "source": "Wikimedia Commons · CC BY 4.0 · Abhik.Mazumdar.73",
+    "title": "File:Java Fern Needle - Leptochilus pteropus in hand.jpg"
+  },
+  {
+    "name": "Taiwan Moss",
+    "slug": "taiwan-moss",
+    "file": "taiwan-moss.webp",
+    "alt": "Taiwan Moss (Taxiphyllum alternans 'Taiwan')",
+    "source": "iNaturalist · (c) James Hardee, some rights reserved (CC BY)",
+    "title": "https://www.inaturalist.org/observations/263182217"
+  },
+  {
+    "name": "Peacock Moss",
+    "slug": "peacock-moss",
+    "file": "peacock-moss.webp",
+    "alt": "Peacock Moss (Taxiphyllum sp. 'Peacock')",
+    "source": "Wikimedia Commons · CC BY 4.0 · Yercaud-elango",
+    "title": "File:Taxiphyllum sp.Peacock-1-veda aquarium-bengaluru-India.jpg"
+  },
+  {
+    "name": "Fairy Moss",
+    "slug": "fairy-moss",
+    "file": "fairy-moss.webp",
+    "alt": "Fairy Moss (Azolla caroliniana)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · User:SB_Johnny",
+    "title": "File:Azolla cristata winter color 001.jpg"
+  },
+  {
+    "name": "Giant Duckweed",
+    "slug": "giant-duckweed",
+    "file": "giant-duckweed.webp",
+    "alt": "Giant Duckweed (Spirodela polyrhiza)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · W. Bulach",
+    "title": "File:00 1008 Vielwurzelige Teichlinse (Spirodela polyrhiza) - Wassersalat (Pista stratiotes).jpg"
+  },
+  {
+    "name": "American Frogbit",
+    "slug": "american-frogbit",
+    "file": "american-frogbit.webp",
+    "alt": "American Frogbit (Limnobium spongia)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Wer?Du?!",
+    "title": "File:Limnobium spongia 02.jpg"
+  },
+  {
+    "name": "Water Hyacinth",
+    "slug": "water-hyacinth",
+    "file": "water-hyacinth.webp",
+    "alt": "Water Hyacinth (Eichhornia crassipes)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Wilfredor",
+    "title": "File:Eichhornia crassipes from Maracaibo.jpg"
+  },
+  {
+    "name": "Brazilian Micro Sword",
+    "slug": "brazilian-micro-sword",
+    "file": "brazilian-micro-sword.webp",
+    "alt": "Brazilian Micro Sword (Lilaeopsis brasiliensis)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Averater",
+    "title": "File:Lilaeopsis brasiliensis flower (1).jpg"
+  },
+  {
+    "name": "Dwarf Sagittaria (micro)",
+    "slug": "dwarf-sagittaria-micro",
+    "file": "dwarf-sagittaria-micro.webp",
+    "alt": "Dwarf Sagittaria (micro) (Sagittaria pusilla)",
+    "source": "Wikimedia Commons · CC0 · Daderot",
+    "title": "File:Sagittaria subulata - Copenhagen Botanical Garden - DSC07957.JPG"
+  },
+  {
+    "name": "Umbrella Hairgrass",
+    "slug": "umbrella-hairgrass",
+    "file": "umbrella-hairgrass.webp",
+    "alt": "Umbrella Hairgrass (Eleocharis vivipara)",
+    "source": "Wikimedia Commons · CC BY 4.0 · (c) Samuel A. Schmid, some rights reserved (CC BY)",
+    "title": "File:Viviparous Spikerush iNaturalist.jpg"
+  },
+  {
+    "name": "Radican Sword",
+    "slug": "radican-sword",
+    "file": "radican-sword.webp",
+    "alt": "Radican Sword (Echinodorus cordifolius)",
+    "source": "Wikimedia Commons · Public domain",
+    "title": "File:Echinodorus cordifolius.jpg"
+  },
+  {
+    "name": "Uruguayan Sword",
+    "slug": "uruguayan-sword",
+    "file": "uruguayan-sword.webp",
+    "alt": "Uruguayan Sword (Echinodorus uruguayensis)",
+    "source": "Wikimedia Commons · CC BY-SA 2.0 · gonzalovalenzuela",
+    "title": "File:Echinodorus osiris.jpg"
+  },
+  {
+    "name": "Ruffled Sword",
+    "slug": "ruffled-sword",
+    "file": "ruffled-sword.webp",
+    "alt": "Ruffled Sword (Echinodorus major)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Echinodorus martii.jpg"
+  },
+  {
+    "name": "Black Amazon Sword",
+    "slug": "black-amazon-sword",
+    "file": "black-amazon-sword.webp",
+    "alt": "Black Amazon Sword (Echinodorus parviflorus)",
+    "source": "Wikimedia Commons · Public domain · Salvatore vitale",
+    "title": "File:Echinodorus bleheri.jpg"
+  },
+  {
+    "name": "Orchid Lily",
+    "slug": "orchid-lily",
+    "file": "orchid-lily.webp",
+    "alt": "Orchid Lily (Barclaya longifolia)",
+    "source": "Wikimedia Commons · CC BY 4.0 · Ito Y, Barfod A",
+    "title": "File:Barclaya longifolia in Thailand.jpg"
+  },
+  {
+    "name": "African Tiger Lotus",
+    "slug": "african-tiger-lotus",
+    "file": "african-tiger-lotus.webp",
+    "alt": "African Tiger Lotus (Nymphaea zenkeri)",
+    "source": "Wikimedia Commons · Public domain",
+    "title": "File:Nymphaea lotus 1.jpg"
+  },
+  {
+    "name": "Duck Lettuce",
+    "slug": "duck-lettuce",
+    "file": "duck-lettuce.webp",
+    "alt": "Duck Lettuce (Ottelia alismoides)",
+    "source": "Wikimedia Commons · CC BY 3.0 · J.M.Garg",
+    "title": "File:Ottelia alismoides flower W2 IMG 0919.jpg"
+  },
+  {
+    "name": "Aponogeton Boivinianus",
+    "slug": "aponogeton-boivinianus",
+    "file": "aponogeton-boivinianus.webp",
+    "alt": "Aponogeton Boivinianus (Aponogeton boivinianus)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Aponogeton boivinianus.jpg"
+  },
+  {
+    "name": "Purple Aponogeton",
+    "slug": "purple-aponogeton",
+    "file": "purple-aponogeton.webp",
+    "alt": "Purple Aponogeton (Aponogeton longiplumulosus)",
+    "source": "iNaturalist · (c) naturcreed, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/394403460"
+  },
+  {
+    "name": "Anubias Mini Coin",
+    "slug": "anubias-mini-coin",
+    "file": "anubias-mini-coin.webp",
+    "alt": "Anubias Mini Coin (Anubias barteri 'Mini Coin')",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Anubias Pinto",
+    "slug": "anubias-pinto",
+    "file": "anubias-pinto.webp",
+    "alt": "Anubias Pinto (Anubias barteri var. nana 'Pinto')",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Anubias Coin Leaf",
+    "slug": "anubias-coin-leaf",
+    "file": "anubias-coin-leaf.webp",
+    "alt": "Anubias Coin Leaf (Anubias barteri 'Coin Leaf')",
+    "source": "Wikimedia Commons · Public domain · en:User:Tsunamicarlos",
+    "title": "File:Anubias barteri var glabra.jpg"
+  },
+  {
+    "name": "Ludwigia Glandulosa",
+    "slug": "ludwigia-glandulosa",
+    "file": "ludwigia-glandulosa.webp",
+    "alt": "Ludwigia Glandulosa (Ludwigia glandulosa)",
+    "source": "Wikimedia Commons · CC BY-SA 2.0 · Andreea Filip",
+    "title": "File:Ludwigia glandulosa (4830440340).jpg"
+  },
+  {
+    "name": "Ludwigia Mini Super Red",
+    "slug": "ludwigia-mini-super-red",
+    "file": "ludwigia-mini-super-red.webp",
+    "alt": "Ludwigia Mini Super Red (Ludwigia palustris 'Mini Super Red')",
+    "source": "Wikimedia Commons · CC BY 3.0 · Forest &amp; Kim Starr",
+    "title": "File:Starr 070515-7067 Ludwigia palustris.jpg"
+  },
+  {
+    "name": "Hygrophila Angustifolia",
+    "slug": "hygrophila-angustifolia",
+    "file": "hygrophila-angustifolia.webp",
+    "alt": "Hygrophila Angustifolia (Hygrophila corymbosa 'Angustifolia')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Hygrophila corymbosa siamensis.JPG"
+  },
+  {
+    "name": "Sunset Hygro",
+    "slug": "sunset-hygro",
+    "file": "sunset-hygro.webp",
+    "alt": "Sunset Hygro (Hygrophila polysperma 'Rosanervig')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · AquariaNR",
+    "title": "File:Hygrophila polysperma Rosa Blattadern.jpg"
+  },
+  {
+    "name": "Alternanthera Rosaefolia",
+    "slug": "alternanthera-rosaefolia",
+    "file": "alternanthera-rosaefolia.webp",
+    "alt": "Alternanthera Rosaefolia (Alternanthera reineckii 'Rosaefolia')",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. Rchampagne assumed (based on copyright claims).",
+    "title": "File:Alternanthera 02.jpg"
+  },
+  {
+    "name": "Alternanthera Sessilis",
+    "slug": "alternanthera-sessilis",
+    "file": "alternanthera-sessilis.webp",
+    "alt": "Alternanthera Sessilis (Alternanthera sessilis)",
+    "source": "Wikimedia Commons · Public domain · No machine-readable author provided. Rchampagne assumed (based on copyright claims).",
+    "title": "File:Alternanthera.jpg"
+  },
+  {
+    "name": "Crypt Petchii",
+    "slug": "crypt-petchii",
+    "file": "crypt-petchii.webp",
+    "alt": "Crypt Petchii (Cryptocoryne beckettii 'Petchii')",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Cryptocoryne beckettii kz1.jpg"
+  },
+  {
+    "name": "Crypt Wendtii Tropica",
+    "slug": "crypt-wendtii-tropica",
+    "file": "crypt-wendtii-tropica.webp",
+    "alt": "Crypt Wendtii Tropica (Cryptocoryne wendtii 'Tropica')",
+    "source": "Wikimedia Commons · CC BY 4.0 · Yercaud-elango",
+    "title": "File:Cryptocoryne wendtii Tropica-1-veda aquarium-bengaluru-India.jpg"
+  },
+  {
+    "name": "Crypt Usteriana",
+    "slug": "crypt-usteriana",
+    "file": "crypt-usteriana.webp",
+    "alt": "Crypt Usteriana (Cryptocoryne usteriana)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Cryptocoryne usteriana.jpg"
+  },
+  {
+    "name": "Cyperus Helferi",
+    "slug": "cyperus-helferi",
+    "file": "cyperus-helferi.webp",
+    "alt": "Cyperus Helferi (Cyperus helferi)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Cyperus helferi kz01.jpg"
+  },
+  {
+    "name": "Pearl Weed",
+    "slug": "pearl-weed",
+    "file": "pearl-weed.webp",
+    "alt": "Pearl Weed (Hemianthus micranthemoides)",
+    "source": "Aquariogest atlas · licence unknown",
+    "title": "Aquariogest:Hemianthus micranthemoides.jpg"
+  },
+  {
+    "name": "Micranthemum Umbrosum",
+    "slug": "micranthemum-umbrosum",
+    "file": "micranthemum-umbrosum.webp",
+    "alt": "Micranthemum Umbrosum (Micranthemum umbrosum)",
+    "source": "Wikimedia Commons · CC BY 2.0 · Alex Popovkin, Bahia, Brazil",
+    "title": "File:Micranthemum umbrosum (J.F. Gmel.) S.F. Blake (9714581011).jpg"
+  },
+  {
+    "name": "Samolus Red",
+    "slug": "samolus-red",
+    "file": "samolus-red.webp",
+    "alt": "Samolus Red (Samolus parviflorus 'Red')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Christian Fischer",
+    "title": "File:SamolusValerandi2.jpg"
+  },
+  {
+    "name": "Marimo Moss Ball",
+    "slug": "marimo-moss-ball",
+    "file": "marimo-moss-ball.webp",
+    "alt": "Marimo Moss Ball (Aegagropila linnaei)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Piotr719",
+    "title": "File:Gałęzatka kulista (Cladophora aegagropila).jpg"
+  },
+  {
+    "name": "Guppy Grass",
+    "slug": "guppy-grass",
+    "file": "guppy-grass.webp",
+    "alt": "Guppy Grass (Najas guadalupensis)",
+    "source": "Wikimedia Commons · Public domain · Robert H. Mohlenbrock",
+    "title": "File:Najas guadalupensis NRCS-1.jpg"
+  },
+  {
+    "name": "Stargrass",
+    "slug": "stargrass",
+    "file": "stargrass.webp",
+    "alt": "Stargrass (Heteranthera zosterifolia)",
+    "source": "Wikimedia Commons · CC0 · Daderot",
+    "title": "File:Heteranthera zosterifolia - Copenhagen Botanical Garden - DSC07959.JPG"
+  },
+  {
+    "name": "Juncus Repens",
+    "slug": "juncus-repens",
+    "file": "juncus-repens.webp",
+    "alt": "Juncus Repens (Juncus repens)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Krzysztof Ziarnek, Kenraiz",
+    "title": "File:Juncus articulatus subsp. macrocephalus kz02.jpg"
+  },
+  {
+    "name": "Lagenandra Meeboldii Red",
+    "slug": "lagenandra-meeboldii-red",
+    "file": "lagenandra-meeboldii-red.webp",
+    "alt": "Lagenandra Meeboldii Red (Lagenandra meeboldii 'Red')",
+    "source": "Wikimedia Commons · CC BY 4.0 · Yercaud-elango",
+    "title": "File:Lagenandra meeboldii Red Care-1-veda aquarium-bengaluru-India.jpg"
+  },
+  {
+    "name": "Giant Ambulia",
+    "slug": "giant-ambulia",
+    "file": "giant-ambulia.webp",
+    "alt": "Giant Ambulia (Limnophila aquatica)",
+    "source": "Wikimedia Commons · CC BY-SA 4.0 · Jerzy Opioła",
+    "title": "File:Limnophila aquatica a1.jpg"
+  },
+  {
+    "name": "Lindernia Rotundifolia",
+    "slug": "lindernia-rotundifolia",
+    "file": "lindernia-rotundifolia.webp",
+    "alt": "Lindernia Rotundifolia (Lindernia rotundifolia)",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Vinayaraj",
+    "title": "File:Lindernia rotundifolia 01.JPG"
+  },
+  {
+    "name": "Nymphoides Taiwan",
+    "slug": "nymphoides-taiwan",
+    "file": "nymphoides-taiwan.webp",
+    "alt": "Nymphoides Taiwan (Nymphoides hydrophylla 'Taiwan')",
+    "source": "Wikimedia Commons · CC BY-SA 3.0 · Ruppia2000",
+    "title": "File:Nymphoides hydrophylla Myanmar.jpg"
+  },
+  {
+    "name": "Water Violet",
+    "slug": "water-violet",
+    "file": "water-violet.webp",
+    "alt": "Water Violet (Hottonia palustris)",
+    "source": "Wikimedia Commons · CC BY 2.0 · Radio Tonreg from Vienna, Austria",
+    "title": "File:Hottonia palustris (8404143661).jpg"
+  },
+  {
+    "name": "Japanese Cress",
+    "slug": "japanese-cress",
+    "file": "japanese-cress.webp",
+    "alt": "Japanese Cress (Cardamine lyrata)",
+    "source": "Wikimedia Commons · CC BY 2.0 · batra3x",
+    "title": "File:Cardamine lyrata.jpg"
+  },
+  {
+    "name": "Hygrophila Odora",
+    "slug": "hygrophila-odora",
+    "file": "hygrophila-odora.webp",
+    "alt": "Hygrophila Odora (Hygrophila odora)",
+    "source": "iNaturalist · (c) Ehoarn Bidault, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/52660759"
+  },
+  {
+    "name": "Bacopa Purple",
+    "slug": "bacopa-purple",
+    "file": "bacopa-purple.webp",
+    "alt": "Bacopa Purple (Bacopa salzmannii 'Purple')",
+    "source": "iNaturalist · (c) Apipa, some rights reserved (CC BY-NC)",
+    "title": "https://www.inaturalist.org/observations/93088604"
+  }
+]

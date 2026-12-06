@@ -1,0 +1,7 @@
+Species,Size cm,Range,Volume,group,Scientific_Name_lookup,temperament,ph_min,ph_max,temp_min_c,temp_max_c,tank_min_l,care_level,swim_zone,diet,origin,max_size_cm,aggression_level,is_fin_nipper,is_predator,is_shoaling,min_group_size,bioload_factor,compatibility_score,Bio-load-points,warning_notes,max_group_size
+Neon Tetra,3,South America,60,characin,Paracheirodon innesi,Peaceful,6.0,7.5,22,26,60,easy,mid,omnivore,South America,4,0,0,0,1,6,1.0,9,1,"Keep in groups, sensitive to new tanks",12
+Angelfish,15,Amazon,150,cichlid,Pterophyllum scalare,Semi-Aggressive,6.5,7.5,24,28,150,moderate,mid,omnivore,Amazon,15,2,0,0,0,1,6.0,6,6,"May eat small fish such as neons",4
+Betta,6,SE Asia,20,gourami,Betta splendens,Semi-Aggressive,6.5,7.5,24,30,20,easy,top,carnivore,Thailand,7,2,1,0,0,1,1.5,5,3,"Males fight; avoid fin-nippers",1
+Cherry Shrimp,1.5,Taiwan,10,invert,Neocaridina davidi,Peaceful,6.5,7.5,20,28,10,easy,bottom,omnivore,Taiwan,2,0,0,0,1,10,0.2,10,0.3,"At risk from large or predatory fish",50
+Bristlenose Pleco,12,South America,100,catfish,Ancistrus cirrhosus,Peaceful,6.5,7.8,22,27,100,easy,bottom,herbivore,South America,13,0,0,0,0,1,2.0,8,8,"High waste; needs good filtration",2
+Guppy,4,South America,40,livebearer,Poecilia reticulata,Peaceful,7.0,8.0,22,28,40,easy,top,omnivore,South America,5,0,0,0,1,3,1.0,8,1,"Breeds readily",20

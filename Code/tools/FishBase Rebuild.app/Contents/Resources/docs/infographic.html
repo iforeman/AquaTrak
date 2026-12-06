@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FishBase Rebuild infographic</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  :root { color-scheme: light;
+    --bg: #F4F5F0; --card: #E2F2F3; --line: #C8DFE2; --ink: #1F2D35; --muted: #5B6B70;
+    --sea: #1F2D35; --sea-2: #28808E; --aqua: #1F6F7C; --check: #3FA9B8; --steel: #C8DFE2;
+    --ruby: #D9534F; --amber: #E7B04B; --green: #8DB596;
+    --block-bg: #E2F2F3; --block-line: #D9534F; --shade: 0 2px 8px rgba(0,0,0,.08); }
+  body { font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+  h4 { font-weight: 700; }
+  .poster { max-width: 1100px; margin: 0 auto; padding: 24px; }
+  .hero { display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: center;
+    background: var(--sea-2); box-shadow: var(--shade);
+    color: #fff; border-radius: 24px; padding: 24px 28px; }
+  .hero img { width: 180px; height: 180px; }
+  .hero h1 { margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; }
+  .hero p { margin: 10px 0 0; font-size: 19px; color: #fff; max-width: 720px; }
+  .hero nav { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .hero nav a { color: #fff; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 4px 12px; text-decoration: none; font-size: 14px; }
+  .hero nav a[aria-current] { background: #fff; color: var(--ink); font-weight: 700; }
+  .label { display: inline-flex; align-items: center; gap: 10px; margin: 30px 0 12px; font-size: 14px; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase; color: #fff; background: var(--sea-2); border-radius: 999px; padding: 4px 18px 4px 4px; }
+  .label b { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--aqua);
+    color: #fff; font-size: 16px; letter-spacing: 0; }
+  .head { margin: 0 0 10px; font-size: 26px; font-weight: 800; }
+
+  .flow { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; align-items: stretch; }
+  .node { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 12px;
+    margin-right: 22px; text-align: center; box-shadow: var(--shade); }
+  .node:last-child { margin-right: 0; }
+  .node:not(:last-child)::after { content: ""; position: absolute; right: -20px; top: 50%; width: 18px; height: 18px;
+    transform: translateY(-50%); background: var(--check);
+    clip-path: polygon(0 20%, 55% 20%, 55% 0, 100% 50%, 55% 100%, 55% 80%, 0 80%); }
+  .node .ico { font-size: 30px; line-height: 1; }
+  .node h4 { margin: 8px 0 4px; font-size: 15px; }
+  .node p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+  .node.you { border: 2px solid var(--ruby); }
+  .node.end { background: var(--sea-2); color: #fff; border: none; }
+  .node.end p { color: #fff; }
+  .ladder { margin-top: 14px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .ladder div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 14px; box-shadow: var(--shade); }
+  .ladder div b { display: block; color: var(--aqua); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .why { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--sea-2); border-radius: 16px; padding: 14px 16px; box-shadow: var(--shade); }
+  .why .big { font-size: 34px; font-weight: 800; color: var(--aqua); line-height: 1.1; }
+  .why h4 { margin: 6px 0 4px; font-size: 17px; }
+  .why p { margin: 0; font-size: 14px; color: var(--muted); }
+
+  .when { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .when > div { border-radius: 16px; padding: 14px 18px; box-shadow: var(--shade); }
+  .when .run { background: var(--card); border: 2px solid var(--green); }
+  .when .skip { background: var(--card); border: 2px dashed var(--line); }
+  .when h4 { margin: 0 0 6px; font-size: 18px; }
+  .when ul { margin: 0; padding-left: 20px; }
+  .when li { margin: 4px 0; }
+
+  .order { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; counter-reset: o; }
+  .order div { counter-increment: o; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 40px 10px 12px; text-align: center; font-size: 14px; box-shadow: var(--shade); }
+  .order div::before { content: counter(o); position: absolute; top: 8px; left: 50%; transform: translateX(-50%);
+    width: 26px; height: 26px; border-radius: 50%; background: var(--aqua); color: #fff; display: grid; place-items: center; font-weight: 800; }
+  .order div.gate { border: 2px solid var(--ruby); background: var(--block-bg); }
+  .order div.gate::before { background: var(--ruby); }
+  .order div b { display: block; margin-bottom: 2px; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 10px; font-size: 14px; color: var(--muted); }
+  .legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .legend .g::before { background: var(--ruby); }
+  .legend .s::before { background: var(--aqua); }
+  .legend .h::before { background: var(--amber); }
+
+  .wins { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .win { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 13px; box-shadow: var(--shade); }
+  .win .bar { background: var(--sea-2); color: #fff; padding: 6px 10px; font-weight: 700; display: flex; gap: 6px; align-items: center; }
+  .win .bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--ruby); display: inline-block; }
+  .win .bar i + i { background: var(--amber); } .win .bar i + i + i { background: var(--green); }
+  .win .body { padding: 10px; color: var(--muted); }
+  .win .btns { display: flex; gap: 6px; flex-wrap: wrap; padding: 0 10px 10px; }
+  .win .btns span { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; color: var(--ink); }
+  .win .btns span.def { background: var(--sea-2); color: #fff; border-color: var(--sea-2); }
+  .win .btns span.help { border-color: var(--amber); font-weight: 700; }
+  .win.block { border: 2px solid var(--ruby); }
+
+  @media (max-width: 900px) {
+    .flow, .order { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .node { margin-right: 0; } .node::after { display: none; }
+    .three, .wins, .ladder { grid-template-columns: 1fr 1fr; }
+    .when, .hero { grid-template-columns: 1fr; } .hero img { width: 120px; height: 120px; }
+  }
+  @media print { .hero, .label, .node.end, .win .bar { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<div class="poster">
+  <header class="hero">
+    <img src="icon.png" alt="FishBase Rebuild icon">
+    <div>
+      <h1>FishBase Rebuild</h1>
+      <p>Refreshes the GH and KH ranges on every fish and invertebrate in AquaTrak's Aquadex from the newest FishBase release, checks the result, and leaves it for you to review and commit.</p>
+      <nav>
+        <a href="infographic.html" aria-current="page">Infographic</a>
+        <a href="help.html">Quick help</a>
+        <a href="manual.html">Manual</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="label"><b>1</b>What it does</div>
+  <h2 class="head">From FishBase to the Aquadex, in six steps</h2>
+  <div class="flow">
+    <div class="node"><div class="ico">🧰</div><h4>Set up</h4><p>~/fishbase, the repo, and any missing tools installed</p></div>
+    <div class="node"><div class="ico">🌐</div><h4>Check</h4><p>Newer release first, then catalogue, rules and ranges</p></div>
+    <div class="node"><div class="ico">⬇️</div><h4>Download</h4><p>First download or update, to CSV in ~/fishbase/vXX.YY</p></div>
+
+    <div class="node"><div class="ico">⚙️</div><h4>Build</h4><p>Writes hardness.json and the species list</p></div>
+    <div class="node"><div class="ico">🧪</div><h4>Test</h4><p>Aquadex tests and range check, then each change</p></div>
+    <div class="node end"><div class="ico">🐠</div><h4>Aquadex</h4><p>New ranges once you commit and rebuild AquaTrak</p></div>
+  </div>
+  <div class="ladder" aria-label="Where each range comes from, best first">
+    <div><b>1st choice</b>The species' own FishBase range</div>
+    <div><b>2nd</b>Same, found through an old name (synonym)</div>
+    <div><b>3rd</b>The genus average</div>
+    <div><b>Last resort</b>Estimated from the pH range</div>
+  </div>
+
+  <div class="label"><b>2</b>Why</div>
+  <h2 class="head">Why it exists</h2>
+  <div class="three">
+    <div class="why"><div class="big">~yearly</div><h4>FishBase gets better</h4><p>New releases add and correct measured hardness ranges. AquaTrak is only as current as its last build.</p></div>
+    <div class="why"><div class="big">292</div><h4>Species get renamed</h4><p>v25.04 moved 292 species to new genera. Old names are matched through synonyms so none lose their range.</p></div>
+    <div class="why"><div class="big">10 steps</div><h4>Done right, every time</h4><p>Downloading, converting, building and testing in order, and refusing to start when the result would be wrong.</p></div>
+  </div>
+
+  <div class="label"><b>3</b>When</div>
+  <h2 class="head">When to run it: the app tells you</h2>
+  <div class="when">
+    <div class="run"><h4>✅ It rebuilds when it finds</h4><ul>
+      <li><strong>no release on this Mac</strong>: the first download</li>
+      <li><strong>a newer FishBase release</strong>: the update</li>
+      <li>fish or invertebrates <strong>added or changed</strong> in the catalogue</li>
+      <li>the <strong>build rules</strong> in build-hardness.py changed</li>
+      <li>hardness ranges that <strong>look wrong</strong> (missing, reversed, out of range)</li>
+    </ul></div>
+    <div class="skip"><h4>⏸ Nothing to do when</h4><ul>
+      <li>the status says <strong>Up to date</strong></li>
+      <li>you just want to use AquaTrak: it never needs these files</li>
+      <li>the last rebuild isn't committed: finish that first</li>
+    </ul><p style="margin:10px 0 0;color:var(--muted);font-size:14px">Open it after installing or updating AquaTrak, after editing the catalogue or rules, and every few months.</p></div>
+  </div>
+
+  <div class="label"><b>4</b>Order</div>
+  <h2 class="head">The order of work: always this sequence</h2>
+  <div class="order">
+    <div class="gate"><b>Set up &amp; commit</b>tools installed; last rebuild committed</div>
+    <div class="gate"><b>Pass the check</b>repo, internet, space</div>
+    <div class="gate"><b>Confirm</b>the order in the app</div>
+    <div><b>Rebuild</b>download, build, test</div>
+    <div class="gate"><b>Review</b>changes and test result</div>
+    <div><b>Commit &amp; sync</b>then rebuild AquaTrak</div>
+  </div>
+  <div class="legend"><span class="g">Gate: the app or you must stop here until it's met</span><span class="s">Step</span><span class="h">Help… is on every window</span></div>
+
+  <div class="label"><b>5</b>The app</div>
+  <h2 class="head">What you'll see</h2>
+  <div class="wins">
+    <div class="win block"><div class="bar"><i></i><i></i><i></i>Guide</div><div class="body">First launch, and after the guide changes. Stays until you confirm.</div><div class="btns"><span>Open the manual</span><span>Quit</span><span class="def">I've read it</span></div></div>
+    <div class="win"><div class="bar"><i></i><i></i><i></i>Status</div><div class="body">Built from · on this Mac · newest online, and every reason to rebuild.</div><div class="btns"><span class="help">Help…</span><span class="def">Close</span><span>Update to vX.Y</span></div></div>
+    <div class="win block"><div class="bar"><i></i><i></i><i></i>Confirm</div><div class="body">Prerequisites checked, then the order of work restated.</div><div class="btns"><span class="help">Help…</span><span>Cancel</span><span class="def">Rebuild</span></div></div>
+    <div class="win"><div class="bar"><i></i><i></i><i></i>Result</div><div class="body">Species changed, test result, first changes, next step.</div><div class="btns"><span class="help">Help…</span><span>All changes</span><span class="def">Done</span></div></div>
+  </div>
+
+  <div class="blocking" style="margin-top:26px"><strong>The app never commits.</strong> A rebuild is finished only when you have reviewed it, committed and synced it. Until then the app refuses to rebuild again.</div>
+</div>
+</body>
+</html>

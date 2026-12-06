@@ -1,0 +1,467 @@
+[
+  {
+    "id": "shrimp-snail-nano",
+    "name": "Shrimp & Snail Nano",
+    "litres": 30,
+    "size": "nano",
+    "experience": "beginner",
+    "maintenance": "low",
+    "cost": "budget",
+    "style": "species",
+    "plants": "heavily",
+    "co2": false,
+    "weeklyMins": 10,
+    "costBand": "£",
+    "blurb": "A tiny, low-tech planted jar of colourful shrimp and algae-grazing snails - the easiest possible way to start.",
+    "stock": [
+      [
+        "Cherry Shrimp",
+        15
+      ],
+      [
+        "Dusky Nerite Snail",
+        3
+      ]
+    ],
+    "plantPicks": [
+      "Java Moss",
+      "Anubias Nana",
+      "Java Fern"
+    ]
+  },
+  {
+    "id": "betta-planted-nano",
+    "name": "Betta Planted Nano",
+    "litres": 40,
+    "size": "nano",
+    "experience": "beginner",
+    "maintenance": "low",
+    "cost": "budget",
+    "style": "centerpiece",
+    "plants": "heavily",
+    "co2": false,
+    "weeklyMins": 12,
+    "costBand": "£",
+    "blurb": "A single male betta as the star of a lush planted nano. Bettas are happiest as the sole occupant, so this one is all about the fish and the scape.",
+    "stock": [
+      [
+        "Betta (Male)",
+        1
+      ]
+    ],
+    "plantPicks": [
+      "Anubias Nana",
+      "Java Fern",
+      "Cryptocoryne"
+    ]
+  },
+  {
+    "id": "celestial-nano-community",
+    "name": "Celestial Nano Community",
+    "litres": 60,
+    "size": "small",
+    "experience": "beginner",
+    "maintenance": "low",
+    "cost": "budget",
+    "style": "community",
+    "plants": "heavily",
+    "co2": false,
+    "weeklyMins": 15,
+    "costBand": "£",
+    "blurb": "A shoal of jewel-like micro danios over shrimp in a planted nano - active, peaceful and beginner-proof.",
+    "stock": [
+      [
+        "Celestial Pearl Danio",
+        8
+      ],
+      [
+        "Cherry Shrimp",
+        8
+      ],
+      [
+        "Dusky Nerite Snail",
+        3
+      ]
+    ],
+    "plantPicks": [
+      "Cryptocoryne",
+      "Java Fern",
+      "Vallisneria"
+    ]
+  },
+  {
+    "id": "chili-ember-aquascape",
+    "name": "Chili & Ember Aquascape",
+    "litres": 90,
+    "size": "small",
+    "experience": "intermediate",
+    "maintenance": "high",
+    "cost": "premium",
+    "style": "community",
+    "plants": "heavily",
+    "co2": true,
+    "weeklyMins": 35,
+    "costBand": "£££",
+    "blurb": "A high-tech CO2 aquascape with tiny warm-toned nano fish and shrimp - stunning, but it wants regular trimming and dosing.",
+    "stock": [
+      [
+        "Chili Rasbora",
+        12
+      ],
+      [
+        "Ember Tetra",
+        8
+      ],
+      [
+        "Amano Shrimp",
+        6
+      ],
+      [
+        "Dusky Nerite Snail",
+        3
+      ]
+    ],
+    "plantPicks": [
+      "Monte Carlo",
+      "Rotala Rotundifolia",
+      "Bucephalandra"
+    ]
+  },
+  {
+    "id": "easy-livebearer",
+    "name": "Easy Livebearer Community",
+    "litres": 110,
+    "size": "medium",
+    "experience": "beginner",
+    "maintenance": "low",
+    "cost": "budget",
+    "style": "community",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 18,
+    "costBand": "££",
+    "blurb": "Active, hardy guppies with an algae-eating oto crew - colourful, forgiving and a great first community tank.",
+    "stock": [
+      [
+        "Guppy",
+        6
+      ],
+      [
+        "Common Otocinclus",
+        6
+      ]
+    ],
+    "plantPicks": [
+      "Amazon Sword",
+      "Vallisneria",
+      "Java Fern"
+    ]
+  },
+  {
+    "id": "harlequin-honey",
+    "name": "Harlequin & Honey Gourami",
+    "litres": 130,
+    "size": "medium",
+    "experience": "beginner",
+    "maintenance": "medium",
+    "cost": "budget",
+    "style": "centerpiece",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 20,
+    "costBand": "££",
+    "blurb": "A peaceful rasbora shoal under a pair of gentle honey gourami centrepieces, with otos on algae duty - calm and very watchable.",
+    "stock": [
+      [
+        "Harlequin Rasbora",
+        10
+      ],
+      [
+        "Honey Gourami",
+        2
+      ],
+      [
+        "Common Otocinclus",
+        6
+      ]
+    ],
+    "plantPicks": [
+      "Amazon Sword",
+      "Cryptocoryne",
+      "Anubias"
+    ]
+  },
+  {
+    "id": "classic-community",
+    "name": "Classic Community",
+    "litres": 180,
+    "size": "medium",
+    "experience": "intermediate",
+    "maintenance": "medium",
+    "cost": "budget",
+    "style": "community",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 22,
+    "costBand": "££",
+    "blurb": "The reliable mixed community - schooling tetras up top, cories on the bottom and a bristlenose pleco on clean-up duty.",
+    "stock": [
+      [
+        "Neon Tetra",
+        10
+      ],
+      [
+        "Panda Cory",
+        6
+      ],
+      [
+        "Bristlenose Pleco",
+        1
+      ]
+    ],
+    "plantPicks": [
+      "Amazon Sword",
+      "Vallisneria",
+      "Cryptocoryne"
+    ]
+  },
+  {
+    "id": "pearl-gourami-centrepiece",
+    "name": "Pearl Gourami Centrepiece",
+    "litres": 220,
+    "size": "large",
+    "experience": "intermediate",
+    "maintenance": "medium",
+    "cost": "budget",
+    "style": "centerpiece",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 25,
+    "costBand": "££",
+    "blurb": "Elegant pearl gourami gliding above a big rasbora shoal and a cory squad - a graceful, roomy display.",
+    "stock": [
+      [
+        "Pearl Gourami",
+        3
+      ],
+      [
+        "Harlequin Rasbora",
+        12
+      ],
+      [
+        "Panda Cory",
+        6
+      ]
+    ],
+    "plantPicks": [
+      "Amazon Sword",
+      "Vallisneria",
+      "Anubias"
+    ]
+  },
+  {
+    "id": "dwarf-cichlid-planted",
+    "name": "Dwarf Cichlid Planted",
+    "litres": 120,
+    "size": "medium",
+    "experience": "intermediate",
+    "maintenance": "medium",
+    "cost": "premium",
+    "style": "centerpiece",
+    "plants": "heavily",
+    "co2": false,
+    "weeklyMins": 25,
+    "costBand": "£££",
+    "blurb": "An apistogramma pair holding territory over ember tetras and otos - characterful, with a bit more finesse to keep them at their best.",
+    "stock": [
+      [
+        "Apistogramma cacatuoides",
+        2
+      ],
+      [
+        "Ember Tetra",
+        8
+      ],
+      [
+        "Common Otocinclus",
+        6
+      ]
+    ],
+    "plantPicks": [
+      "Cryptocoryne",
+      "Anubias",
+      "Java Fern"
+    ]
+  },
+  {
+    "id": "amazon-biotope",
+    "name": "Amazon Biotope",
+    "litres": 240,
+    "size": "large",
+    "experience": "intermediate",
+    "maintenance": "medium",
+    "cost": "premium",
+    "style": "community",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 28,
+    "costBand": "£££",
+    "blurb": "A soft-water South American community - cardinals and rummynose shoaling over a peaceful Bolivian ram pair.",
+    "stock": [
+      [
+        "Cardinal Tetra",
+        12
+      ],
+      [
+        "Rummy-nose Tetra",
+        8
+      ],
+      [
+        "Bolivian Ram",
+        2
+      ],
+      [
+        "Sterba's Cory",
+        6
+      ]
+    ],
+    "plantPicks": [
+      "Amazon Sword",
+      "Vallisneria",
+      "Cryptocoryne"
+    ]
+  },
+  {
+    "id": "rainbowfish-community",
+    "name": "Rainbowfish Community",
+    "litres": 320,
+    "size": "large",
+    "experience": "beginner",
+    "maintenance": "medium",
+    "cost": "budget",
+    "style": "community",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 25,
+    "costBand": "££",
+    "blurb": "Big, active and full of colour - shimmering rainbowfish shoaling across an open tank over a peaceful cory squad. Hardy and surprisingly beginner-friendly for a larger setup.",
+    "stock": [
+      [
+        "Boesemani Rainbowfish",
+        8
+      ],
+      [
+        "Harlequin Rasbora",
+        12
+      ],
+      [
+        "Sterba's Cory",
+        8
+      ]
+    ],
+    "plantPicks": [
+      "Vallisneria",
+      "Amazon Sword",
+      "Java Fern"
+    ]
+  },
+  {
+    "id": "denison-showpiece",
+    "name": "Denison Barb Showpiece",
+    "litres": 300,
+    "size": "large",
+    "experience": "intermediate",
+    "maintenance": "medium",
+    "cost": "premium",
+    "style": "community",
+    "plants": "mid",
+    "co2": false,
+    "weeklyMins": 30,
+    "costBand": "£££",
+    "blurb": "A fast, glittering shoal of denison barbs (roseline sharks) with a congo tetra school and a pleco - a real statement community that needs the length of a big tank.",
+    "stock": [
+      [
+        "Denison Barb",
+        8
+      ],
+      [
+        "Congo Tetra",
+        10
+      ],
+      [
+        "Bristlenose Pleco",
+        1
+      ]
+    ],
+    "plantPicks": [
+      "Vallisneria",
+      "Amazon Sword",
+      "Anubias"
+    ]
+  },
+  {
+    "id": "goldfish-coldwater",
+    "name": "Fancy Goldfish Coldwater",
+    "litres": 200,
+    "size": "large",
+    "experience": "beginner",
+    "maintenance": "high",
+    "cost": "budget",
+    "style": "centerpiece",
+    "plants": "lightly",
+    "co2": false,
+    "weeklyMins": 35,
+    "costBand": "££",
+    "blurb": "A classic unheated pair of fancy goldfish - friendly and beginner-easy, but messy, so they need a big tank and an oversized filter.",
+    "stock": [
+      [
+        "Fantail Goldfish (fancy)",
+        2
+      ]
+    ],
+    "plantPicks": [
+      "Anubias",
+      "Java Fern",
+      "Vallisneria"
+    ]
+  },
+  {
+    "id": "planted-showpiece-co2",
+    "name": "Big Planted Showpiece",
+    "litres": 350,
+    "size": "large",
+    "experience": "advanced",
+    "maintenance": "high",
+    "cost": "premium",
+    "style": "community",
+    "plants": "heavily",
+    "co2": true,
+    "weeklyMins": 45,
+    "costBand": "£££",
+    "blurb": "A large high-tech display - dense shoals of cardinals and rummynose under pearl gourami in a lush CO2 jungle.",
+    "stock": [
+      [
+        "Cardinal Tetra",
+        20
+      ],
+      [
+        "Rummy-nose Tetra",
+        15
+      ],
+      [
+        "Pearl Gourami",
+        4
+      ],
+      [
+        "Sterba's Cory",
+        8
+      ]
+    ],
+    "plantPicks": [
+      "Monte Carlo",
+      "Rotala Rotundifolia",
+      "Amazon Sword",
+      "Bucephalandra"
+    ]
+  }
+]

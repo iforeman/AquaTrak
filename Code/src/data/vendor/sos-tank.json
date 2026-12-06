@@ -1,0 +1,1927 @@
+{
+  "start": "start",
+  "flow": {
+    "start": {
+      "type": "question",
+      "text": "What are you seeing?",
+      "options": [
+        {
+          "label": "Fish are dying or have died",
+          "next": "a_speed"
+        },
+        {
+          "label": "Fish are behaving strangely but still alive",
+          "next": "b_behavior"
+        },
+        {
+          "label": "Water looks wrong - cloudy, green, brown, or foamy",
+          "next": "c_water"
+        },
+        {
+          "label": "Fish have visible marks or spots",
+          "next": "d_marks"
+        }
+      ]
+    },
+    "a_speed": {
+      "type": "question",
+      "text": "How quickly are they dying?",
+      "options": [
+        {
+          "label": "All at once or overnight",
+          "next": "a1_48h"
+        },
+        {
+          "label": "Slowly - one every few days over weeks",
+          "next": "a2_test"
+        },
+        {
+          "label": "Only new fish - my older fish are fine",
+          "result": "new-fish-only-dying"
+        },
+        {
+          "label": "Mostly after a water change",
+          "next": "a4_dechlor"
+        }
+      ]
+    },
+    "a1_48h": {
+      "type": "question",
+      "text": "In the last 48 hours, did anything change?",
+      "options": [
+        {
+          "label": "I did a water change",
+          "result": "sudden-deaths-water-change"
+        },
+        {
+          "label": "I added new fish or plants",
+          "result": "sudden-deaths-new-fish-bioload"
+        },
+        {
+          "label": "Power cut, filter off, or air pump off",
+          "result": "oxygen-crash-power-loss"
+        },
+        {
+          "label": "Nothing I can think of",
+          "next": "a1_aerosol"
+        }
+      ]
+    },
+    "a1_aerosol": {
+      "type": "question",
+      "text": "Were any sprays, candles, or cleaning products used near the tank?",
+      "options": [
+        {
+          "label": "Yes - something might have reached the water",
+          "result": "household-chemical-aerosol"
+        },
+        {
+          "label": "No",
+          "result": "heater-filter-silent-failure"
+        }
+      ]
+    },
+    "a2_test": {
+      "type": "question",
+      "text": "When did you last test ammonia and nitrite?",
+      "options": [
+        {
+          "label": "I haven't tested / I don't have a kit",
+          "result": "ammonia-nitrite-never-tested"
+        },
+        {
+          "label": "I test regularly and both usually read safe",
+          "next": "a2_feed"
+        }
+      ]
+    },
+    "a2_feed": {
+      "type": "question",
+      "text": "Roughly how often do you feed?",
+      "options": [
+        {
+          "label": "Twice a day or more",
+          "result": "overfeeding-bacterial-bloom-chronic"
+        },
+        {
+          "label": "Once a day or less",
+          "result": "slow-deaths-disease-or-quality"
+        }
+      ]
+    },
+    "a4_dechlor": {
+      "type": "question",
+      "text": "Did you treat tap water with dechlorinator before adding it?",
+      "options": [
+        {
+          "label": "No - I used straight tap",
+          "result": "tap-water-not-dechlorinated"
+        },
+        {
+          "label": "Yes",
+          "next": "a4_temp"
+        }
+      ]
+    },
+    "a4_temp": {
+      "type": "question",
+      "text": "Was the new water close to the same temperature as the tank?",
+      "options": [
+        {
+          "label": "No, or I'm not sure",
+          "result": "temperature-shock-after-change"
+        },
+        {
+          "label": "Yes, it was matched",
+          "result": "low-kh-ph-swing-after-change"
+        }
+      ]
+    },
+    "b_behavior": {
+      "type": "question",
+      "text": "What are they doing?",
+      "options": [
+        {
+          "label": "Gasping at the surface",
+          "next": "b_gasp_filter"
+        },
+        {
+          "label": "Hiding all the time",
+          "result": "fish-hiding-stress"
+        },
+        {
+          "label": "Scratching on rocks / \"flashing\"",
+          "result": "scratching-flashing-parasites"
+        },
+        {
+          "label": "Swimming erratically or tumbling",
+          "result": "erratic-swimming-ammonia-or-swim-bladder"
+        },
+        {
+          "label": "Not eating",
+          "next": "b_eat_time"
+        }
+      ]
+    },
+    "b_gasp_filter": {
+      "type": "question",
+      "text": "Is the filter running and water moving?",
+      "options": [
+        {
+          "label": "Yes, filter and surface movement look normal",
+          "result": "gasping-low-oxygen"
+        },
+        {
+          "label": "No, or flow dropped a lot",
+          "result": "filter-off-emergency"
+        }
+      ]
+    },
+    "b_eat_time": {
+      "type": "question",
+      "text": "How long have they refused food?",
+      "options": [
+        {
+          "label": "Under a week",
+          "result": "not-eating-under-week"
+        },
+        {
+          "label": "More than a week",
+          "result": "not-eating-over-week"
+        }
+      ]
+    },
+    "c_water": {
+      "type": "question",
+      "text": "What does the water look like?",
+      "options": [
+        {
+          "label": "Cloudy white or grey",
+          "next": "c_cloudy_age"
+        },
+        {
+          "label": "Green cloudy / pea soup",
+          "result": "green-cloudy-algae"
+        },
+        {
+          "label": "Brown or tea-yellow tint",
+          "result": "brown-yellow-water-tannins"
+        },
+        {
+          "label": "Foamy or bubbly on the surface",
+          "result": "foamy-surface-scum"
+        }
+      ]
+    },
+    "c_cloudy_age": {
+      "type": "question",
+      "text": "Is the tank new or still cycling?",
+      "options": [
+        {
+          "label": "Yes - set up in the last few weeks",
+          "result": "cloudy-water-new-tank-bloom"
+        },
+        {
+          "label": "No - it's been running fine for months",
+          "result": "cloudy-water-ammonia-established"
+        }
+      ]
+    },
+    "d_marks": {
+      "type": "question",
+      "text": "What do you see on the fish?",
+      "options": [
+        {
+          "label": "Tiny white dots like salt or sugar",
+          "result": "white-spots-ich"
+        },
+        {
+          "label": "Fluffy white patches (cottony)",
+          "result": "fluffy-white-fungus-or-columnaris"
+        },
+        {
+          "label": "Torn, ragged, or disappearing fins",
+          "result": "torn-fins-rot-or-fighting"
+        },
+        {
+          "label": "Pinecone / raised scales sticking out",
+          "result": "dropsy-pinecone"
+        },
+        {
+          "label": "Red streaks, bloody patches, or open sores",
+          "result": "red-streaks-ulcers"
+        }
+      ]
+    }
+  },
+  "results": {
+    "sudden-deaths-water-change": {
+      "verdict": "This looks like: chlorine / chloramine poisoning or temperature shock from the new water",
+      "why": "Tap water often holds chlorine and chloramine that burn gills within hours. If dechlorinator was skipped or under-dosed, fish can die fast. Cold replacement water can also shock warm-water fish even when chemistry reads \"fine.\"",
+      "confidence": "This pattern matches most \"everyone was fine until the water change\" emergencies we see - still confirm with a liquid test kit when you can.",
+      "steps": [
+        "If any fish are alive: add the correct dose of fresh dechlorinator for the whole tank volume immediately, then dose again for the next partial change.",
+        "Match replacement water to tank temperature within about 1°C (2°F) using a thermometer - float the change bucket first.",
+        "Do a smaller follow-up change (20-25%) only with temperature-matched, properly dechlorinated water - not another cold slug from the tap.",
+        "Increase surface rippling gently (air stone or filter outlet) to help stressed fish breathe while gills recover.",
+        "Tomorrow, test ammonia, nitrite, and pH; write the numbers down so the next move is based on data."
+      ],
+      "not_do": [
+        "Don't \"super-clean\" the filter or strip the tank in panic - that often makes chemistry swing harder.",
+        "Don't stack random medications while water quality is unknown."
+      ],
+      "followup": "If fish keep dying after changes are matched and dechlorinated every time, test tap water for ammonia (some taps contain chloramine/chlorine that needs full-volume dose) and check a cheap heater thermostat.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Tap water often holds chlorine and chloramine that burn gills within hours. If dechlorinator was skipped or under-dosed, fish can die fast. Cold replacement water can also shock warm-water fish even when chemistry reads \"fine.\""
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "If any fish are alive: add the correct dose of fresh dechlorinator for the whole tank volume immediately, then dose again for the next partial change.",
+            "Match replacement water to tank temperature within about 1°C (2°F) using a thermometer - float the change bucket first.",
+            "Do a smaller follow-up change (20-25%) only with temperature-matched, properly dechlorinated water - not another cold slug from the tap.",
+            "Increase surface rippling gently (air stone or filter outlet) to help stressed fish breathe while gills recover.",
+            "Tomorrow, test ammonia, nitrite, and pH; write the numbers down so the next move is based on data."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't \"super-clean\" the filter or strip the tank in panic - that often makes chemistry swing harder.",
+            "Don't stack random medications while water quality is unknown."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Pre-mix and dechlorinate your change water in a bucket about 15 minutes before it goes in, and match its temperature to the tank. Never pour straight tap water into a stocked tank."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If fish keep dying after changes are matched and dechlorinated every time, test tap water for ammonia (some taps contain chloramine/chlorine that needs full-volume dose) and check a cheap heater thermostat."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "sudden-deaths-new-fish-bioload": {
+      "verdict": "This looks like: ammonia / nitrite spike from extra bioload - or toxins from a dead fish tucked away",
+      "why": "New fish add waste instantly. If the filter wasn't ready, ammonia and nitrite can climb overnight. One dead newcomer behind décor rotting fast can poison a small tank the same way.",
+      "confidence": "Very common when new fish arrive the same day as deaths - test strips alone often miss the spike timing.",
+      "steps": [
+        "Test ammonia and nitrite now - if you don't have a kit, borrow one or buy liquid tests today.",
+        "Find and remove any dead fish or uneaten meaty food stuck behind wood or plants.",
+        "Do a 30% water change with temperature-matched, dechlorinated water if ammonia or nitrite reads above zero.",
+        "Ease feeding to once daily light meals until both read 0 ppm for 48 hours straight.",
+        "If the tank was already full, use the stocking calculator before adding more."
+      ],
+      "not_do": [
+        "Don't add \"starter bacteria\" blindly instead of testing - know your numbers first.",
+        "Don't pour in medications that don't match the symptom, you can exhaust fish further."
+      ],
+      "followup": "If parameters stay clean but losses continue, inspect for aggression at lights-out and consider isolated quarantine for next purchases.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "New fish add waste instantly. If the filter wasn't ready, ammonia and nitrite can climb overnight. One dead newcomer behind décor rotting fast can poison a small tank the same way."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia and nitrite now - if you don't have a kit, borrow one or buy liquid tests today.",
+            "Find and remove any dead fish or uneaten meaty food stuck behind wood or plants.",
+            "Do a 30% water change with temperature-matched, dechlorinated water if ammonia or nitrite reads above zero.",
+            "Ease feeding to once daily light meals until both read 0 ppm for 48 hours straight.",
+            "If the tank was already full, use the stocking calculator before adding more."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't add \"starter bacteria\" blindly instead of testing - know your numbers first.",
+            "Don't pour in medications that don't match the symptom, you can exhaust fish further."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Add fish a few at a time rather than filling the tank at once, quarantine new arrivals where you can, and test ammonia and nitrite a day after adding anything."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If parameters stay clean but losses continue, inspect for aggression at lights-out and consider isolated quarantine for next purchases."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "oxygen-crash-power-loss": {
+      "verdict": "This looks like: dissolved oxygen crashed while circulation stopped",
+      "why": "Warm water holds less oxygen. Without surface movement, CO₂ builds and fish suffocate - especially in heavily stocked planted tanks overnight or in summer heat.",
+      "confidence": "High when flow stopped and gasping happened before death - other causes still deserve a quick ammonia check.",
+      "steps": [
+        "Restore flow immediately - restart filter, wave surface with a clean jug if needed to break film.",
+        "Add temporary surface agitation (battery air pump, second small pump, or aim returns upward).",
+        "Lower temperature a degree or two only if heat is extreme - sudden big chills also shock.",
+        "If many fish: prime fresh dechlorinated water in a bucket and gentle splash surface while power returns.",
+        "Plan: inverter or USB air pump for the next outage; trim stocking if the tank runs \"edge of breathless.\""
+      ],
+      "not_do": [
+        "Don't seal the lid airtight during outages.",
+        "Don't panic-dose random \"oxygen tablets\" instead of moving water."
+      ],
+      "followup": "Test ammonia after any mass die-off - decaying fish spike ammonia next.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Warm water holds less oxygen. Without surface movement, CO₂ builds and fish suffocate - especially in heavily stocked planted tanks overnight or in summer heat."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Restore flow immediately - restart filter, wave surface with a clean jug if needed to break film.",
+            "Add temporary surface agitation (battery air pump, second small pump, or aim returns upward).",
+            "Lower temperature a degree or two only if heat is extreme - sudden big chills also shock.",
+            "If many fish: prime fresh dechlorinated water in a bucket and gentle splash surface while power returns.",
+            "Plan: inverter or USB air pump for the next outage; trim stocking if the tank runs \"edge of breathless.\""
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't seal the lid airtight during outages.",
+            "Don't panic-dose random \"oxygen tablets\" instead of moving water."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep a battery or USB air pump for outages, avoid overstocking a warm tank, and make sure the surface always ripples. Heat waves are the classic trigger, so plan ahead for them."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Test ammonia after any mass die-off - decaying fish spike ammonia next."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "household-chemical-aerosol": {
+      "verdict": "This looks like: airborne chemical absorbed through the water surface",
+      "why": "Many aerosols leave oily films that block gas exchange and carry solvents. Fish lack kidneys like ours - they absorb what touches the gills fast.",
+      "confidence": "Hard to prove without lab testing, but timing after sprays or incense is a strong pattern.",
+      "steps": [
+        "Stop using products in the fish room immediately - move tank maintenance away from fragranced air.",
+        "Remove surface film: gentle paper towel skim or increased ripple; large 30-40% water change with matched, dechlorinated water.",
+        "Run carbon in the filter temporarily if you already own media rated for aquariums - replace after a few days.",
+        "Keep lids slightly vented unless you jump kids or cats - stale air beats perfume.",
+        "Watch survivors 48h; note what was used for the vet or retailer if losses continue."
+      ],
+      "not_do": [
+        "Don't blast essential oil diffusers beside open tanks.",
+        "Don't \"detox\" with random salts - fix source and water first."
+      ],
+      "followup": "If fish still crash with pristine habits, test ammonia and inspect heaters for stray voltage.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Many aerosols leave oily films that block gas exchange and carry solvents. Fish lack kidneys like ours - they absorb what touches the gills fast."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Stop using products in the fish room immediately - move tank maintenance away from fragranced air.",
+            "Remove surface film: gentle paper towel skim or increased ripple; large 30-40% water change with matched, dechlorinated water.",
+            "Run carbon in the filter temporarily if you already own media rated for aquariums - replace after a few days.",
+            "Keep lids slightly vented unless you jump kids or cats - stale air beats perfume.",
+            "Watch survivors 48h; note what was used for the vet or retailer if losses continue."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't blast essential oil diffusers beside open tanks.",
+            "Don't \"detox\" with random salts - fix source and water first."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep aerosols, paint, cleaning sprays, scented candles and diffusers out of the fish room, and cover the tank before spraying anything nearby."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If fish still crash with pristine habits, test ammonia and inspect heaters for stray voltage."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "heater-filter-silent-failure": {
+      "verdict": "This looks like: hidden equipment failure (heat runaway, filter stopped, or air line blocked)",
+      "why": "Cheaper heaters sometimes cook tanks or shut off; canister impellers seize quietly. By morning you only see dead fish and \"nothing happened.\"",
+      "confidence": "One of several possibilities - temperature first, then flow, then ammonia from a stalled filter biofilter.",
+      "steps": [
+        "Measure tank temperature now vs your target - hot glass or >3°F drift signals a stuck heater (unplug suspect heater first).",
+        "Check filter output with your hand - weak trickle means clean impeller cavity per manufacturer guide.",
+        "Test ammonia and nitrite immediately after any filter stoppage - biofilter can stall within a day.",
+        "For heat issues: cooled dechlorinated water slowly, separate redundant heater or lower room temp short-term.",
+        "Replace ageing heaters before monsoon seasons; keep a cheap spare air pump if the power blips often."
+      ],
+      "not_do": [
+        "Don't crank the heater to \"fix\" a chiller problem - diagnose first."
+      ],
+      "followup": "If ammonia rises after filter failure, treat like a mini-cycle with measured changes and reduced feeding.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Cheaper heaters sometimes cook tanks or shut off; canister impellers seize quietly. By morning you only see dead fish and \"nothing happened.\""
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Measure tank temperature now vs your target - hot glass or >3°F drift signals a stuck heater (unplug suspect heater first).",
+            "Check filter output with your hand - weak trickle means clean impeller cavity per manufacturer guide.",
+            "Test ammonia and nitrite immediately after any filter stoppage - biofilter can stall within a day.",
+            "For heat issues: cooled dechlorinated water slowly, separate redundant heater or lower room temp short-term.",
+            "Replace ageing heaters before monsoon seasons; keep a cheap spare air pump if the power blips often."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't crank the heater to \"fix\" a chiller problem - diagnose first."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep a spare heater and a thermometer you actually check, replace ageing heaters before they stick, and glance at your filter flow every day."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If ammonia rises after filter failure, treat like a mini-cycle with measured changes and reduced feeding."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "ammonia-nitrite-never-tested": {
+      "verdict": "This looks like: chronic ammonia and/or nitrite exposure",
+      "why": "Fish adapt until they can't. Bodies shut down quietly - clamped fins, faded colours, then one fish every few days. You cannot smell safe water reliably.",
+      "confidence": "Extremely common - testing usually writes the headline within minutes.",
+      "steps": [
+        "Buy or borrow a liquid test kit today - ammonia and nitrite strips are better than guessing.",
+        "If either reads above 0: 30% water change with matched, dechlorinated water; repeat until readings fall, spacing 12-24h.",
+        "Stop feeding heavy until nitrite is 0 and ammonia 0 for 48h.",
+        "Vacuum visible waste if you can without nuking filter media - squeeze sponge in old tank water, not chlorinated tap.",
+        "Track results on paper - App-aquatic free logging can catch trends earlier next time."
+      ],
+      "not_do": [
+        "Don't trust \"clear water = healthy water.\"",
+        "Don't add more fish until the cycle is stable."
+      ],
+      "followup": "If tests stay perfect yet deaths continue, move to disease diagnosis with sharp photos.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Fish adapt until they can't. Bodies shut down quietly - clamped fins, faded colours, then one fish every few days. You cannot smell safe water reliably."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Buy or borrow a liquid test kit today - ammonia and nitrite strips are better than guessing.",
+            "If either reads above 0: 30% water change with matched, dechlorinated water; repeat until readings fall, spacing 12-24h.",
+            "Stop feeding heavy until nitrite is 0 and ammonia 0 for 48h.",
+            "Vacuum visible waste if you can without nuking filter media - squeeze sponge in old tank water, not chlorinated tap.",
+            "Track results on paper - App-aquatic free logging can catch trends earlier next time."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't trust \"clear water = healthy water.\"",
+            "Don't add more fish until the cycle is stable."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Own a liquid test kit and test roughly weekly, especially in a tank's first months. Clear water is not the same as safe water."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If tests stay perfect yet deaths continue, move to disease diagnosis with sharp photos."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "overfeeding-bacterial-bloom-chronic": {
+      "verdict": "This looks like: organic overload - bacterial bloom, low oxygen pockets, climbing nitrate",
+      "why": "Uneaten food and fine poop fuel heterotrophic bacteria that cloud water and chew oxygen. Nitrate creeps while fish breathe harder than tests suggest.",
+      "confidence": "Strong when feeding is generous and water gets hazy intermittently.",
+      "steps": [
+        "Halve portions for a week - feed what fish finish in 30-45 seconds, once or twice daily max.",
+        "Siphon visible detritus from plants and carpet zones during the next water change.",
+        "Do two 25% changes this week with matched, dechlorinated water to export nitrate safely.",
+        "Adjust filter return to ripple the surface slightly - not a wave pool.",
+        "Use the stocking calculator to ensure you are not over the practical limit for your volume."
+      ],
+      "not_do": [
+        "Don't add \"bacterial starters\" every week instead of feeding discipline."
+      ],
+      "followup": "If fish still waste away, consider internal tapeworms or TB - rarer, photo and timeline matter.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Uneaten food and fine poop fuel heterotrophic bacteria that cloud water and chew oxygen. Nitrate creeps while fish breathe harder than tests suggest."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Halve portions for a week - feed what fish finish in 30-45 seconds, once or twice daily max.",
+            "Siphon visible detritus from plants and carpet zones during the next water change.",
+            "Do two 25% changes this week with matched, dechlorinated water to export nitrate safely.",
+            "Adjust filter return to ripple the surface slightly - not a wave pool.",
+            "Use the stocking calculator to ensure you are not over the practical limit for your volume."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't add \"bacterial starters\" every week instead of feeding discipline."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Feed only what the fish finish in under a minute, once or twice a day, and skip a day each week. Most tank problems trace back to overfeeding."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If fish still waste away, consider internal tapeworms or TB - rarer, photo and timeline matter."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "slow-deaths-disease-or-quality": {
+      "verdict": "This looks like: infectious disease, internal parasites, or poor individual fish quality",
+      "why": "Not every death is your chemistry - columnaris, internal worms, and TB can kill over weeks. Pet-shop fish sometimes arrive compromised.",
+      "confidence": "Moderate - rule out ammonia spikes first if any doubt.",
+      "steps": [
+        "Photograph skin, fins, and poop - clarity drives the next move more than guesswork.",
+        "Isolate one struggling fish if you can with mature filter fiber and matching temp.",
+        "Test GH/KH if you never have - some species crash on ultra-soft water slowly.",
+        "Pause new purchases; ask the store about recent shipment stress.",
+        "Research symptoms on our species pages before buying meds (ich vs fungus look different)."
+      ],
+      "not_do": [
+        "Don't shotgun five medications - identify first when possible."
+      ],
+      "followup": "If bodies show ulcers or fray threads together, see bacterial columnaris patterns.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Not every death is your chemistry - columnaris, internal worms, and TB can kill over weeks. Pet-shop fish sometimes arrive compromised."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Photograph skin, fins, and poop - clarity drives the next move more than guesswork.",
+            "Isolate one struggling fish if you can with mature filter fiber and matching temp.",
+            "Test GH/KH if you never have - some species crash on ultra-soft water slowly.",
+            "Pause new purchases; ask the store about recent shipment stress.",
+            "Research symptoms on our species pages before buying meds (ich vs fungus look different)."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't shotgun five medications - identify first when possible."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Quarantine new fish, buy from shops with healthy stock, and keep parameters stable - a strong tank shrugs off bugs that a stressed one cannot."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If bodies show ulcers or fray threads together, see bacterial columnaris patterns."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "new-fish-only-dying": {
+      "verdict": "This looks like: new fish stress plus bacteria brought in with them - not always \"your ammonia\"",
+      "why": "Bags carry different pH and temp. Fish white-blood-cell crash while your ammonia test still reads pretty. Sometimes the bacteria hitchhiking on new stock matter as much as parameters.",
+      "confidence": "Very common pattern for newcomers - still test ammonia on day 1 and day 3.",
+      "steps": [
+        "Float the sealed bag 15-20 minutes to match temperature. After a short trip, add tank water slowly or drip in a bucket; after long transit (posted fish, about a day in the bag) net them across without a long drip, as ammonia builds once the bag is opened. Shrimp still need a slow drip.",
+        "Dim lights, skip feeding new fish for 24h, offer tiny meals after that.",
+        "Run a simple quarantine tank next time: sponge filter, heater, mature media shared from main filter squeezings.",
+        "Match shop salinity/pH when brackish or soft-water species - look up species cards first.",
+        "Delay adding more fish until you're confident the tank absorbed this batch's bioload."
+      ],
+      "not_do": [
+        "Don't pour bag water into the tank - it is not a free bonus."
+      ],
+      "followup": "If deaths repeat from one supplier, diversify sources or ask about shipment dates.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Bags carry different pH and temp. Fish white-blood-cell crash while your ammonia test still reads pretty. Sometimes the bacteria hitchhiking on new stock matter as much as parameters."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Float the sealed bag 15-20 minutes to match temperature. After a short trip, add tank water slowly or drip in a bucket; after long transit (posted fish, about a day in the bag) net them across without a long drip, as ammonia builds once the bag is opened. Shrimp still need a slow drip.",
+            "Dim lights, skip feeding new fish for 24h, offer tiny meals after that.",
+            "Run a simple quarantine tank next time: sponge filter, heater, mature media shared from main filter squeezings.",
+            "Match shop salinity/pH when brackish or soft-water species - look up species cards first.",
+            "Delay adding more fish until you're confident the tank absorbed this batch's bioload."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't pour bag water into the tank - it is not a free bonus."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Quarantine every new fish for two to three weeks, acclimatise to suit the journey, and never tip shop bag water into your tank."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If deaths repeat from one supplier, diversify sources or ask about shipment dates."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "tap-water-not-dechlorinated": {
+      "verdict": "This looks like: chlorine / chloramine poisoning from untreated tap water",
+      "why": "Municipal water disinfectants attack gill tissue. Fish look fine until suddenly they are not - especially right after a big change.",
+      "confidence": "Very high when untreated tap was confirmed.",
+      "steps": [
+        "Dose dechlorinator for the entire aquarium volume at label strength right now - not just the bucket.",
+        "If fish gasp hard, increase gentle surface movement and dim the room.",
+        "Tomorrow, retest ammonia (sometimes chloramine reflects oddly in cheap tests).",
+        "Future: pre-mix change water in a bin with conditioner 15 minutes before pouring.",
+        "Keep a backup bottle - running out is how this repeats."
+      ],
+      "not_do": [
+        "Don't assume well water is always chlorine-free - test if you move house."
+      ],
+      "followup": "See sudden-deaths-water-change playbook if temp also diverged.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Municipal water disinfectants attack gill tissue. Fish look fine until suddenly they are not - especially right after a big change."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Dose dechlorinator for the entire aquarium volume at label strength right now - not just the bucket.",
+            "If fish gasp hard, increase gentle surface movement and dim the room.",
+            "Tomorrow, retest ammonia (sometimes chloramine reflects oddly in cheap tests).",
+            "Future: pre-mix change water in a bin with conditioner 15 minutes before pouring.",
+            "Keep a backup bottle - running out is how this repeats."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't assume well water is always chlorine-free - test if you move house."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep dechlorinator in stock and add it every single time, dosed for the whole tank volume. A spare bottle prevents the 'ran out' disaster that causes this."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "See sudden-deaths-water-change playbook if temp also diverged."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "temperature-shock-after-change": {
+      "verdict": "This looks like: sharp temperature drop (or rise) stressing circulation",
+      "why": "Sudden temperature swings hit organs before test kits blink - especially narrow-range tropicals.",
+      "confidence": "High when replacement water sat cold in the garage or hose winter-chilled.",
+      "steps": [
+        "Warm room-temp replacement water for the next change - float sealed jugs if needed.",
+        "Small partial change (20%) now only if fish are in crisis - match within 1°C.",
+        "Calibrate cheap floating thermometers - sometimes heaters lie.",
+        "Heat the room, not the glass, when big swings happen.",
+        "Write target temp on the change bucket with tape so helpers don't go rogue."
+      ],
+      "not_do": [
+        "Don't pour boiling water in to \"fix\" temp - pockets scald fish."
+      ],
+      "followup": "If shock ruled out, revisit KH/pH stability next.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Sudden temperature swings hit organs before test kits blink - especially narrow-range tropicals."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Warm room-temp replacement water for the next change - float sealed jugs if needed.",
+            "Small partial change (20%) now only if fish are in crisis - match within 1°C.",
+            "Calibrate cheap floating thermometers - sometimes heaters lie.",
+            "Heat the room, not the glass, when big swings happen.",
+            "Write target temp on the change bucket with tape so helpers don't go rogue."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't pour boiling water in to \"fix\" temp - pockets scald fish."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Match change water to the tank within about a degree - warm cold water first, and never run a cold garage hose straight into the tank in winter."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If shock ruled out, revisit KH/pH stability next."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "low-kh-ph-swing-after-change": {
+      "verdict": "This looks like: low KH (low carbonate hardness) letting pH swing or crash during water changes",
+      "why": "KH is the buffer that stops daily acid creep. Tap with low KH mixed into a tank that drifted acidic can shock fish even at the same thermometer reading.",
+      "confidence": "Moderate - confirm with GH/KH tests; soft-water veterans see this often.",
+      "steps": [
+        "Test KH (and GH) tomorrow morning - photo the strips or liquid readouts.",
+        "Slow partial changes only until KH sits in a safe band for your stock (many community tanks like some KH).",
+        "Crushed coral in a mesh bag or aragonite in the filter can raise KH slowly - go slow, re-test weekly.",
+        "Avoid wild pH up/down potions - tiny daily stability beats chasing 7.0.",
+        "If you keep soft-water species, research peat vs RO impact before buffering hard."
+      ],
+      "not_do": [
+        "Don't swing pH more than ~0.2 per day chasing a chart online."
+      ],
+      "followup": "If KH looks fine but fish still die, screen for metals in rural well water.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "KH is the buffer that stops daily acid creep. Tap with low KH mixed into a tank that drifted acidic can shock fish even at the same thermometer reading."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test KH (and GH) tomorrow morning - photo the strips or liquid readouts.",
+            "Slow partial changes only until KH sits in a safe band for your stock (many community tanks like some KH).",
+            "Crushed coral in a mesh bag or aragonite in the filter can raise KH slowly - go slow, re-test weekly.",
+            "Avoid wild pH up/down potions - tiny daily stability beats chasing 7.0.",
+            "If you keep soft-water species, research peat vs RO impact before buffering hard."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't swing pH more than ~0.2 per day chasing a chart online."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Test KH occasionally; if it is very low, add a little crushed coral to buffer it, and change water in smaller, more frequent amounts to avoid pH swings."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If KH looks fine but fish still die, screen for metals in rural well water."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "gasping-low-oxygen": {
+      "verdict": "This looks like: low dissolved oxygen - especially if the tank is warm, crowded, or has a thick surface film",
+      "why": "Oxygen enters at the air-water boundary. Oil films, lily pads of duckweed with zero ripple, and summer heat all starve fish at the surface first.",
+      "confidence": "High when gasping clusters at the top, equipment still humming.",
+      "steps": [
+        "Ripple the surface gently - aim the filter return up, add an air stone if handy.",
+        "Remove thick floating mats blocking exchange for now.",
+        "If heat wave: shade the glass, float fan across surface (not into water), or partial change with matched cool water carefully.",
+        "Check stocking - the calculator helps when headcount grew slowly over months.",
+        "Test ammonia anyway - sometimes gasping is also poison; oxygen fixes do not replace that answer."
+      ],
+      "not_do": [
+        "Don't seal the tank airtight \"to hold humidity.\""
+      ],
+      "followup": "Persistent gasping with clean tests could be flukes on gills - see flashing diagnosis.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Oxygen enters at the air-water boundary. Oil films, lily pads of duckweed with zero ripple, and summer heat all starve fish at the surface first."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Ripple the surface gently - aim the filter return up, add an air stone if handy.",
+            "Remove thick floating mats blocking exchange for now.",
+            "If heat wave: shade the glass, float fan across surface (not into water), or partial change with matched cool water carefully.",
+            "Check stocking - the calculator helps when headcount grew slowly over months.",
+            "Test ammonia anyway - sometimes gasping is also poison; oxygen fixes do not replace that answer."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't seal the tank airtight \"to hold humidity.\""
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep the surface rippling, don't overstock, clear any surface film, and add extra aeration in warm weather when water holds less oxygen."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Persistent gasping with clean tests could be flukes on gills - see flashing diagnosis."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "filter-off-emergency": {
+      "verdict": "This is an emergency: circulation stopped - treat it like one",
+      "why": "Without turnover, oxygen vanishes and ammonia begins climbing from the biofilter stalling. Minutes matter in warm water.",
+      "confidence": "Very high - restore flow first, diagnose cause second.",
+      "steps": [
+        "Unplug, prime, and restart the filter; listen for hum - if silent, crack the impeller housing per manual.",
+        "Splash surface manually while offline - jug pour to break film.",
+        "If canister leaked: temporary sponge filter with air pump from another tank's seasoned sponge if available.",
+        "Test ammonia within hours of prolonged outage - schedule extra partial changes if needed.",
+        "After fix, keep observation hourly tonight - not tomorrow morning only."
+      ],
+      "not_do": [
+        "Don't leave it \"until the weekend.\""
+      ],
+      "followup": "Invest in backup battery air if outages are common.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Without turnover, oxygen vanishes and ammonia begins climbing from the biofilter stalling. Minutes matter in warm water."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Unplug, prime, and restart the filter; listen for hum - if silent, crack the impeller housing per manual.",
+            "Splash surface manually while offline - jug pour to break film.",
+            "If canister leaked: temporary sponge filter with air pump from another tank's seasoned sponge if available.",
+            "Test ammonia within hours of prolonged outage - schedule extra partial changes if needed.",
+            "After fix, keep observation hourly tonight - not tomorrow morning only."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't leave it \"until the weekend.\""
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Service the filter on a schedule, keep a spare sponge filter and air pump on hand, and never leave a stopped filter 'until the weekend'."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Invest in backup battery air if outages are common."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "fish-hiding-stress": {
+      "verdict": "This looks like: chronic stress - parameters, bullying, light, or layout - not always one obvious villain",
+      "why": "Fish hide when they feel watched or outranked. New décor, loud rooms, or a single dominant individual can tank confidence for weeks.",
+      "confidence": "Broad category - test water first to rule poison out.",
+      "steps": [
+        "Test ammonia, nitrite, nitrate - stress without chemical reason is easier to fix.",
+        "Rearrange hardscape to break sight lines; add tall plants or floating cover for dither fish.",
+        "Dim lights or shorten photoperiod one hour for a week.",
+        "Watch after lights-out - fin nipping is often invisible in daylight glare.",
+        "If one bully: consider rehome, more females for ratio species, or move victim temporarily."
+      ],
+      "not_do": [
+        "Don't pile medication because fish are shy - qualify the water first."
+      ],
+      "followup": "If hiding pairs with torn fins, visit torn-fins-rot-or-fighting.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Fish hide when they feel watched or outranked. New décor, loud rooms, or a single dominant individual can tank confidence for weeks."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia, nitrite, nitrate - stress without chemical reason is easier to fix.",
+            "Rearrange hardscape to break sight lines; add tall plants or floating cover for dither fish.",
+            "Dim lights or shorten photoperiod one hour for a week.",
+            "Watch after lights-out - fin nipping is often invisible in daylight glare.",
+            "If one bully: consider rehome, more females for ratio species, or move victim temporarily."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't pile medication because fish are shy - qualify the water first."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Give shy fish cover and broken sight-lines, keep schooling fish in proper groups, and avoid mixing timid species with pushy ones."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If hiding pairs with torn fins, visit torn-fins-rot-or-fighting."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "scratching-flashing-parasites": {
+      "verdict": "This looks like: external parasites - ich, velvet, or flukes are the big three",
+      "why": "Skin irritation makes fish scrape. Different bugs look different up close - ich dots vs velvet dust vs flukes that favor gills.",
+      "confidence": "Moderate until you see the pattern - pictures beat guessing.",
+      "steps": [
+        "Shine a phone light sideways - velvet can look gold-dust, not white salt.",
+        "Raise observation first - carbon out if you medicate later so treatments work.",
+        "Confirm species tolerances - scaleless fish need half doses of some meds.",
+        "Treat the whole tank if one fish shows ich; parasites rarely stay polite.",
+        "Pause carbon-heavy fad gadgets; increase temp only where classic ich treatment guides match species max."
+      ],
+      "not_do": [
+        "Don't confuse fluff fungus on wounds with ich dots."
+      ],
+      "followup": "Jump to white-spots-ich if you see discrete grains on fins or body.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Skin irritation makes fish scrape. Different bugs look different up close - ich dots vs velvet dust vs flukes that favor gills."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Shine a phone light sideways - velvet can look gold-dust, not white salt.",
+            "Raise observation first - carbon out if you medicate later so treatments work.",
+            "Confirm species tolerances - scaleless fish need half doses of some meds.",
+            "Treat the whole tank if one fish shows ich; parasites rarely stay polite.",
+            "Pause carbon-heavy fad gadgets; increase temp only where classic ich treatment guides match species max."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't confuse fluff fungus on wounds with ich dots."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Quarantine new fish and plants, keep water quality high, and avoid the temperature swings that let parasites take hold."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Jump to white-spots-ich if you see discrete grains on fins or body."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "erratic-swimming-ammonia-or-swim-bladder": {
+      "verdict": "This looks like: ammonia/nitrite poisoning, temperature shock, or swim bladder congestion - test water before blaming food",
+      "why": "Neurological distress shows as loops. Ammonia hurts the brain; constipation tips balance organs.",
+      "confidence": "Split - water tests split the difference in minutes.",
+      "steps": [
+        "Test ammonia and nitrite - if >0, large volume of matched dechlorinated changes until clear.",
+        "Check temperature consistency heater-to-heater.",
+        "If tests clean and fish is deep-bodied goldfish-type: try shelled pea diet after fasting 24h - not for every species.",
+        "Lower flow temporarily if fish get thrown around physically.",
+        "Stop adding salt randomly - measure if you truly need it."
+      ],
+      "not_do": [
+        "Don't crank heat to \"fix\" swim bladder without confirming diagnosis."
+      ],
+      "followup": "Persistent corkscrewing in livebearers warrants differentials - photo and timeline help.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Neurological distress shows as loops. Ammonia hurts the brain; constipation tips balance organs."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia and nitrite - if >0, large volume of matched dechlorinated changes until clear.",
+            "Check temperature consistency heater-to-heater.",
+            "If tests clean and fish is deep-bodied goldfish-type: try shelled pea diet after fasting 24h - not for every species.",
+            "Lower flow temporarily if fish get thrown around physically.",
+            "Stop adding salt randomly - measure if you truly need it."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't crank heat to \"fix\" swim bladder without confirming diagnosis."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep ammonia and nitrite at zero, don't overfeed deep-bodied fish, and pre-soak floating pellets so fish don't gulp air with every bite."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Persistent corkscrewing in livebearers warrants differentials - photo and timeline help."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "not-eating-under-week": {
+      "verdict": "This looks like: short-term stress after a move, hierarchy squabbles, or a picky day",
+      "why": "Fish often pause eating while they map territory. Bright sales tanks to your living room is not a small trip.",
+      "confidence": "Good short-term - still peek at ammonia once.",
+      "steps": [
+        "Test ammonia once - rule poison in two minutes.",
+        "Offer one high quality food type, tiny pinch, lights dimmed.",
+        "Give shy species real cover near food drop zones.",
+        "Separate obvious bullies if one fish is being cut off from food.",
+        "If still refusing 5-7 days, jump to the longer-not-eating path."
+      ],
+      "not_do": [
+        "Don't pour garlic elixirs all week - troubleshoot environment first."
+      ],
+      "followup": "Longer refusing - see not-eating-over-week.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Fish often pause eating while they map territory. Bright sales tanks to your living room is not a small trip."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia once - rule poison in two minutes.",
+            "Offer one high quality food type, tiny pinch, lights dimmed.",
+            "Give shy species real cover near food drop zones.",
+            "Separate obvious bullies if one fish is being cut off from food.",
+            "If still refusing 5-7 days, jump to the longer-not-eating path."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't pour garlic elixirs all week - troubleshoot environment first."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Acclimate new fish gently, give cover near the feeding spot, and offer a varied, high-quality diet so no fish becomes a fussy loner."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Longer refusing - see not-eating-over-week."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "not-eating-over-week": {
+      "verdict": "This looks like: illness, parasites, or hostile environment - long enough that stress alone is a weaker explanation",
+      "why": "Mouth fungus, internal worms, bullying, and long slide ammonia all dent appetite - data sorts them.",
+      "confidence": "Moderate - photos and tests narrow quickly.",
+      "steps": [
+        "Full test panel: ammonia, nitrite, nitrate, pH morning and evening once.",
+        "Inspect for white stringy poop, sunken belly, or red throat - note it.",
+        "Try softer food if species needs it - crushed pellets vs flakes.",
+        "Quarantine if one individual for targeted treatment next.",
+        "Cross-check species temperature band vs your heater setting."
+      ],
+      "not_do": [
+        "Don't feed the same giant pinches \"to tempt them.\""
+      ],
+      "followup": "Visible worms or wasting - internal parasite protocols differ by diagnosis.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Mouth fungus, internal worms, bullying, and long slide ammonia all dent appetite - data sorts them."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Full test panel: ammonia, nitrite, nitrate, pH morning and evening once.",
+            "Inspect for white stringy poop, sunken belly, or red throat - note it.",
+            "Try softer food if species needs it - crushed pellets vs flakes.",
+            "Quarantine if one individual for targeted treatment next.",
+            "Cross-check species temperature band vs your heater setting."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't feed the same giant pinches \"to tempt them.\""
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Quarantine and watch new fish, keep parameters stable, and feed a varied diet - long hunger strikes usually start with stress or disease you can catch early."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Visible worms or wasting - internal parasite protocols differ by diagnosis."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "cloudy-water-new-tank-bloom": {
+      "verdict": "This looks like: bacterial bloom while biology finds its balance - ugly, often normal, not magic evil slime",
+      "why": "Bacteria that eat dust and food explode before your nitrogen team is fully staffed. That haze is biomass in the water column, not necessarily poison by itself.",
+      "confidence": "Very high in week 2-8 setups.",
+      "steps": [
+        "Test ammonia anyway - bloom plus ammonia hurts.",
+        "Feed lightly - almost boringly light.",
+        "Avoid cleaning the filter spotless - seed bacteria live there.",
+        "Small water changes only if ammonia demands - massive water swaps rarely erase blooms faster.",
+        "Patience plus test discipline - log numbers in App-aquatic so you see the curve."
+      ],
+      "not_do": [
+        "Don't buy \"instant cycle\" hope in a bottle without reading ammonia daily for a week."
+      ],
+      "followup": "Green instead of white? That is algae, not this bloom.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Bacteria that eat dust and food explode before your nitrogen team is fully staffed. That haze is biomass in the water column, not necessarily poison by itself."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia anyway - bloom plus ammonia hurts.",
+            "Feed lightly - almost boringly light.",
+            "Avoid cleaning the filter spotless - seed bacteria live there.",
+            "Small water changes only if ammonia demands - massive water swaps rarely erase blooms faster.",
+            "Patience plus test discipline - log numbers in App-aquatic so you see the curve."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't buy \"instant cycle\" hope in a bottle without reading ammonia daily for a week."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Cycle the tank before adding many fish, feed lightly at first, and resist over-cleaning the filter - the bloom clears as the biology matures."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Green instead of white? That is algae, not this bloom."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "cloudy-water-ammonia-established": {
+      "verdict": "This looks like: ammonia spike and bacterial bloom triggered by extra waste - dead fish, overfeeding, or stalled biofilter",
+      "why": "Mature tanks should not haze overnight without a trigger. Find the trigger - corpse, clogged intake, vacation feeding clicks.",
+      "confidence": "High once ammonia reads above zero - test right now.",
+      "steps": [
+        "Test ammonia and nitrite - photo results.",
+        "Hunt dead shrimp or fry behind wood; remove.",
+        "Partial change 30% matched dechlorinated if ammonia >0.25 ppm - repeat until safe.",
+        "Service filter intake/impeller without killing all biomedia - rinse in tank water.",
+        "Cut feeding until water stays clean 3 days straight."
+      ],
+      "not_do": [
+        "Don't assume bloom is cosmetic - verify ammonia."
+      ],
+      "followup": "If tests stay perfect, rare pigment bacteria blooms exist - photo colour.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Mature tanks should not haze overnight without a trigger. Find the trigger - corpse, clogged intake, vacation feeding clicks."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia and nitrite - photo results.",
+            "Hunt dead shrimp or fry behind wood; remove.",
+            "Partial change 30% matched dechlorinated if ammonia >0.25 ppm - repeat until safe.",
+            "Service filter intake/impeller without killing all biomedia - rinse in tank water.",
+            "Cut feeding until water stays clean 3 days straight."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't assume bloom is cosmetic - verify ammonia."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Don't overstock or overfeed, remove dead fish promptly, and keep up regular water changes so a mature tank never gets a waste spike."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If tests stay perfect, rare pigment bacteria blooms exist - photo colour."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "green-cloudy-algae": {
+      "verdict": "This looks like: green water - single-celled algae bloom",
+      "why": "Light + nitrate/phosphate fuels bloom faster than plants can grab it. Tanks near sunny windows spike fastest.",
+      "confidence": "Very high with neon-green colour and fine haze.",
+      "steps": [
+        "Blackout or cut photoperiod to 6 hours for a week - no siesta midday sun through window.",
+        "Continue small measured water changes; vacuum detritus.",
+        "Add fast-growing plants or floating cover to compete for nutrients later.",
+        "UV sterilizer helps if you already own one - otherwise blackout first.",
+        "Check tap phosphate if old pipes or fertiliser dosing misfires."
+      ],
+      "not_do": [
+        "Don't blackout fish that need light for heat unless tem temp stable."
+      ],
+      "followup": "Brown tint is different - tannins diagnosis.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Light + nitrate/phosphate fuels bloom faster than plants can grab it. Tanks near sunny windows spike fastest."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Blackout or cut photoperiod to 6 hours for a week - no siesta midday sun through window.",
+            "Continue small measured water changes; vacuum detritus.",
+            "Add fast-growing plants or floating cover to compete for nutrients later.",
+            "UV sterilizer helps if you already own one - otherwise blackout first.",
+            "Check tap phosphate if old pipes or fertiliser dosing misfires."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't blackout fish that need light for heat unless tem temp stable."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep the tank out of direct sunlight, run a sensible light period of six to eight hours, and don't overfeed - green water is light plus excess nutrients."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Brown tint is different - tannins diagnosis."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "brown-yellow-water-tannins": {
+      "verdict": "This looks like: tannins from botanicals - or less often, organic waste staining old media",
+      "why": "Driftwood and leaves leach harmless tannins that acidify gently and tint brown. If sludge old filter socks never cleaned, you can get yellow-brown from waste instead.",
+      "confidence": "Split - smell and maintenance history tell the story.",
+      "steps": [
+        "Sniff gently - rich earthy = tannins; foul = detritus.",
+        "If new wood: water changes patience, or small bagged carbon for a week if you hate the look.",
+        "If foul: service mechanical media, deep gravel vac open areas.",
+        "Test pH drift if soft-water species depend on stability.",
+        "Photograph before/after so you know what normal is for your scape."
+      ],
+      "not_do": [
+        "Don't bleach wood inside the tank - ever."
+      ],
+      "followup": "Sudden brown after adding rocks? Test for limestone or soil leaching.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Driftwood and leaves leach harmless tannins that acidify gently and tint brown. If sludge old filter socks never cleaned, you can get yellow-brown from waste instead."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Sniff gently - rich earthy = tannins; foul = detritus.",
+            "If new wood: water changes patience, or small bagged carbon for a week if you hate the look.",
+            "If foul: service mechanical media, deep gravel vac open areas.",
+            "Test pH drift if soft-water species depend on stability.",
+            "Photograph before/after so you know what normal is for your scape."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't bleach wood inside the tank - ever."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Pre-soak or boil new driftwood before adding it, and clean mechanical media on a schedule so waste doesn't stain the water."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Sudden brown after adding rocks? Test for limestone or soil leaching."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "foamy-surface-scum": {
+      "verdict": "This looks like: organic film and protein froth - often feeding, dead critters, or lazy surface exchange",
+      "why": "Protein skimmer vibes without the skimmer - organics churn at the surface when agitation meets waste. Small dead snails do it quietly.",
+      "confidence": "High when feeding is rich and flow is lazy.",
+      "steps": [
+        "Increase gentle surface ripple with filter or air.",
+        "Remove duckweed mats trapping foam temporarily.",
+        "Search for dead snails or shrimp; remove.",
+        "Skim with paper towel once safely - then fix root feeding.",
+        "Retest ammonia because decaying protein raises it too."
+      ],
+      "not_do": [
+        "Don't dose \"foam reducer\" potions before removing waste sources."
+      ],
+      "followup": "Persistent foam + sick fish → bacterial infections look again.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Protein skimmer vibes without the skimmer - organics churn at the surface when agitation meets waste. Small dead snails do it quietly."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Increase gentle surface ripple with filter or air.",
+            "Remove duckweed mats trapping foam temporarily.",
+            "Search for dead snails or shrimp; remove.",
+            "Skim with paper towel once safely - then fix root feeding.",
+            "Retest ammonia because decaying protein raises it too."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't dose \"foam reducer\" potions before removing waste sources."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Don't overfeed, keep the surface moving, and remove dead snails or shrimp promptly - foam is usually excess protein plus lazy flow."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Persistent foam + sick fish → bacterial infections look again."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "white-spots-ich": {
+      "verdict": "This looks like: ich (Ichthyophthirius multifiliis) - a parasite with a temperature-dependent life cycle",
+      "why": "White trophonts lodge in skin. Medic only hits theronts swimming - that is why treatment duration matters and why raising temp alone is a strategy for tolerant species, not magic solo.",
+      "confidence": "High when spots are proud salt-sized grains on fins first.",
+      "steps": [
+        "Confirm species med tolerance - scaleless = careful dosing.",
+        "Remove carbon during treatment windows if label says.",
+        "Increase aeration - warm water holds less oxygen when you raise heat.",
+        "Vacuum bottom to drop parasite load resting in detritus.",
+        "Finish the full label course - quitting early retrains superbugs."
+      ],
+      "not_do": [
+        "Don't confuse ich with micro bubbles stuck from injury healing."
+      ],
+      "followup": "Dust all over skin → consider velvet diagnosis path.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "White trophonts lodge in skin. Medic only hits theronts swimming - that is why treatment duration matters and why raising temp alone is a strategy for tolerant species, not magic solo."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Confirm species med tolerance - scaleless = careful dosing.",
+            "Remove carbon during treatment windows if label says.",
+            "Increase aeration - warm water holds less oxygen when you raise heat.",
+            "Vacuum bottom to drop parasite load resting in detritus.",
+            "Finish the full label course - quitting early retrains superbugs."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't confuse ich with micro bubbles stuck from injury healing."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Quarantine new fish for two to three weeks, avoid chilling the tank, and keep stress low - ich almost always hitchhikes in on new arrivals."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Dust all over skin → consider velvet diagnosis path."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "fluffy-white-fungus-or-columnaris": {
+      "verdict": "This looks like: secondary fungus on a wound OR bacterial columnaris - both need clean water first; meds differ",
+      "why": "True fungus often lands on an injury after dirty water. Columnaris spreads faster, mouth \"saddle,\" fray edges - but photos overlap. Water quality first, identification second.",
+      "confidence": "Moderate - fast-moving saddle shapes lean bacterial; slow tufts lean fungal secondaries.",
+      "steps": [
+        "Large partial change with conditioned water - improve environment before dosing.",
+        "Take sharp photo with light angled across patch texture.",
+        "Remove carbon if medicating per label.",
+        "Separate worst fish if others pristine - easier to treat target.",
+        "Research antibacterial vs antifungal - guessing wastes time."
+      ],
+      "not_do": [
+        "Don't mix five meds - lethal cocktails."
+      ],
+      "followup": "Mouth rot in cichlids - community forums often tag columnaris patterns.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "True fungus often lands on an injury after dirty water. Columnaris spreads faster, mouth \"saddle,\" fray edges - but photos overlap. Water quality first, identification second."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Large partial change with conditioned water - improve environment before dosing.",
+            "Take sharp photo with light angled across patch texture.",
+            "Remove carbon if medicating per label.",
+            "Separate worst fish if others pristine - easier to treat target.",
+            "Research antibacterial vs antifungal - guessing wastes time."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't mix five meds - lethal cocktails."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep water pristine and avoid injuries from sharp decor, rough netting or nippy tankmates - fungus and columnaris both target damaged, stressed fish."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Mouth rot in cichlids - community forums often tag columnaris patterns."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "torn-fins-rot-or-fighting": {
+      "verdict": "This looks like: mechanical damage from aggression OR bacterial fin rot - sometimes both once bacteria move in",
+      "why": "Sharp clean splits often mean aggression or décor. Black-edge melt with red spreading often rots. Poor water worsens every version.",
+      "confidence": "Pattern read - photo at lights-out helps bullying truth.",
+      "steps": [
+        "Test ammonia and nitrite - rot thrives in dirty margins.",
+        "Rearrange or add visual breaks; watch after dark.",
+        "Salt only if species tolerate - research first, measure grams.",
+        "Dose appropriate antibacterial only if rot advances after water is clean.",
+        "Never tear extra fin with net rush - slow net, calm handling."
+      ],
+      "not_do": [
+        "Don't leave long-finned fish with known nippers without exits."
+      ],
+      "followup": "If body ulcers appear, jump to bacterial ulcer path.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Sharp clean splits often mean aggression or décor. Black-edge melt with red spreading often rots. Poor water worsens every version."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia and nitrite - rot thrives in dirty margins.",
+            "Rearrange or add visual breaks; watch after dark.",
+            "Salt only if species tolerate - research first, measure grams.",
+            "Dose appropriate antibacterial only if rot advances after water is clean.",
+            "Never tear extra fin with net rush - slow net, calm handling."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't leave long-finned fish with known nippers without exits."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Don't mix fin-nippers with long-finned fish, give everyone space and cover, and keep water clean so small tears don't turn into rot."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If body ulcers appear, jump to bacterial ulcer path."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "dropsy-pinecone": {
+      "verdict": "This looks like: dropsy - swelling from fluid inside the body cavity; prognosis is often serious",
+      "why": "Kidney and organ stress from fluid retention make scales lift like a pinecone - it is a symptom bundle, not one universal cure.",
+      "confidence": "Visual diagnosis strong - cause still varies (bacterial kidney, genetics, chronic nitrate).",
+      "steps": [
+        "Test ammonia/nitrite first - fix any poison immediately.",
+        "Isolate in mature hospital water if you can - calmer, medicate less stressfully.",
+        "Contact an aquatic vet promptly - in the UK fish antibiotics are prescription-only, so don't dose them yourself, and don't add salt unless the vet advises it.",
+        "Clove oil euthanasia is humane if fish cannot balance - learn method soberly before crisis hour.",
+        "Decide early: aggressive treat vs palliative comfort - limping along sometimes hurts more."
+      ],
+      "not_do": [
+        "Don't assume peas cure kidney-driven dropsy - that targets constipation in a different organ story."
+      ],
+      "followup": "If one of many, test source tank water weekly for a month.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Kidney and organ stress from fluid retention make scales lift like a pinecone - it is a symptom bundle, not one universal cure."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia/nitrite first - fix any poison immediately.",
+            "Isolate in mature hospital water if you can - calmer, medicate less stressfully.",
+            "Contact an aquatic vet promptly - in the UK fish antibiotics are prescription-only, so don't dose them yourself, and don't add salt unless the vet advises it.",
+            "Clove oil euthanasia is humane if fish cannot balance - learn method soberly before crisis hour.",
+            "Decide early: aggressive treat vs palliative comfort - limping along sometimes hurts more."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't assume peas cure kidney-driven dropsy - that targets constipation in a different organ story."
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep nitrate low with regular water changes, avoid chronic stress and overfeeding, and quarantine new fish - dropsy is usually the end of a long internal problem."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "If one of many, test source tank water weekly for a month."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    },
+    "red-streaks-ulcers": {
+      "verdict": "This looks like: aggressive bacterial infection - aeromonas-type pathogens love dirty margins",
+      "why": "Ulcers start where mucus weakens - injury, parasites, or ammonia burn opens doors - bacteria flood tissue fast in warm water.",
+      "confidence": "Moderate-high visually - water numbers still decide urgency.",
+      "steps": [
+        "Test ammonia nitrite immediately - zero tolerance for excuses.",
+        "Large safe partial changes until pristine.",
+        "Hospital tank if only one animal - treat water volume exactly.",
+        "Antibacterial per species tolerance - follow label grams per volume.",
+        "Improve food quality during recovery - easy protein, not giant feasts."
+      ],
+      "not_do": [
+        "Don't ignore because fish \"still eats.\""
+      ],
+      "followup": "Healing pink skin without fuzz is winning - white fluffy regrowth says secondary fungus.",
+      "guide": [
+        {
+          "heading": "Why this happens",
+          "paragraphs": [
+            "Ulcers start where mucus weakens - injury, parasites, or ammonia burn opens doors - bacteria flood tissue fast in warm water."
+          ],
+          "items": []
+        },
+        {
+          "heading": "What to do right now",
+          "paragraphs": [],
+          "items": [
+            "Test ammonia nitrite immediately - zero tolerance for excuses.",
+            "Large safe partial changes until pristine.",
+            "Hospital tank if only one animal - treat water volume exactly.",
+            "Antibacterial per species tolerance - follow label grams per volume.",
+            "Improve food quality during recovery - easy protein, not giant feasts."
+          ]
+        },
+        {
+          "heading": "What not to do",
+          "paragraphs": [],
+          "items": [
+            "Don't ignore because fish \"still eats.\""
+          ]
+        },
+        {
+          "heading": "Stop it happening again",
+          "paragraphs": [
+            "Keep ammonia and nitrite at zero, avoid injuries and aggression, and quarantine new fish - aggressive bacteria exploit dirty water and damaged skin."
+          ],
+          "items": []
+        },
+        {
+          "heading": "If that doesn't fix it",
+          "paragraphs": [
+            "Healing pink skin without fuzz is winning - white fluffy regrowth says secondary fungus."
+          ],
+          "items": []
+        }
+      ],
+      "reviewNote": "This treatment is given without an exact dose."
+    }
+  }
+}

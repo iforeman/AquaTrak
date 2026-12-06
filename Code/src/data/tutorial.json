@@ -1,0 +1,254 @@
+{
+  "_comment": "24-issues-05 (T180): the guided tutorial. One chapter per part of the app. {tank} in a link or a recording step is the aquarium to show (the sample Living Room Display in the clips). `record` drives scripts/record-tutorial.mjs, which films each chapter's clip into public/tutorial/<id>.mp4: go (open a page), wait (ms), scroll (px down the page), click (a button or link with this exact text), hover (same), type (into the field with this placeholder or label).",
+  "chapters": [
+    {
+      "id": "start",
+      "title": "Getting started",
+      "icon": "Sparkles",
+      "summary": "Load the sample aquariums, set your units, and find your way around.",
+      "steps": [
+        "Open Settings and press Load sample data. Eight example aquariums appear, each with six months of history, and two breeding projects, so there is something to explore.",
+        "In Settings › Unit Settings pick your temperature, volume, length and hardness units, currency and date format. Everything in the app follows them.",
+        "The list on the left is the whole app: Aquariums, Equipment, Aquadex, Tools, Breeding, Finances, Help & tutorial and Settings, with the app version beside the name.",
+        "When you have tried things out, Settings › Clear sample data removes the examples and keeps your own aquariums."
+      ],
+      "tips": ["Every small (i) opens an explanation: hover on a computer, tap on an iPad."],
+      "links": [{ "label": "Open Settings", "to": "/settings" }, { "label": "See the app map", "to": "/help/map" }],
+      "record": [{ "go": "/settings" }, { "wait": 900 }, { "scroll": 420 }, { "wait": 900 }, { "hover": "Load sample data" }, { "wait": 1200 }, { "go": "/" }, { "wait": 1800 }]
+    },
+    {
+      "id": "aquariums",
+      "title": "Your aquariums",
+      "icon": "Fish",
+      "summary": "Each aquarium has a dashboard with its water, fish, plants, care and equipment at a glance.",
+      "steps": [
+        "Aquariums lists your tanks. Select one, then use the toolbar to Open it, Edit it, make it the Default or Delete it; Scan reads a tank from a photo.",
+        "The dashboard shows the latest water test against safe ranges, how full the tank is (bioload), what is due, and Alerts about things such as filter turnover, light hours or a sensitive species in a new tank.",
+        "Edit, in the tank's header, sets its size, shape, substrate, target water values, when it was set up and whether it is a display, breeding or quarantine tank. Report and All aquariums sit beside it.",
+        "Add aquarium, at the top of the Aquariums page, lets you pick a kit by brand or enter your own measurements."
+      ],
+      "tips": ["Quarantine and breeding tanks are flagged so you never mix them up.", "Open the Setup guide in Add aquarium before you buy a tank."],
+      "links": [{ "label": "Aquariums", "to": "/" }, { "label": "This aquarium's dashboard", "to": "/tank/{tank}" }, { "label": "Edit details", "to": "/tank/{tank}/edit" }],
+      "record": [{ "go": "/" }, { "wait": 1200 }, { "go": "/tank/{tank}" }, { "wait": 1500 }, { "scroll": 500 }, { "wait": 1200 }, { "scroll": 500 }, { "wait": 1200 }, { "go": "/tank/{tank}/edit" }, { "wait": 1500 }]
+    },
+    {
+      "id": "stock",
+      "title": "Fish, shrimp and snails",
+      "icon": "Fish",
+      "summary": "Add livestock, see how full the tank is, and check everyone gets on.",
+      "steps": [
+        "Open an aquarium's Stock page. Each species shows how many you keep, males and females, juveniles, and where you bought them.",
+        "The bioload bar shows how much of the tank's capacity is used; it accounts for the filter you have.",
+        "Compatibility warns about fin nippers, predators, shrimp-eating loaches, young shrimp at risk, and water or hardness that suits one species but not another.",
+        "Removing fish asks why (sold, moved, died) so your logbook keeps the story."
+      ],
+      "tips": ["Plan more fish first: the planner suggests species that fit your water and the space left.", "Open the Stocking guide or the Feeding guide on the Stock page."],
+      "links": [{ "label": "Stock", "to": "/stock/{tank}" }, { "label": "Compatibility checker", "to": "/tools/compat" }],
+      "record": [{ "go": "/stock/{tank}" }, { "wait": 1500 }, { "scroll": 450 }, { "wait": 1200 }, { "scroll": 450 }, { "wait": 1200 }, { "go": "/tools/compat" }, { "wait": 1500 }]
+    },
+    {
+      "id": "breeding",
+      "title": "Breeding and propagation",
+      "icon": "Egg",
+      "summary": "Follow each breeding project from conditioning the parents to raising the young.",
+      "steps": [
+        "Open Breeding and press New project from preset to start with stages suited to your fish, shrimp or plant.",
+        "Open a project to set its species and parents, and add photos showing how to tell males from females.",
+        "Press Log spawn, and log feeding stages, growth, culls and expenses as they happen; the Timeline and Lineage build up from them.",
+        "A project's Reports give printable pages, including the BAP form. Put away a successful project to keep the list short."
+      ],
+      "tips": ["Open the Breeding guide on the Breeding screen."],
+      "links": [{ "label": "Breeding", "to": "/breeding" }],
+      "record": [{ "go": "/breeding" }, { "wait": 1600 }, { "click": "New project from preset" }, { "wait": 2200 }]
+    },
+    {
+      "id": "plants",
+      "title": "Plants and aquascaping",
+      "icon": "Sprout",
+      "summary": "Keep track of your plants and sketch the layout of your tank.",
+      "steps": [
+        "An aquarium's Plants page lists each plant with its light, CO₂ and placement needs.",
+        "Aquascape lets you place rocks, wood and plants front to back, see heights to scale, and undo freely.",
+        "Plants that need more light or CO₂ than the tank has are flagged."
+      ],
+      "tips": ["Tall plants go at the back, carpets at the front: the scape shows when something will hide another."],
+      "links": [{ "label": "Plants", "to": "/tank/{tank}/plants" }, { "label": "Aquascape", "to": "/tank/{tank}/scape" }],
+      "record": [{ "go": "/tank/{tank}/plants" }, { "wait": 1500 }, { "scroll": 400 }, { "wait": 1000 }, { "go": "/tank/{tank}/scape" }, { "wait": 2200 }]
+    },
+    {
+      "id": "water",
+      "title": "Water tests and trends",
+      "icon": "TestTube",
+      "summary": "Record tests, see what is safe, and spot changes over time.",
+      "steps": [
+        "Water test (from the aquarium) has one row per test: type the reading and the Status column tells you Good, Caution or Danger at once.",
+        "Past tests lists every test with values outside the safe range badged.",
+        "Statistics draws each value over weeks and months, each in its own colour, so a slow rise in nitrate is easy to see.",
+        "Tools › Tap water records what comes out of your tap (fresh and after 24 hours); Tools › Test kits holds the colour charts for strip tests."
+      ],
+      "tips": ["Test weekly, and the day after any change: new fish, new plants, a filter clean.", "Open the Tap water guide on the Tap water screen."],
+      "links": [{ "label": "Water test", "to": "/tank/{tank}/test" }, { "label": "Statistics", "to": "/tank/{tank}/stats" }, { "label": "Tap water", "to": "/water/tap" }, { "label": "Test kits", "to": "/water/kits" }],
+      "record": [{ "go": "/tank/{tank}/test" }, { "wait": 1500 }, { "scroll": 500 }, { "wait": 1200 }, { "scroll": 600 }, { "wait": 1200 }, { "go": "/tank/{tank}/stats" }, { "wait": 2200 }]
+    },
+    {
+      "id": "care",
+      "title": "Care and reminders",
+      "icon": "CalendarCheck",
+      "summary": "Water changes, filter cleans and feeding on a schedule, with reminders.",
+      "steps": [
+        "Care lists every task in compact tables with when it is next due; overdue ones come first.",
+        "Tick a task when done: it moves to its next date and is written in the logbook.",
+        "Repeat daily, weekly on chosen days, monthly or yearly, and get a notification when something is due.",
+        "Suggest schedule proposes a starting set of tasks for the tank."
+      ],
+      "tips": ["Settings › Notifications turns reminders on."],
+      "links": [{ "label": "Care", "to": "/care/{tank}" }],
+      "record": [{ "go": "/care/{tank}" }, { "wait": 1600 }, { "scroll": 400 }, { "wait": 1400 }]
+    },
+    {
+      "id": "logbook",
+      "title": "Logbook and reports",
+      "icon": "BookOpen",
+      "summary": "Everything that happens to a tank, in one diary, and a printable report.",
+      "steps": [
+        "The logbook fills itself: tests, care done, fish added or removed, breeding, births and sales.",
+        "Entries are shown in a table: add your own notes and filter by kind (fish, plants, maintenance, money).",
+        "Report puts the tank's details, stock, water and history on one printable page."
+      ],
+      "tips": ["Breeders: log spawns, fry and sales to see how each pair is doing."],
+      "links": [{ "label": "Logbook", "to": "/tank/{tank}/log" }, { "label": "Report", "to": "/tank/{tank}/report" }],
+      "record": [{ "go": "/tank/{tank}/log" }, { "wait": 1600 }, { "scroll": 500 }, { "wait": 1200 }, { "go": "/tank/{tank}/report" }, { "wait": 2000 }]
+    },
+    {
+      "id": "equipment",
+      "title": "Equipment, Storeroom and Pantry",
+      "icon": "Wrench",
+      "summary": "Every filter, light and heater, its upkeep, and your spares and supplies.",
+      "steps": [
+        "Equipment shows what is in each aquarium in a compact table, with its quantity and when maintenance is due (media rinse, bulb change, probe calibration).",
+        "When you edit an item, set Warranty until and use Attach invoice to keep its invoice with it.",
+        "All equipment lists everything you own and which aquarium it is in.",
+        "The Storeroom holds spare equipment; the Pantry holds food, treatments and fertiliser with how much is left and when they expire."
+      ],
+      "tips": ["Budget works out the electricity cost from each item's watts and hours a day.", "Open the Filter guide or the Oxygen guide on the Equipment screen."],
+      "links": [{ "label": "Equipment", "to": "/tank/{tank}/equipment" }, { "label": "All equipment", "to": "/equipment" }, { "label": "Pantry", "to": "/tank/{tank}/pantry" }],
+      "record": [{ "go": "/tank/{tank}/equipment" }, { "wait": 1600 }, { "scroll": 450 }, { "wait": 1200 }, { "go": "/equipment" }, { "wait": 1500 }, { "go": "/tank/{tank}/pantry" }, { "wait": 1500 }]
+    },
+    {
+      "id": "aquadex",
+      "title": "The Aquadex",
+      "icon": "BookOpen",
+      "summary": "An encyclopedia of fish, plants and invertebrates you can search, add to and share.",
+      "steps": [
+        "Search by name or filter by water, care level and temperament; Fits my water shows only species that suit a tank's latest test.",
+        "Open a species for its card (turn the page for the water ranges, including GH and KH), care guide and Add to tank.",
+        "Edit any species, add pictures (the first fills the portrait), or Add to Aquadex for one that is missing.",
+        "Export saves species with their pictures as a .zip; Import reads it back, or a spreadsheet, matching the columns for you."
+      ],
+      "tips": ["The (i) beside Export and Import lists every file format and column.", "Open the Fish types guide on the Aquadex."],
+      "links": [{ "label": "Aquadex", "to": "/aquadex" }],
+      "record": [{ "go": "/aquadex" }, { "wait": 1600 }, { "type": { "into": "Common name", "text": "neon" } }, { "wait": 1200 }, { "go": "/aquadex/neon-tetra" }, { "wait": 1800 }, { "scroll": 600 }, { "wait": 1200 }]
+    },
+    {
+      "id": "planning",
+      "title": "Planning tools",
+      "icon": "Ruler",
+      "summary": "Choose a tank, what to keep in it, and work out the numbers.",
+      "steps": [
+        "Tools › Help me choose asks a few questions and suggests a complete, balanced setup for your tank.",
+        "Tools › Tank size shows how much more stock a tank can take, from its volume, planting and the fish already in it.",
+        "Tools › Compatibility checks who can live together; Tools › Calculators covers heater size, filter flow, CO₂ and unit conversion."
+      ],
+      "tips": ["Help me choose changes nothing until you press Apply to tank.", "Open the Setup guide on Help me choose."],
+      "links": [{ "label": "Help me choose", "to": "/tools/help-me-choose" }, { "label": "Tank size", "to": "/tools/tank-size" }, { "label": "Compatibility", "to": "/tools/compat" }, { "label": "Calculators", "to": "/tools/calculators" }],
+      "record": [{ "go": "/tools/help-me-choose" }, { "wait": 1600 }, { "go": "/tools/tank-size" }, { "wait": 1500 }, { "go": "/tools/calculators" }, { "wait": 1800 }]
+    },
+    {
+      "id": "tools",
+      "title": "Tools and guides",
+      "icon": "Calculator",
+      "summary": "Every problem solver, water tool and planner in one place, plus the picture guides.",
+      "steps": [
+        "Tools shows ten cards in three groups: Health & Diagnostics, Water & Dosing, and Tank & Stocking Planning.",
+        "Open a card, then use ← Back to Tools to return.",
+        "Several screens have a guide button that opens a one-page picture guide; close it to carry on where you were."
+      ],
+      "tips": ["Open the Setup guide on Help me choose, or the Filter guide on the Equipment screen."],
+      "links": [{ "label": "Tools", "to": "/tools" }, { "label": "Help me choose", "to": "/tools/help-me-choose" }],
+      "record": [{ "go": "/tools" }, { "wait": 1600 }, { "scroll": 400 }, { "wait": 1200 }, { "go": "/tools/help-me-choose" }, { "wait": 1200 }, { "click": "Setup guide" }, { "wait": 2500 }]
+    },
+    {
+      "id": "fertiliser",
+      "title": "Fertiliser",
+      "icon": "FlaskConical",
+      "summary": "Mix and dose plant food with the method you follow.",
+      "steps": [
+        "Tools › Fertiliser works out a dose without opening an aquarium first; an aquarium's own Fertiliser page works for that tank.",
+        "Pick a compound and a method (Estimative Index, PPS, PMDD and others) and see how much to dose.",
+        "Save a plan to an aquarium: it adds a dosing task to Care and logs each dose."
+      ],
+      "tips": ["Low-tech tanks with few plants rarely need more than a weekly all-in-one dose."],
+      "links": [{ "label": "Fertiliser calculator", "to": "/tools/fertiliser" }, { "label": "Fertiliser", "to": "/tank/{tank}/fertiliser" }],
+      "record": [{ "go": "/tools/fertiliser" }, { "wait": 1600 }, { "go": "/tank/{tank}/fertiliser" }, { "wait": 1800 }, { "scroll": 500 }, { "wait": 1400 }]
+    },
+    {
+      "id": "problems",
+      "title": "When something is wrong",
+      "icon": "Stethoscope",
+      "summary": "Find out what is wrong with a fish or the water, and what to do now.",
+      "steps": [
+        "Tools › Diagnose: upload a photo of a sick fish and get the likely disease, parasite or injury, with what to do next.",
+        "Fix my tank reads the latest test and tells you which value to fix first and how.",
+        "Tools › Algae: answer a short question guide to identify yours, then read what causes it and how to beat it.",
+        "Tools › SOS: step-by-step emergency help. Cycle coach walks a new tank through cycling."
+      ],
+      "tips": ["Move a sick fish to the quarantine tank and log it, so you can see what helped.", "Open the Disease guide on Fix my tank or SOS, and the Healthy tank guide on the Cycle coach."],
+      "links": [{ "label": "Tools", "to": "/tools" }, { "label": "Diagnose", "to": "/diagnose" }, { "label": "Fix my tank", "to": "/tank/{tank}/fix" }, { "label": "Algae", "to": "/algae" }, { "label": "SOS", "to": "/sos/tank" }],
+      "record": [{ "go": "/tools" }, { "wait": 1500 }, { "go": "/diagnose" }, { "wait": 1500 }, { "go": "/tank/{tank}/fix" }, { "wait": 1500 }, { "go": "/algae" }, { "wait": 1500 }, { "scroll": 500 }, { "wait": 1200 }]
+    },
+    {
+      "id": "money",
+      "title": "Budget and suppliers",
+      "icon": "Wallet",
+      "summary": "What the hobby costs, per tank and per month, and where you buy.",
+      "steps": [
+        "Finances › Expenses, Incomes, Distribution and Totals open the Budget: spending and income (fish you sold) by month, category and aquarium.",
+        "Finances › Suppliers is a compact list of your shops with contact details, history and reminders. You are warned about a likely duplicate, and a supplier still in use is hidden instead of deleted.",
+        "Prices you enter for fish, plants and equipment are counted automatically."
+      ],
+      "tips": ["Breeders: record sales as income to see whether the fish room pays for itself."],
+      "links": [{ "label": "Finances", "to": "/finances" }, { "label": "Budget", "to": "/budget" }, { "label": "Suppliers", "to": "/suppliers" }],
+      "record": [{ "go": "/finances" }, { "wait": 1500 }, { "go": "/budget" }, { "wait": 1800 }, { "scroll": 450 }, { "wait": 1200 }, { "go": "/suppliers" }, { "wait": 1600 }]
+    },
+    {
+      "id": "finances",
+      "title": "Finances",
+      "icon": "Wallet",
+      "summary": "Bring in bank statements, set budgets, make invoices and keep track of contacts.",
+      "steps": [
+        "Finances › Overview shows income, expenses, net and what is owed for a date range, with a monthly chart and Follow-ups due.",
+        "Import spending reads a CSV or Excel statement: check each line and its category, then save. Lines already booked are skipped, and an import can be undone. Category rules sort the lines for you.",
+        "Budgets sets a monthly limit per category, compares two months, spots recurring costs, and exports or prints.",
+        "Fill in Your details, then New invoice makes a sales invoice with a live preview to print or save as a PDF. Sales invoices and Purchase invoices track status, attached files and warranty dates.",
+        "Customers and Suppliers keep notes of calls and orders with follow-up reminders; Supplier report and Customer report add them up for a date range."
+      ],
+      "tips": ["Importing a statement reads the file on this computer; nothing is sent to your bank."],
+      "links": [{ "label": "Finances", "to": "/finances" }, { "label": "Overview", "to": "/finances/overview" }, { "label": "Import spending", "to": "/finances/import" }, { "label": "Category rules", "to": "/finances/rules" }, { "label": "Budgets", "to": "/finances/budgets" }, { "label": "New invoice", "to": "/finances/invoices/new" }, { "label": "Your details", "to": "/finances/profile" }, { "label": "Invoices", "to": "/invoices" }, { "label": "Customers", "to": "/customers" }, { "label": "Reports", "to": "/finances/reports" }],
+      "record": [{ "go": "/finances" }, { "wait": 1500 }, { "go": "/finances/overview" }, { "wait": 1600 }, { "go": "/finances/import" }, { "wait": 1200 }, { "go": "/finances/budgets" }, { "wait": 1500 }, { "scroll": 400 }, { "wait": 1000 }, { "go": "/finances/invoices/new" }, { "wait": 1600 }, { "go": "/customers" }, { "wait": 1500 }, { "go": "/finances/reports" }, { "wait": 1500 }]
+    },
+    {
+      "id": "settings",
+      "title": "Settings and backups",
+      "icon": "Settings",
+      "summary": "Make the app yours and keep your data safe.",
+      "steps": [
+        "Settings › General has cards for Appearance, Backup & Restore, AI and Sample data; units, currency and date format are under Unit Settings.",
+        "Export Data saves your data to a file; Import Data restores it on this or another device.",
+        "Further down are Presets, Report and Notifications, with the app version at the foot of the page."
+      ],
+      "tips": ["Make a backup before big changes, and keep a copy off this device."],
+      "links": [{ "label": "Settings", "to": "/settings" }],
+      "record": [{ "go": "/settings" }, { "wait": 1400 }, { "scroll": 500 }, { "wait": 1200 }, { "scroll": 600 }, { "wait": 1200 }]
+    }
+  ]
+}
