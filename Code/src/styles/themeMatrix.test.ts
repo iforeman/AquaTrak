@@ -14,13 +14,15 @@ const fakeRoot = () => ({ dataset: {}, style: {} }) as unknown as HTMLElement;
 const boot = new Function("localStorage", "document",
   html.match(/<head>[\s\S]*?<script>([\s\S]*?)<\/script>[\s\S]*?<\/head>/)![1]!);
 
-const combos: [Mode, boolean, string][] = [
-  ["light", false, "aquatrak-light"], ["light", true, "aquatrak-light"],
-  ["dark", false, "aquatrak-dark"], ["dark", true, "aquatrak-dark"],
-  ["system", false, "aquatrak-light"], ["system", true, "aquatrak-dark"],
+const schemes: [Mode, boolean, "light" | "dark"][] = [
+  ["light", false, "light"], ["light", true, "light"],
+  ["dark", false, "dark"], ["dark", true, "dark"],
+  ["system", false, "light"], ["system", true, "dark"],
 ];
+const combos = (["aquatrak", "lab", "tidemark"] as const).flatMap((style) =>
+  schemes.map(([mode, prefersDark, scheme]) => [style, mode, prefersDark, scheme] as const));
 
-describe("every mode x OS scheme (T151)", () => {
+describe("every style x mode x OS scheme (41-themes)", () => {
   afterEach(() => vi.unstubAllGlobals());
 
   it("index.css has the three styles and six palettes", () => {
@@ -31,20 +33,21 @@ describe("every mode x OS scheme (T151)", () => {
     }
   });
 
-  it.each(combos)("mode %s, OS dark %s: saved, reloaded, applied as %s and restored at boot", (mode, prefersDark, palette) => {
+  it.each(combos)("%s, mode %s, OS dark %s: saved, reloaded, applied %s and restored at boot", (style, mode, prefersDark, scheme) => {
     const store = new FakeStorage();
     vi.stubGlobal("localStorage", store);
-    saveAppearance({ mode });
-    expect(loadAppearance()).toEqual({ mode });
+    const look = { style, mode, accent: "periwinkle" } as const;
+    saveAppearance(look);
+    expect(loadAppearance()).toEqual(look);
 
+    const palette = `${style}-${scheme}`;
     const root = fakeRoot();
     expect(applyAppearance(loadAppearance(), root, prefersDark)).toBe(palette);
-    const scheme = palette.endsWith("dark") ? "dark" : "light";
-    expect([root.dataset.style, root.dataset.palette, root.style.colorScheme]).toEqual(["aquatrak", palette, scheme]);
+    expect([root.dataset.style, root.dataset.palette, root.style.colorScheme]).toEqual([style, palette, scheme]);
 
     const next = fakeRoot();
     boot(store, { documentElement: next });
-    expect([next.dataset.style, next.dataset.palette, next.style.colorScheme]).toEqual(["aquatrak", palette, scheme]);
+    expect([next.dataset.style, next.dataset.palette, next.style.colorScheme]).toEqual([style, palette, scheme]);
   });
 });
 

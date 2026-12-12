@@ -1,7 +1,8 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import * as appearance from "./appearance";
 import {
-  DEFAULT_APPEARANCE, PALETTES, STYLE, applyAppearance, loadAppearance, resolvePalette, saveAppearance,
+  ACCENTS, DEFAULT_APPEARANCE, PALETTES, STYLES, applyAppearance, loadAppearance, resolvePalette, saveAppearance,
+  type Appearance,
 } from "./appearance";
 import mainSrc from "../main.tsx?raw";
 // @ts-ignore - node builtin; no node types in the DOM tsconfig (same as testdb.ts)
@@ -14,88 +15,118 @@ class FakeStorage {
   setItem(k: string, v: string) { this.m.set(k, String(v)); }
 }
 const fakeRoot = () => ({ dataset: {}, style: {} }) as unknown as HTMLElement;
+const look = (over: Partial<Appearance> = {}): Appearance => ({ ...DEFAULT_APPEARANCE, ...over });
 
-describe("one look: AquaTrak (T151)", () => {
-  it("one style and one palette per mode", () => {
-    expect(STYLE).toBe("aquatrak");
-    expect(PALETTES.map((p) => [p.id, p.mode])).toEqual([["aquatrak-light", "light"], ["aquatrak-dark", "dark"]]);
-    expect(DEFAULT_APPEARANCE).toEqual({ mode: "system" });
+describe("three looks (41-themes)", () => {
+  it("style names, accent labels and the default", () => {
+    expect(STYLES.map((s) => [s.id, s.name])).toEqual([
+      ["aquatrak", "AquaTrak Slate"], ["lab", "AquaTrak Lab"], ["tidemark", "Tidemark"],
+    ]);
+    expect(ACCENTS.map((a) => a.label)).toEqual(["Periwinkle", "Mint", "Lime", "Amber"]);
+    expect(DEFAULT_APPEARANCE).toEqual({ style: "aquatrak", mode: "system", accent: "periwinkle" });
+  });
+
+  it("six palettes, one per style and mode", () => {
+    expect(PALETTES.map((p) => [p.id, p.style, p.mode])).toEqual(
+      ["aquatrak", "lab", "tidemark"].flatMap((s) => [[`${s}-light`, s, "light"], [`${s}-dark`, s, "dark"]]),
+    );
   });
 
   it("the old pickers' exports are gone", () => {
-    for (const name of ["STYLES", "UPGRADE_KEY", "upgradeAppearanceOnce"]) expect(appearance, name).not.toHaveProperty(name);
+    for (const name of ["STYLE", "UPGRADE_KEY", "upgradeAppearanceOnce"]) expect(appearance, name).not.toHaveProperty(name);
   });
 
-  it.each([
-    ["light", false, "aquatrak-light"], ["light", true, "aquatrak-light"],
-    ["dark", false, "aquatrak-dark"], ["dark", true, "aquatrak-dark"],
-    ["system", false, "aquatrak-light"], ["system", true, "aquatrak-dark"],
-  ] as const)("mode %s, OS dark %s: %s", (mode, prefersDark, id) => {
-    expect(resolvePalette({ mode }, prefersDark)).toBe(id);
+  it.each(["aquatrak", "lab", "tidemark"] as const)("%s resolves every mode and OS scheme", (style) => {
+    const got = (["light", "dark", "system"] as const).flatMap((mode) =>
+      [false, true].map((prefersDark) => resolvePalette(look({ style, mode }), prefersDark)));
+    expect(got).toEqual(["light", "light", "dark", "dark", "light", "dark"].map((s) => `${style}-${s}`));
   });
 });
 
-describe("loadAppearance / saveAppearance (T151)", () => {
+describe("loadAppearance / saveAppearance", () => {
   let store: FakeStorage;
   beforeEach(() => { store = new FakeStorage(); vi.stubGlobal("localStorage", store); });
   afterEach(() => vi.unstubAllGlobals());
 
-  it("nothing saved: system", () => expect(loadAppearance()).toEqual({ mode: "system" }));
+  it("nothing saved: the default", () => expect(loadAppearance()).toEqual(DEFAULT_APPEARANCE));
 
-  it("bad JSON, null, a number or an unknown mode: system", () => {
-    for (const raw of ["{not json", "null", "42", '"dark"', JSON.stringify({ mode: "hologram" })]) {
+  it("bad JSON, null, a number or a string: the default", () => {
+    for (const raw of ["{not json", "null", "42", '"dark"']) {
       store.setItem("appearance", raw);
-      expect(loadAppearance(), raw).toEqual({ mode: "system" });
+      expect(loadAppearance(), raw).toEqual(DEFAULT_APPEARANCE);
     }
+  });
+
+  it.each([
+    [{ style: "hologram", mode: "dark", accent: "mint" }, look({ mode: "dark", accent: "mint" })],
+    [{ style: "lab", mode: "hologram", accent: "mint" }, look({ style: "lab", accent: "mint" })],
+    [{ style: "tidemark", mode: "light", accent: "hologram" }, look({ style: "tidemark", mode: "light" })],
+  ])("an unknown value in %j falls back on its own", (saved, loaded) => {
+    store.setItem("appearance", JSON.stringify(saved));
+    expect(loadAppearance()).toEqual(loaded);
   });
 
   it.each([
     [{ style: "clay", mode: "dark", light: "clay-pastel", dark: "clay-night" }, "dark"],
     [{ style: "glass", mode: "light", light: "reef-light", dark: "kelp" }, "light"],
     [{ style: "neu", mode: "system", neu: { light: "clear", dark: "kelp" } }, "system"],
-    [{ style: "aquatrak", mode: "dark", light: "aquatrak-light", dark: "aquatrak-dark" }, "dark"],
-  ])("an old save %j keeps only its mode", (old, mode) => {
+    [{ mode: "dark" }, "dark"],
+  ])("an old save %j becomes AquaTrak Slate and keeps its mode", (old, mode) => {
     store.setItem("appearance", JSON.stringify(old));
-    expect(loadAppearance()).toEqual({ mode });
+    expect(loadAppearance()).toEqual({ style: "aquatrak", mode, accent: "periwinkle" });
   });
 
-  it("saves the mode only and round-trips it", () => {
-    saveAppearance({ mode: "dark" });
-    expect(store.getItem("appearance")).toBe('{"mode":"dark"}');
-    expect(loadAppearance()).toEqual({ mode: "dark" });
+  it("saves style, mode and accent and round-trips them", () => {
+    saveAppearance({ style: "tidemark", mode: "dark", accent: "lime" });
+    expect(store.getItem("appearance")).toBe('{"style":"tidemark","mode":"dark","accent":"lime"}');
+    expect(loadAppearance()).toEqual({ style: "tidemark", mode: "dark", accent: "lime" });
   });
 
   it("storage that throws is not fatal", () => {
     vi.stubGlobal("localStorage", { getItem: () => { throw new Error("no"); }, setItem: () => { throw new Error("no"); } });
-    expect(loadAppearance()).toEqual({ mode: "system" });
-    expect(() => saveAppearance({ mode: "dark" })).not.toThrow();
-    expect(applyAppearance({ mode: "dark" }, fakeRoot(), false)).toBe("aquatrak-dark");
+    expect(loadAppearance()).toEqual(DEFAULT_APPEARANCE);
+    expect(() => saveAppearance(look({ mode: "dark" }))).not.toThrow();
+    expect(applyAppearance(look({ mode: "dark" }), fakeRoot(), false)).toBe("aquatrak-dark");
   });
 });
 
-describe("applyAppearance and the boot script (T151)", () => {
+describe("applyAppearance and the boot script", () => {
   let store: FakeStorage;
   beforeEach(() => { store = new FakeStorage(); vi.stubGlobal("localStorage", store); });
   afterEach(() => vi.unstubAllGlobals());
 
-  it.each([["light", "light"], ["dark", "dark"]] as const)("%s: style, palette and color-scheme", (mode, scheme) => {
+  const script = html.match(/<head>[\s\S]*?<script>([\s\S]*?)<\/script>[\s\S]*?<\/head>/)?.[1];
+  const boot = new Function("localStorage", "document", script!);
+  const read = (r: HTMLElement) => [r.dataset.style, r.dataset.palette, r.style.colorScheme, r.dataset.accent];
+
+  it.each(["light", "dark"] as const)("%s: style, palette and color-scheme", (mode) => {
     const root = fakeRoot();
-    expect(applyAppearance({ mode }, root, false)).toBe(`aquatrak-${mode}`);
-    expect([root.dataset.style, root.dataset.palette, root.style.colorScheme]).toEqual(["aquatrak", `aquatrak-${mode}`, scheme]);
+    expect(applyAppearance(look({ style: "lab", mode }), root, false)).toBe(`lab-${mode}`);
+    expect(read(root)).toEqual(["lab", `lab-${mode}`, mode, undefined]);
   });
 
-  it("index.html restores what applyAppearance saved, and ignores a missing save", () => {
-    const script = html.match(/<head>[\s\S]*?<script>([\s\S]*?)<\/script>[\s\S]*?<\/head>/)?.[1];
-    expect(script).toBeTruthy();
-    const boot = new Function("localStorage", "document", script!);
+  it("sets the accent only for Tidemark and removes it when switching away", () => {
+    const root = fakeRoot();
+    applyAppearance(look({ style: "tidemark", accent: "amber" }), root, false);
+    expect(root.dataset.accent).toBe("amber");
+    applyAppearance(look({ style: "aquatrak", accent: "amber" }), root, false);
+    expect("accent" in root.dataset).toBe(false);
+  });
+
+  it("index.html ignores a missing save", () => {
     const before = fakeRoot();
     boot(store, { documentElement: before });
     expect(before.dataset.palette).toBeUndefined();
+  });
 
-    applyAppearance({ mode: "system" }, fakeRoot(), true);
+  it.each([
+    [look({ style: "tidemark", accent: "mint" }), ["tidemark", "tidemark-dark", "dark", "mint"]],
+    [look({ style: "lab", accent: "mint" }), ["lab", "lab-dark", "dark", undefined]],
+  ])("index.html restores what applyAppearance saved for %j", (a, restored) => {
+    applyAppearance(a, fakeRoot(), true);
     const after = fakeRoot();
     boot(store, { documentElement: after });
-    expect([after.dataset.style, after.dataset.palette, after.style.colorScheme]).toEqual(["aquatrak", "aquatrak-dark", "dark"]);
+    expect(read(after)).toEqual(restored);
   });
 
   it("main.tsx applies the saved mode before rendering, with no one-time move left", () => {
