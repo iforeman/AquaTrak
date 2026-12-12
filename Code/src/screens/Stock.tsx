@@ -763,7 +763,7 @@ const Stock: React.FC = () => {
                         <SexesEditor item={item} onSave={handleSetSexes} />
                       </div>
                     </td>
-                    <td className="whitespace-nowrap tabular-nums">{item.qty}</td>
+                    <td className="whitespace-nowrap neu-data">{item.qty}</td>
                     <td>
                       <input
                         type="checkbox"

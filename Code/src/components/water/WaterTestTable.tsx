@@ -132,12 +132,12 @@ export function WaterTestTable({
                     step={r.step}
                     value={values[r.name]}
                     onChange={onChange}
-                    className="neu-inset w-24 px-2 py-1 align-middle text-sm tabular-nums"
+                    className="neu-inset w-24 px-2 py-1 align-middle text-sm neu-data"
                   />
                   {extra ? <div className="ml-2 inline-block max-w-[calc(100%-6.5rem)] align-middle text-xs">{extra}</div> : null}
                 </td>
                 <td className="text-[var(--neu-text-muted)] whitespace-nowrap">{r.unit || '—'}</td>
-                <td className="text-[var(--neu-text-muted)] tabular-nums whitespace-nowrap">{r.safe || '—'}</td>
+                <td className="text-[var(--neu-text-muted)] neu-data whitespace-nowrap">{r.safe || '—'}</td>
                 <td>{status(r.name)}</td>
               </tr>
             </Fragment>
@@ -206,7 +206,7 @@ export function WaterTestHistory({
                 const v = r[c];
                 const level = typeof v === 'number' && rangeFor(c as RangeParam) ? rangeLevel(c as RangeParam, v) : null;
                 return (
-                  <td key={c} className="tabular-nums whitespace-nowrap">
+                  <td key={c} className="neu-data whitespace-nowrap">
                     {text && level && level !== 'safe' ? <LevelBadge level={level}>{text}</LevelBadge> : text || '—'}
                   </td>
                 );

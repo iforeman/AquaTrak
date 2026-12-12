@@ -8,7 +8,7 @@ describe("SectionTitle (T147)", () => {
   const html = renderToStaticMarkup(<SectionTitle>Basics</SectionTitle>);
   it("is an h3 that spans a grid row, muted, upper case", () => {
     expect(html).toMatch(/^<h3 data-section-title="true" class="[^"]*">Basics<\/h3>$/);
-    for (const c of ["col-span-full", "uppercase", "font-bold", "text-xs", "text-[var(--neu-text-muted)]", "first:mt-0"]) {
+    for (const c of ["neu-heading", "col-span-full","uppercase", "font-bold", "text-xs", "text-[var(--neu-text-muted)]", "first:mt-0"]) {
       expect(html).toContain(c);
     }
   });

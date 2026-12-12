@@ -2,8 +2,9 @@ import { describe, it, expect, vi } from "vitest";
 import type { ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { buttonVariants } from "./button";
-import { Card } from "./card";
+import { Card, CardTitle } from "./card";
 import { Input } from "./input";
+import { LevelBadge } from "./levelBadge";
 import { Switch, type SwitchProps } from "./switch";
 
 const OVERRIDES = /(^|\s)(border-transparent|border|rounded-(lg|xl|md)|font-medium|bg-card)(\s|$)/;
@@ -37,12 +38,33 @@ describe("Card and Input", () => {
     expect(cls).not.toMatch(OVERRIDES);
   });
 
+  it("Card padding and title follow the style hooks", () => {
+    const card = renderToStaticMarkup(<Card>x</Card>);
+    expect(card).toContain("[--card-spacing:var(--neu-card-pad)]");
+    expect(card).toContain("data-[size=sm]:[--card-spacing:--spacing(3)]");
+    const title = renderToStaticMarkup(<CardTitle>x</CardTitle>);
+    expect(title).toContain("neu-heading");
+    expect(title).not.toContain("font-heading");
+  });
+
   it("Input is neu-inset and still shows disabled / invalid states", () => {
     const html = renderToStaticMarkup(<Input />);
     expect(html).toContain("neu-inset");
     expect(html).toContain("disabled:opacity-50");
     expect(html).toContain("aria-invalid:border-destructive");
   });
+});
+
+describe("LevelBadge", () => {
+  it.each([["safe", "ok"], ["caution", "warn"], ["danger", "bad"]] as const)(
+    "%s uses the %s token and carries a dot hidden by default",
+    (level, token) => {
+      const html = renderToStaticMarkup(<LevelBadge level={level} />);
+      expect(html).toContain(`text-[var(--neu-${token})]`);
+      expect(html).not.toMatch(/(bg|text)-(green|amber|red)-\d/);
+      expect(html).toContain('<span data-level-dot="true" aria-hidden="true" class="hidden"></span>');
+    },
+  );
 });
 
 describe("Switch", () => {

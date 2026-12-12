@@ -60,7 +60,7 @@ export function TrendCard({
         <span className="font-semibold text-[var(--neu-text)]">
           {label}:{' '}
           <span
-            className={`tabular-nums ${st === 'low' || st === 'high' ? 'text-[var(--neu-warn)]' : ''}`}
+            className={`neu-data${st === 'low' || st === 'high' ? 'text-[var(--neu-warn)]' : ''}`}
           >
             {last ? `${fmt(last.v)}${unit ? ` ${unit}` : ''}` : '—'}
           </span>

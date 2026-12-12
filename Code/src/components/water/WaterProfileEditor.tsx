@@ -84,7 +84,7 @@ export function WaterProfileEditor({ tankId }: { tankId: string }) {
                               step="any"
                               defaultValue={shown(p, profile[p][w])}
                               onBlur={(e) => commit(p, w, e.target.value)}
-                              className="neu-inset w-20 px-2 py-1 text-sm tabular-nums"
+                              className="neu-inset w-20 px-2 py-1 text-sm neu-data"
                             />
                           </span>
                         ))}

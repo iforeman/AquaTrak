@@ -3,9 +3,9 @@ import { cn } from "cn";
 import type { ReadingLevel } from "../../lib/waterGuide";
 
 export const levelBadgeClass: Record<ReadingLevel, string> = {
-  safe: "bg-green-100 text-green-800",
-  caution: "bg-amber-100 text-amber-800",
-  danger: "bg-red-100 text-red-800",
+  safe: "bg-[color-mix(in_srgb,var(--neu-ok)_14%,var(--neu-card))] text-[var(--neu-ok)]",
+  caution: "bg-[color-mix(in_srgb,var(--neu-warn)_14%,var(--neu-card))] text-[var(--neu-warn)]",
+  danger: "bg-[color-mix(in_srgb,var(--neu-bad)_14%,var(--neu-card))] text-[var(--neu-bad)]",
 };
 
 const levelLabel: Record<ReadingLevel, string> = {
@@ -30,6 +30,7 @@ function LevelBadge({ level, className, children, ...props }: LevelBadgeProps) {
       )}
       {...props}
     >
+      <span data-level-dot aria-hidden="true" className="hidden" />
       {children ?? levelLabel[level]}
     </span>
   );

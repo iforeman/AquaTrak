@@ -132,7 +132,7 @@ export function EquipmentTable<T extends ListSource>({
                 </td>
                 {place ? <td>{r.place}</td> : null}
                 <td>{r.model || '—'}</td>
-                <td className="tabular-nums">{r.qty}</td>
+                <td className="neu-data">{r.qty}</td>
                 <td>
                   {r.due ? (
                     <div className="flex items-center gap-2">

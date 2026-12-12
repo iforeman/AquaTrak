@@ -12,7 +12,7 @@ export function LiveMultiplierView({ multiplier, hasFilter }: { multiplier: numb
     <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm text-[var(--neu-text-muted)]">
       <span>Live multiplier</span>
       <InfoTip text={LIVE_MULTIPLIER_HELP} label="Live multiplier:" />
-      <span className="font-semibold tabular-nums text-[var(--neu-text)]">{multiplier == null ? '--' : `×${multiplier.toFixed(2)}`}</span>
+      <span className="font-semibold neu-data text-[var(--neu-text)]">{multiplier == null ? '--' : `×${multiplier.toFixed(2)}`}</span>
       {hasFilter ? null : <span>· add a filter to raise it</span>}
     </span>
   );

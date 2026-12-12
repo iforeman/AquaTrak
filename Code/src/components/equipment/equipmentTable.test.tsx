@@ -119,8 +119,8 @@ describe("EquipmentTable", () => {
 
   it("shows each item's quantity", () => {
     const h = html();
-    expect(h).toContain('<td class="tabular-nums">3</td>');
-    expect(h.match(/<td class="tabular-nums">1<\/td>/g)).toHaveLength(2);
+    expect(h).toContain('<td class="neu-data">3</td>');
+    expect(h.match(/<td class="neu-data">1<\/td>/g)).toHaveLength(2);
   });
 
   it("one row per item with its type, name, model (— when none) and due badge", () => {

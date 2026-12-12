@@ -27,7 +27,7 @@ export function PageHeader({
   return (
     <div data-page-header className="flex min-h-12 flex-wrap items-center gap-x-3 gap-y-2 xl:max-h-14 xl:flex-nowrap">
       <div className="flex min-w-0 items-center gap-2">
-        <Heading className="truncate text-xl font-bold tracking-tight text-[var(--neu-text)]">{title}</Heading>
+        <Heading className="neu-heading truncate text-[length:var(--neu-h1-size)] leading-7 font-bold tracking-tight text-[var(--neu-text)]">{title}</Heading>
         {info ? <InfoTip text={info} label="About this page:" /> : null}
       </div>
       {badges ? <div className="flex shrink-0 items-center gap-2">{badges}</div> : null}

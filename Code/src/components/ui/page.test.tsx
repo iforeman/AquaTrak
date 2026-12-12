@@ -22,6 +22,15 @@ describe("page layout parts", () => {
     screen.getByRole("heading", { level: 2, name: "Logbook" });
   });
 
+  it("PageHeader heading takes its face and size from the style hooks", () => {
+    render(<PageHeader title="Logbook" />);
+    const cls = screen.getByRole("heading").className;
+    expect(cls).toContain("neu-heading");
+    expect(cls).toContain("text-[length:var(--neu-h1-size)]");
+    expect(cls).toContain("leading-7");
+    expect(cls).not.toContain("text-xl");
+  });
+
   it("FilterToolbar reports typing in its labelled search", () => {
     const onChange = vi.fn();
     render(<FilterToolbar search={{ value: "", onChange, label: "Search entries" }} />);

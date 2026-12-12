@@ -27,7 +27,7 @@ const Row = ({ Icon, label, value }: { Icon: LucideIcon; label: string; value: s
   <div className="flex items-center gap-3">
     <Icon size={18} aria-hidden className="text-[var(--neu-accent)]" />
     <dt className="text-xs text-[var(--neu-text-muted)] flex-1">{label}</dt>
-    <dd className="neu-pressed rounded-xl px-3 py-1 text-sm tabular-nums text-right min-w-16 text-[var(--neu-text)]">
+    <dd className="neu-pressed rounded-xl px-3 py-1 text-sm neu-data text-right min-w-16 text-[var(--neu-text)]">
       {value}
     </dd>
   </div>

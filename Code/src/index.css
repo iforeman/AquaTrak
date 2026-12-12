@@ -585,6 +585,15 @@
   [data-style="tidemark"] [data-app-brand] { flex: none; padding: 0; }
 }
 
+[data-style="lab"] [data-page-header] :is(h1, h2), [data-style="tidemark"] [data-page-header] :is(h1, h2) { letter-spacing: var(--neu-heading-track); font-weight: var(--neu-heading-weight); }
+[data-style="lab"] [data-slot="card-title"] { font-weight: var(--neu-heading-weight); }
+[data-style="tidemark"] [data-slot="card-title"] { font-size: 18px; font-weight: 500; letter-spacing: -.01em; }
+[data-style="tidemark"] [data-slot="level-badge"] { background: var(--neu-hover); color: var(--neu-text); }
+[data-style="tidemark"] [data-level-dot] { display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 999px; }
+[data-style="tidemark"] [data-level="safe"] [data-level-dot] { background: var(--neu-signal); box-shadow: 0 0 10px var(--neu-signal); }
+[data-style="tidemark"] [data-level="caution"] [data-level-dot] { background: var(--neu-warn); }
+[data-style="tidemark"] [data-level="danger"] [data-level-dot] { background: var(--neu-bad); box-shadow: 0 0 0 3px color-mix(in srgb, var(--neu-bad) 30%, transparent); }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 0ms !important; }
 }

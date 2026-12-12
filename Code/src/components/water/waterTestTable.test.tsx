@@ -113,7 +113,7 @@ describe("history", () => {
     const h = renderToStaticMarkup(<WaterTestHistory readings={list} rows={waterTestRows(LABELS, "C", "dH")} tempUnit="C" hardness="dH" />);
     expect(h).toContain('aria-label="Past water tests"');
     expect(h.indexOf("2026-11-12")).toBeLessThan(h.indexOf("2026-11-01"));
-    expect(h).toMatch(/data-level="danger"[^>]*>40\.5</);
+    expect(h).toMatch(/data-level="danger"[^>]*><span data-level-dot[^>]*><\/span>40\.5</);
     expect(h).toContain(">—</td>"); // no ammonia on the newer test
     expect(h).not.toContain("Show all");
   });

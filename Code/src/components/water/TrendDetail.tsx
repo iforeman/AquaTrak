@@ -132,7 +132,7 @@ export function TrendDetail({
           {stats.map(([k, v]) => (
             <div key={k} className="neu-raised rounded-xl px-3 py-2">
               <dt className="text-xs text-[var(--neu-text-muted)]">{k}</dt>
-              <dd className="font-semibold tabular-nums text-[var(--neu-text)]">{v}</dd>
+              <dd className="font-semibold neu-data text-[var(--neu-text)]">{v}</dd>
             </div>
           ))}
         </dl>
