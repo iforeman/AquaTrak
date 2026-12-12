@@ -5,6 +5,10 @@ const read = (p: string) => readFileSync(new URL(p, import.meta.url), "utf8");
 const css: string = read("../index.css");
 const pkg = JSON.parse(read("../../package.json"));
 
+const STYLE_IDS = ["aquatrak", "lab", "tidemark"];
+const PALETTE_IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"];
+const ACCENTS = ["periwinkle", "mint", "lime", "amber"];
+
 const GONE_STYLES = ["neu", "clay", "hybrid", "ipados", "brutal", "hud", "m3", "skeu", "fluent", "glass", "flat",
   "aero", "bento"];
 const GONE_PALETTES = ["classic", "clear", "lagoon", "marine", "trench", "kelp", "clay-reef", "clay-aquascape",
@@ -14,12 +18,13 @@ const GONE_PALETTES = ["classic", "clear", "lagoon", "marine", "trench", "kelp",
 const src = import.meta.glob("/src/**/*.{ts,tsx}", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 const app = Object.entries(src).filter(([p]) => !/\.test\.tsx?$/.test(p) && !p.startsWith("/src/vendor/"));
 
-describe("index.css has only AquaTrak (T151)", () => {
-  it("one style block and two palette blocks", () => {
-    expect([...css.matchAll(/\[data-style="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(["aquatrak"]);
-    expect([...css.matchAll(/\[data-palette="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(["aquatrak-light", "aquatrak-dark"]);
+describe("index.css has exactly the three looks (T275)", () => {
+  it("three style blocks and six palette blocks", () => {
+    expect([...css.matchAll(/\[data-style="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(STYLE_IDS);
+    expect([...css.matchAll(/\[data-palette="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(PALETTE_IDS);
   });
 
+  it.each(ACCENTS)("accent %s has a block", (id) => expect(css).toContain(`[data-accent="${id}"] {`));
   it.each(GONE_STYLES)("style %s is gone", (id) => expect(css).not.toContain(`[data-style="${id}"]`));
   it.each(GONE_PALETTES)("palette %s is gone", (id) => expect(css).not.toContain(`[data-palette="${id}"]`));
 
@@ -27,7 +32,7 @@ describe("index.css has only AquaTrak (T151)", () => {
     expect(css).not.toMatch(/--neu-border: initial/);
     expect(css).not.toMatch(/^\.dark \{/m);
     expect(css).not.toContain(".dark *");
-    expect(css).toContain('@custom-variant dark (&:is([data-palette="aquatrak-dark"] *));');
+    expect(css).toContain('@custom-variant dark (&:is([data-palette="aquatrak-dark"] *, [data-palette="lab-dark"] *, [data-palette="tidemark-dark"] *));');
   });
 
   it(":root keeps no colour or shape of its own; the AquaTrak blocks carry them", () => {
@@ -37,7 +42,7 @@ describe("index.css has only AquaTrak (T151)", () => {
     expect(css).toContain(':root,\n[data-style="aquatrak"] {');
   });
 
-  it("the old neumorphism blue and the Nunito font are gone; Inter is the only font stack", () => {
+  it("the old neumorphism blue and the Nunito font are gone; Inter is the default font stack", () => {
     expect(css.toLowerCase()).not.toContain("#5b7cfa");
     expect(css).not.toContain("#3d5be0");
     expect(css).not.toMatch(/nunito/i);
@@ -56,7 +61,7 @@ describe("font package (T151)", () => {
 describe("app source (T151)", () => {
   it("no app source sets or names another style or palette", () => {
     const offenders = app.flatMap(([path, text]) => [
-      ...[...text.matchAll(/data-(?:style|palette)="([\w-]+)"/g)].map((m) => m[1]!).filter((id) => !id.startsWith("aquatrak")),
+      ...[...text.matchAll(/data-(?:style|palette)="([\w-]+)"/g)].map((m) => m[1]!).filter((id) => !/^(aquatrak|lab|tidemark)/.test(id)),
       ...(/#5b7cfa|%235b7cfa/i.test(text) ? ["#5b7cfa"] : []),
       ...(/upgradeAppearanceOnce|ui-style-samples/.test(text) ? ["old look code"] : []),
     ].map((why) => `${path}: ${why}`));

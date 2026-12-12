@@ -1,11 +1,10 @@
 import { describe, it, expect } from "vitest";
-import { STYLE } from "../lib/appearance";
 // @ts-ignore - node builtin; no node types in the DOM tsconfig (same as testdb.ts)
 import { readFileSync } from "node:fs";
 const css: string = readFileSync(new URL("../index.css", import.meta.url), "utf8");
 const shell: string = readFileSync(new URL("../components/Shell.tsx", import.meta.url), "utf8");
 
-const DONE: string[] = [STYLE];
+const DONE: string[] = ["aquatrak", "lab", "tidemark"];
 
 const block = (id: string) => {
   const m = css.match(new RegExp(`\\[data-style="${id}"\\]\\s*\\{([\\s\\S]*?)\\}`));
@@ -47,9 +46,8 @@ describe("UI style hooks (T124)", () => {
 });
 
 describe("UI style blocks (T124-T127)", () => {
-  it("the only style is aquatrak", () => {
-    expect(DONE).toEqual(["aquatrak"]);
-    expect([...css.matchAll(/\[data-style="([\w-]+)"\]/g)].map((m) => m[1])).toEqual(["aquatrak"]);
+  it("the styles are exactly aquatrak, lab and tidemark", () => {
+    expect([...css.matchAll(/\[data-style="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(DONE);
   });
 
   it.each(DONE)("%s defines every shape token", (id) => {
@@ -57,11 +55,11 @@ describe("UI style blocks (T124-T127)", () => {
     for (const t of REQUIRED) expect(decl(body, t), `--${t} in ${id}`).toBeTruthy();
   });
 
-  it.each(DONE)("%s sets no palette colour and no raw colour but black or white", (id) => {
+  it.each(DONE)("%s sets no palette colour and no raw colour but black alpha", (id) => {
     const body = block(id);
     for (const c of COLOURS) expect(decl(body, `neu-${c}`), `--neu-${c} in ${id}`).toBeUndefined();
     for (const hex of body.match(/#[0-9a-fA-F]{3,8}\b/g) ?? []) {
-      expect(hex, `${hex} in ${id}`).toMatch(/^#(0{3,8}|0{6}[0-9a-fA-F]{2}|f{3}|f{6}([0-9a-fA-F]{2})?)$/i);
+      expect(hex, `${hex} in ${id}`).toMatch(/^#0{6}[0-9a-fA-F]{2}$/);
     }
   });
 
@@ -92,7 +90,8 @@ describe("UI style blocks (T124-T127)", () => {
       const accent = v.match(/^color-mix\(in srgb,var\(--neu-accent\) (\d+)%,var\(--neu-(card,var\(--neu-surface\)|surface)\)\)$/);
       const text = v.match(/^color-mix\(in srgb,var\(--neu-text\) (\d+)%,var\(--neu-(card,var\(--neu-surface\)|surface)\)\)$/);
       const glass = v.match(/^color-mix\(in srgb,var\(--neu-card,var\(--neu-surface\)\) (\d+)%,transparent\)$/);
-      expect(accent || text || glass, `--${hook} in ${id}: ${v}`).toBeTruthy();
+      const canvas = v === "var(--neu-canvas)";
+      expect(accent || text || glass || canvas,`--${hook} in ${id}: ${v}`).toBeTruthy();
       if (accent) expect(Number(accent[1]), `--${hook} in ${id}`).toBeLessThanOrEqual(12);
       if (text) expect(Number(text[1]), `--${hook} in ${id}`).toBeLessThanOrEqual(8);
       if (glass) expect(Number(glass[1]), `--${hook} in ${id}`).toBeGreaterThanOrEqual(75);
@@ -100,7 +99,9 @@ describe("UI style blocks (T124-T127)", () => {
   });
 
   it("the utilities read the card and well tints", () => {
-    expect(css).toMatch(/@utility neu-raised \{[^}]*background: var\(--neu-raised-bg, var\(--neu-card, var\(--neu-surface\)\)\)/);
+    expect(css).toMatch(/@utility neu-raised \{[^}]*background: var\(--neu-raised-bg, var\(--neu-card, var\(--neu-surface\)\)\) padding-box, var\(--neu-card-rim, var\(--neu-raised-bg, var\(--neu-card, var\(--neu-surface\)\)\)\) border-box;/);
+    expect(css).toMatch(/@utility neu-btn-primary \{[^}]*background: var\(--neu-btn-primary-bg, var\(--neu-accent-ink\)\);/);
+    expect(css).toMatch(/@utility neu-btn-primary \{[^}]*box-shadow: var\(--neu-btn-primary-shadow, var\(--neu-raised-sm\)\);/);
     expect(css).toMatch(/@utility neu-raised \{[^}]*backdrop-filter: var\(--neu-blur, none\)/);
     expect(css).toMatch(/@utility neu-btn \{[^}]*background: var\(--neu-raised-bg, var\(--neu-card, var\(--neu-surface\)\)\)/);
     for (const u of ["neu-pressed", "neu-inset", "neu-chip"]) {

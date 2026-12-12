@@ -1,5 +1,4 @@
 import { describe, it, expect } from "vitest";
-import { PALETTES as ALL_PALETTES } from "../lib/appearance";
 // @ts-ignore - node builtin; no node types in the DOM tsconfig (same as testdb.ts)
 import { readFileSync } from "node:fs";
 const css: string = readFileSync(new URL("../index.css", import.meta.url), "utf8");
@@ -27,10 +26,11 @@ const tok = (body: string, name: string) => {
 const tokOpt = (body: string, name: string): string | undefined =>
   body.match(new RegExp(`--neu-${name}\\s*:\\s*(#[0-9a-fA-F]{6})`))?.[1];
 
-const PALETTES = ALL_PALETTES.map((p) => p.id);
-it("checks exactly the two AquaTrak palettes", () => expect(PALETTES).toEqual(["aquatrak-light", "aquatrak-dark"]));
+const PALETTES = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"];
+it("checks exactly the six palettes", () =>
+  expect([...css.matchAll(/\[data-palette="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(PALETTES));
 
-describe("AquaTrak palette contrast (T70)", () => {
+describe("palette contrast (T70)", () => {
   it.each(PALETTES)("%s: text on every background >= 4.5:1", (id) => {
     const body = block(`data-palette="${id}"`);
     const backgrounds = [tok(body, "surface"), ...(tokOpt(body, "card") ? [tok(body, "card")] : [])];
@@ -77,7 +77,7 @@ describe("AquaTrak palette contrast (T70)", () => {
     expect(css).toMatch(/&:checked::after\s*\{[^}]*background: var\(--neu-accent-ink\)/);
   });
 
-  it.each(["aquatrak"])('data-style="%s" defines --neu-raised and --neu-radius', (id) => {
+  it.each(["aquatrak", "lab", "tidemark"])('data-style="%s" defines --neu-raised and --neu-radius', (id) => {
     const body = block(`data-style="${id}"`);
     expect(body, `--neu-raised in data-style="${id}"`).toMatch(/--neu-raised\s*:/);
     expect(body, `--neu-radius in data-style="${id}"`).toMatch(/--neu-radius\s*:/);

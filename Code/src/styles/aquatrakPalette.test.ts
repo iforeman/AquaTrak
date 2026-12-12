@@ -26,7 +26,8 @@ const tok = (body: string, name: string) => {
   return m[1]!;
 };
 
-const IDS = ["aquatrak-light", "aquatrak-dark"] as const;
+const IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"] as const;
+const STYLE_IDS = ["aquatrak", "lab", "tidemark"] as const;
 
 describe("AquaTrak palettes (T144)", () => {
   it.each(IDS)("%s sets every colour token, a card and the sidebar", (id) => {
@@ -37,9 +38,9 @@ describe("AquaTrak palettes (T144)", () => {
     }
   });
 
-  it("light is light and dark is dark", () => {
-    expect(lum(tok(block('data-palette="aquatrak-light"'), "surface"))).toBeGreaterThan(0.8);
-    expect(lum(tok(block('data-palette="aquatrak-dark"'), "surface"))).toBeLessThan(0.02);
+  it.each(STYLE_IDS)("%s: light is light and dark is dark", (style) => {
+    expect(lum(tok(block(`data-palette="${style}-light"`), "surface"))).toBeGreaterThan(0.8);
+    expect(lum(tok(block(`data-palette="${style}-dark"`), "surface"))).toBeLessThan(0.02);
   });
 
   it.each(IDS)("%s: text reads on the page, on cards and on the most tinted card", (id) => {
@@ -71,11 +72,14 @@ describe("sidebar tokens and the aquatrak style (T144, T151)", () => {
     expect(css).toMatch(/\[data-app-nav\]\s*\{\s*background: var\(--neu-nav-bg\); color: var\(--neu-on-nav\); \}/);
   });
 
-  it("the aquatrak style is shape only: hairline cards, 12px radius, no palette colour", () => {
-    const body = block('data-style="aquatrak"');
-    expect(body).toMatch(/--neu-radius:12px;/);
+  it("the aquatrak style keeps its 12px radius", () => {
+    expect(block('data-style="aquatrak"')).toMatch(/--neu-radius:12px;/);
+  });
+
+  it.each(STYLE_IDS)("the %s style is shape only: hairline cards, no palette colour", (id) => {
+    const body = block(`data-style="${id}"`);
     expect(body).toMatch(/--neu-border:1px solid/);
-    expect(body).not.toMatch(/--neu-(surface|card|accent|text|ok|warn|bad|nav)[\w-]*\s*:/);
+    expect(body).not.toMatch(/--neu-(surface|card(?!-pad)|accent|text|ok|warn|bad|nav)[\w-]*\s*:/);
     for (const hex of body.match(/#[0-9a-fA-F]{3,8}\b/g) ?? []) expect(hex).toMatch(/^#0{6}[0-9a-fA-F]{2}$/);
   });
 

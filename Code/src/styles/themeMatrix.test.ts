@@ -23,9 +23,11 @@ const combos: [Mode, boolean, string][] = [
 describe("every mode x OS scheme (T151)", () => {
   afterEach(() => vi.unstubAllGlobals());
 
-  it("index.css has the AquaTrak style and both palettes", () => {
-    for (const sel of ['[data-style="aquatrak"] {', '[data-palette="aquatrak-light"] {', '[data-palette="aquatrak-dark"] {']) {
-      expect(css).toContain(sel);
+  it("index.css has the three styles and six palettes", () => {
+    for (const id of ["aquatrak", "lab", "tidemark"]) {
+      for (const sel of [`[data-style="${id}"] {`, `[data-palette="${id}-light"] {`, `[data-palette="${id}-dark"] {`]) {
+        expect(css).toContain(sel);
+      }
     }
   });
 
