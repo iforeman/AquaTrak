@@ -9,6 +9,18 @@ const SIZES = [[744, 1133], [1024, 768], [1280, 800], [1440, 900], [1920, 1080]]
 const TANK = "seed-amazon-240"; // the sample tank with the most data
 const CHROME = process.env.CHROME ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const app = new URL("..", import.meta.url).pathname;
+const style = process.env.STYLE || "aquatrak";
+const mode = process.env.MODE === "dark" ? "dark" : "light";
+if (!["aquatrak", "lab", "tidemark"].includes(style)) {
+  console.error(`STYLE must be aquatrak, lab or tidemark, not ${style}`);
+  process.exit(1);
+}
+const accent = "periwinkle";
+const LOOK = `try {
+  localStorage.setItem("appearance", ${JSON.stringify(JSON.stringify({ style, mode, accent }))});
+  localStorage.setItem("appearance-boot", ${JSON.stringify(JSON.stringify({ style, palette: `${style}-${mode}`, scheme: mode, accent }))});
+} catch {}`;
+console.log(`style ${style}, mode ${mode}`);
 
 const source = readFileSync(join(app, "src/App.tsx"), "utf8");
 const fill = { ":id": TANK, ":kind": "tank", ":slug": null, ":chapter": "aquadex" };
@@ -158,6 +170,8 @@ try {
 
   const size = (width, height) => page("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
 
+  await page("Page.enable");
+  await page("Page.addScriptToEvaluateOnNewDocument", { source: LOOK });
   await size(...SIZES[0]);
   await open("/aquadex");
   fill[":slug"] = (await run(`document.querySelector('main a[href^="/aquadex/"]')?.getAttribute("href").split("/").pop()`)) ?? "none";

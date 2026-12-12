@@ -129,6 +129,20 @@ describe("applyAppearance and the boot script", () => {
     expect(read(after)).toEqual(restored);
   });
 
+  it("main.tsx imports the five font packages before rendering", () => {
+    const render = mainSrc.indexOf("ReactDOM.createRoot");
+    for (const font of [
+      "@fontsource-variable/inter", "@fontsource-variable/outfit",
+      "@fontsource/geist-mono/400.css", "@fontsource/geist-mono/500.css",
+      "@fontsource/barlow-condensed/600.css", "@fontsource/barlow-condensed/700.css",
+      "@fontsource-variable/jetbrains-mono",
+    ]) {
+      const at = mainSrc.indexOf(`import "${font}";`);
+      expect(at, font).toBeGreaterThan(-1);
+      expect(at, font).toBeLessThan(render);
+    }
+  });
+
   it("main.tsx applies the saved mode before rendering, with no one-time move left", () => {
     expect(mainSrc).not.toContain("upgradeAppearanceOnce");
     expect(mainSrc).toMatch(/import \{ applyAppearance, loadAppearance \} from "\.\/lib\/appearance";/);
