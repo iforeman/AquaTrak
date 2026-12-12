@@ -120,7 +120,7 @@ function mkPlans(rnd: () => number, n: number, fl: any[]) {
     };
     const count = 1 + Math.floor(rnd() * 6); // 1–6 distinct species
     const chosen = new Set<number>();
-    while (chosen.size < count) chosen.add(Math.floor(rnd() * fl.length));
+    while (chosen.size < Math.min(count, fl.length)) chosen.add(Math.floor(rnd() * fl.length));
     const fish = Array.from(chosen).map((idx) => {
       const f = fl[idx];
       return { species: f.species ?? f.sci, qty: 1 + Math.floor(rnd() * 8), fish: f, isJuvenile: false as const };

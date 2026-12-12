@@ -7,7 +7,7 @@ import { applyCorrections } from "./vendor-corrections.mjs";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const AQ_SRC =
   process.env.AQ_SRC ||
-  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/appaquatic-aquatrak/source/app-aquatic.com";
+  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/superceeded/appaquatic-aquatrak/source/app-aquatic.com";
 const OUT = path.resolve(HERE, "../src/data/vendor");
 
 const norm = (s) =>

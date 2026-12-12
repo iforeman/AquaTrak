@@ -8,7 +8,7 @@ import path from "node:path";
 export const AQ_SRC =
   // @ts-ignore - process is provided by node in the test runner
   process.env.AQ_SRC ||
-  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/appaquatic-aquatrak/source/app-aquatic.com";
+  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/superceeded/appaquatic-aquatrak/source/app-aquatic.com";
 
 function rankNonAscii(name: string): number {
   return /[^\x00-\x7F]/.test(name) ? 1 : 0;

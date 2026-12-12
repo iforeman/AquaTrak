@@ -17,7 +17,7 @@ import { readFileSync } from "node:fs";
 
 const AQ_SRC: string =
   (globalThis as any).process?.env?.AQUATIC_SOURCE ??
-  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/appaquatic-aquatrak/source/app-aquatic.com";
+  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/superceeded/appaquatic-aquatrak/source/app-aquatic.com";
 
 const plantsEl = { value: "none" as string };
 let ENG: any = null;

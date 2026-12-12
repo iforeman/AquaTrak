@@ -18,7 +18,7 @@ import slugMap from "../data/vendor/slugMap.json"
 
 const AQ_SRC: string =
   (globalThis as any).process?.env?.AQUATIC_SOURCE ??
-  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/appaquatic-aquatrak/source/app-aquatic.com"
+  "/Volumes/Ians_Data-Fast_Disk/Users/Ian_Ext/Local-Project/superceeded/appaquatic-aquatrak/source/app-aquatic.com"
 
 const sets = setupCatalog() as Setup[]
 const fbn: Fbn = buildFbn(fishJson as unknown as FishSpecies[])
