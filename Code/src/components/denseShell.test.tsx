@@ -28,6 +28,12 @@ describe("dense shell (37-dense-01)", () => {
     for (const p of ["/aquadex", "/aquadex/x"]) expect(showsTankRail(p), p).toBe(false);
   });
 
+  it("hooks present on a tank page", () => {
+    const html = shell("/tank/t1");
+    for (const hook of ["data-app-brand", "data-app-rail", "data-nav-label", "data-tank-tabs"]) expect(html, hook).toContain(hook);
+    expect(html).toMatch(/<a [^>]*title="Finances"/);
+  });
+
   it("no rule caps a page's width", () => {
     expect(css).toMatch(/\[data-app-main\] > \* \{[^}]*max-width: none/);
     expect(css).not.toContain("max-width: 96rem");

@@ -61,6 +61,14 @@ describe("AquaTrak shell (T146)", () => {
     expect(html).toContain('role="status"');
   });
 
+  it("hooks present for the look layouts", () => {
+    const html = render("/");
+    expect(html).toContain("data-app-brand");
+    expect(html).toContain("data-app-rail");
+    expect(html.match(/<span data-nav-label="true">/g)).toHaveLength(8);
+    expect(html).toMatch(/<a [^>]*title="Finances"/);
+  });
+
   it("only theme tokens: no raw colours or fixed shadows", () => {
     for (const src of [shellSrc, moduleBarSrc]) {
       expect(src).not.toMatch(/#[0-9a-fA-F]{3,8}\b|rgba?\(|\b(bg|text|border)-(white|black|slate|gray|red|green|blue)\b|shadow-(sm|md|lg)/);

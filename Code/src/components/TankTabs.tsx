@@ -94,7 +94,7 @@ export default function TankTabs({ pathname }: { pathname: string }) {
   const current = groups.find((g) => g.pages.some((p) => p.path === pathname));
 
   return (
-    <>
+    <div data-tank-tabs>
       <nav
         aria-label="Tank sections"
         className="mb-1 flex max-w-full gap-2 overflow-x-auto p-1"
@@ -129,6 +129,6 @@ export default function TankTabs({ pathname }: { pathname: string }) {
           ))}
         </nav>
       )}
-    </>
+    </div>
   );
 }

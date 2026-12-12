@@ -70,12 +70,13 @@ const ModuleBar = ({ pathname }: { pathname: string }) => {
         <Link
           key={to}
           to={to}
+          title={label}
           ref={active === to ? activeRef : undefined}
           aria-current={active === to ? 'page' : undefined}
           className="flex min-h-11 shrink-0 items-center gap-2.5 rounded-[var(--neu-radius-sm)] px-3 text-sm font-medium text-[var(--neu-on-nav)] transition-colors hover:bg-[color-mix(in_srgb,var(--neu-on-nav)_10%,transparent)] aria-[current=page]:bg-[var(--neu-nav-active)] aria-[current=page]:font-semibold aria-[current=page]:text-[var(--neu-on-nav-active)]"
         >
           <Icon size={18} aria-hidden className="shrink-0" />
-          {label}
+          <span data-nav-label>{label}</span>
         </Link>
       ))}
     </nav>
