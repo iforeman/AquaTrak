@@ -72,7 +72,7 @@ describe("tidemark layout (41-themes)", () => {
   it("main and the tank rail are plates", () => {
     const main = body(tide("[data-app-main]"));
     expect(main).toContain("border-radius: 32px");
-    expect(main).toContain("padding: 28px");
+    expect(main).toContain("padding: 20px");
     expect(main).toContain("linear-gradient(var(--neu-canvas),var(--neu-surface))");
     expect(main).toContain("box-shadow: var(--neu-stage-shadow)");
     expect(body(tide("[data-app-rail] aside"))).toContain("border-radius: 32px");
