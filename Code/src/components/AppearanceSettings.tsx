@@ -22,7 +22,7 @@ export function AppearanceSettings({
       <div className="space-y-4">
         <div className="space-y-2">
           <SectionTitle>Look</SectionTitle>
-          <div role="radiogroup" aria-label="Look" className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+          <div role="radiogroup" aria-label="Look" className="grid gap-2 grid-cols-[repeat(auto-fill,minmax(150px,1fr))]">
             {STYLES.map(({ id, name, blurb }) => (
               <button
                 key={id}
@@ -32,7 +32,7 @@ export function AppearanceSettings({
                 className={`neu-raised flex min-w-0 cursor-pointer flex-col gap-2 p-3 text-left${value.style === id ? " ring-2 ring-[var(--neu-accent-ink)]" : ""}`}
                 onClick={() => onChange({ ...value, style: id })}
               >
-                <span className="font-semibold">{name}</span>
+                <span className="break-words font-semibold">{name}</span>
                 <span className="text-sm text-[var(--neu-text-muted)]">{blurb}</span>
                 <span aria-hidden className="mt-auto grid grid-cols-4 gap-1">
                   {[...SWATCHES[id].light, ...SWATCHES[id].dark].map((hex, i) => (

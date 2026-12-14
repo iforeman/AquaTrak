@@ -27,6 +27,7 @@ import { formatVolume } from "../lib/units";
 import TankView from "../components/TankView";
 import { StockingCard, TempWeekCard, WaterParamsCard } from "../components/OverviewSide";
 import { Callout, TankStage, zoneStock } from "../components/TankStage";
+import { OtherTanks } from "../components/OtherTanks";
 import { NeuDial } from "../components/NeuDial";
 import WaterTrends, { PeriodAverages } from "../components/WaterTrends";
 import type { ReadingRange } from "../lib/readingRange";
@@ -269,6 +270,11 @@ export const TankDashboard = () => {
               ))
             }
           />
+          {(tanks?.length ?? 0) > 1 && (
+            <div className="mt-4 border-t border-[var(--neu-line)] pt-4">
+              <OtherTanks tanks={tanks ?? []} currentId={tankId} />
+            </div>
+          )}
         </CardContent>
       </Card>
         <div className="grid gap-3">

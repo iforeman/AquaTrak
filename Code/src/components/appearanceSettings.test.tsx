@@ -48,8 +48,8 @@ describe("AppearanceSettings", () => {
     expect(html.indexOf("AquaTrak Drafting")).toBeLessThan(html.indexOf("AquaTrak Slate"));
   });
 
-  it("wraps the look cards in one, two or four columns", () => {
-    expect(render(base)).toMatch(/aria-label="Look" class="[^"]*\bgrid-cols-1\b[^"]*\bsm:grid-cols-2\b[^"]*\bxl:grid-cols-4\b/);
+  it("wraps the look cards to as many columns as fit", () => {
+    expect(render(base)).toContain('aria-label="Look" class="grid gap-2 grid-cols-[repeat(auto-fill,minmax(150px,1fr))]"');
   });
 
   it("checks exactly one look, following the value", () => {
