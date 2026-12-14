@@ -6,7 +6,6 @@ export type TankPhotoMeta = {
   event_type: string;
   title: string;
   occurred_at: string;
-  ext: string;
   note?: string;
 };
 

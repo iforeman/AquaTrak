@@ -67,11 +67,6 @@ export function hasStockEffect(kind: string): boolean {
   return kind === 'fish_birth' || kind === 'invert_birth' || kind === 'plant_multiplied';
 }
 
-function extFromName(name: string): string {
-  const m = /\.([a-z0-9]+)$/i.exec(name);
-  return m?.[1] ? m[1].toLowerCase() : 'jpg';
-}
-
 export default function AddLogEntry({ tankId, onSaved }: AddLogEntryProps) {
   const [open, setOpen] = useState(false);
   const [kind, setKind] = useState(LOG_GROUPS[0]?.kinds[0]?.kind ?? '');
@@ -191,7 +186,6 @@ export default function AddLogEntry({ tankId, onSaved }: AddLogEntryProps) {
           event_type: kind,
           title,
           occurred_at: date,
-          ext: extFromName(file.name),
           note: noteT || undefined,
         };
         await logbookRepo.addPhotoEntryWithEffect(meta, file, kind, stockName, qtyNum);

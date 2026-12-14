@@ -92,7 +92,6 @@ struct PhotoEventMeta {
     #[serde(default)]
     note: Option<String>,
     occurred_at: String,
-    ext: String,
 }
 
 fn percent_decode(s: &str) -> Result<String, String> {
