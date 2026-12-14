@@ -19,7 +19,7 @@ const schemes: [Mode, boolean, "light" | "dark"][] = [
   ["dark", false, "dark"], ["dark", true, "dark"],
   ["system", false, "light"], ["system", true, "dark"],
 ];
-const combos = (["aquatrak", "lab", "tidemark"] as const).flatMap((style) =>
+const combos = (["drafting", "aquatrak", "lab", "tidemark"] as const).flatMap((style) =>
   schemes.map(([mode, prefersDark, scheme]) => [style, mode, prefersDark, scheme] as const));
 
 describe("every style x mode x OS scheme (41-themes)", () => {

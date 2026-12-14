@@ -17,18 +17,18 @@ class FakeStorage {
 const fakeRoot = () => ({ dataset: {}, style: {} }) as unknown as HTMLElement;
 const look = (over: Partial<Appearance> = {}): Appearance => ({ ...DEFAULT_APPEARANCE, ...over });
 
-describe("three looks (41-themes)", () => {
+describe("four looks (42-drafting)", () => {
   it("style names, accent labels and the default", () => {
     expect(STYLES.map((s) => [s.id, s.name])).toEqual([
-      ["aquatrak", "AquaTrak Slate"], ["lab", "AquaTrak Lab"], ["tidemark", "Tidemark"],
+      ["drafting", "AquaTrak Drafting"], ["aquatrak", "AquaTrak Slate"], ["lab", "AquaTrak Lab"], ["tidemark", "Tidemark"],
     ]);
     expect(ACCENTS.map((a) => a.label)).toEqual(["Periwinkle", "Mint", "Lime", "Amber"]);
-    expect(DEFAULT_APPEARANCE).toEqual({ style: "aquatrak", mode: "system", accent: "periwinkle" });
+    expect(DEFAULT_APPEARANCE).toEqual({ style: "drafting", mode: "system", accent: "periwinkle" });
   });
 
-  it("six palettes, one per style and mode", () => {
+  it("eight palettes, one per style and mode", () => {
     expect(PALETTES.map((p) => [p.id, p.style, p.mode])).toEqual(
-      ["aquatrak", "lab", "tidemark"].flatMap((s) => [[`${s}-light`, s, "light"], [`${s}-dark`, s, "dark"]]),
+      ["aquatrak", "lab", "tidemark", "drafting"].flatMap((s) => [[`${s}-light`, s, "light"], [`${s}-dark`, s, "dark"]]),
     );
   });
 
@@ -36,7 +36,7 @@ describe("three looks (41-themes)", () => {
     for (const name of ["STYLE", "UPGRADE_KEY", "upgradeAppearanceOnce"]) expect(appearance, name).not.toHaveProperty(name);
   });
 
-  it.each(["aquatrak", "lab", "tidemark"] as const)("%s resolves every mode and OS scheme", (style) => {
+  it.each(["drafting", "aquatrak", "lab", "tidemark"] as const)("%s resolves every mode and OS scheme", (style) => {
     const got = (["light", "dark", "system"] as const).flatMap((mode) =>
       [false, true].map((prefersDark) => resolvePalette(look({ style, mode }), prefersDark)));
     expect(got).toEqual(["light", "light", "dark", "dark", "light", "dark"].map((s) => `${style}-${s}`));
@@ -58,9 +58,9 @@ describe("loadAppearance / saveAppearance", () => {
   });
 
   it.each([
-    [{ style: "hologram", mode: "dark", accent: "mint" }, look({ mode: "dark", accent: "mint" })],
-    [{ style: "lab", mode: "hologram", accent: "mint" }, look({ style: "lab", accent: "mint" })],
-    [{ style: "tidemark", mode: "light", accent: "hologram" }, look({ style: "tidemark", mode: "light" })],
+    [{ style: "hologram", mode: "dark", accent: "mint", v: 2 }, look({ mode: "dark", accent: "mint" })],
+    [{ style: "lab", mode: "hologram", accent: "mint", v: 2 }, look({ style: "lab", accent: "mint" })],
+    [{ style: "tidemark", mode: "light", accent: "hologram", v: 2 }, look({ style: "tidemark", mode: "light" })],
   ])("an unknown value in %j falls back on its own", (saved, loaded) => {
     store.setItem("appearance", JSON.stringify(saved));
     expect(loadAppearance()).toEqual(loaded);
@@ -71,22 +71,34 @@ describe("loadAppearance / saveAppearance", () => {
     [{ style: "glass", mode: "light", light: "reef-light", dark: "kelp" }, "light"],
     [{ style: "neu", mode: "system", neu: { light: "clear", dark: "kelp" } }, "system"],
     [{ mode: "dark" }, "dark"],
-  ])("an old save %j becomes AquaTrak Slate and keeps its mode", (old, mode) => {
+    [{ style: "lab", mode: "light", accent: "periwinkle" }, "light"],
+    [{ style: "tidemark", mode: "dark", accent: "periwinkle" }, "dark"],
+  ])("a save without v:2 %j becomes Drafting and keeps its mode", (old, mode) => {
     store.setItem("appearance", JSON.stringify(old));
-    expect(loadAppearance()).toEqual({ style: "aquatrak", mode, accent: "periwinkle" });
+    expect(loadAppearance()).toEqual({ style: "drafting", mode, accent: "periwinkle" });
   });
 
-  it("saves style, mode and accent and round-trips them", () => {
-    saveAppearance({ style: "tidemark", mode: "dark", accent: "lime" });
-    expect(store.getItem("appearance")).toBe('{"style":"tidemark","mode":"dark","accent":"lime"}');
-    expect(loadAppearance()).toEqual({ style: "tidemark", mode: "dark", accent: "lime" });
+  it("a save without v:2 keeps its accent", () => {
+    store.setItem("appearance", JSON.stringify({ style: "tidemark", mode: "light", accent: "amber" }));
+    expect(loadAppearance()).toEqual({ style: "drafting", mode: "light", accent: "amber" });
+  });
+
+  it("a v:2 save keeps its style", () => {
+    store.setItem("appearance", JSON.stringify({ style: "lab", mode: "dark", accent: "mint", v: 2 }));
+    expect(loadAppearance()).toEqual({ style: "lab", mode: "dark", accent: "mint" });
+  });
+
+  it.each(["drafting", "aquatrak", "lab", "tidemark"] as const)("saves %s with v:2 and round-trips it", (style) => {
+    saveAppearance({ style, mode: "dark", accent: "lime" });
+    expect(store.getItem("appearance")).toBe(`{"style":"${style}","mode":"dark","accent":"lime","v":2}`);
+    expect(loadAppearance()).toEqual({ style, mode: "dark", accent: "lime" });
   });
 
   it("storage that throws is not fatal", () => {
     vi.stubGlobal("localStorage", { getItem: () => { throw new Error("no"); }, setItem: () => { throw new Error("no"); } });
     expect(loadAppearance()).toEqual(DEFAULT_APPEARANCE);
     expect(() => saveAppearance(look({ mode: "dark" }))).not.toThrow();
-    expect(applyAppearance(look({ mode: "dark" }), fakeRoot(), false)).toBe("aquatrak-dark");
+    expect(applyAppearance(look({ mode: "dark" }), fakeRoot(), false)).toBe("drafting-dark");
   });
 });
 
@@ -122,6 +134,8 @@ describe("applyAppearance and the boot script", () => {
   it.each([
     [look({ style: "tidemark", accent: "mint" }), ["tidemark", "tidemark-dark", "dark", "mint"]],
     [look({ style: "lab", accent: "mint" }), ["lab", "lab-dark", "dark", undefined]],
+    [look({ style: "aquatrak", accent: "mint" }), ["aquatrak", "aquatrak-dark", "dark", undefined]],
+    [look({ accent: "mint" }), ["drafting", "drafting-dark", "dark", undefined]],
   ])("index.html restores what applyAppearance saved for %j", (a, restored) => {
     applyAppearance(a, fakeRoot(), true);
     const after = fakeRoot();

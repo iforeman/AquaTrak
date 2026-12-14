@@ -34,16 +34,22 @@ const checked = (value: Appearance, group: string) => {
 };
 
 describe("AppearanceSettings", () => {
-  it("shows three looks with names, blurbs and eight swatches each", () => {
+  it("shows four looks with names, blurbs and eight swatches each", () => {
     const html = render(base);
     expect(html).toContain("Appearance");
     expect(html).toContain("Pick a look, then light, dark or follow the system.");
-    expect(html.match(/role="radio"/g)).toHaveLength(3);
-    expect(html.match(/--sw:#/g)).toHaveLength(24);
+    expect(html.match(/role="radio"/g)).toHaveLength(4);
+    expect(html.match(/--sw:#/g)).toHaveLength(32);
     for (const { name, blurb } of STYLES) {
       expect(html).toContain(name);
       expect(html).toContain(blurb);
     }
+    expect(STYLES[0]!.id).toBe("drafting");
+    expect(html.indexOf("AquaTrak Drafting")).toBeLessThan(html.indexOf("AquaTrak Slate"));
+  });
+
+  it("wraps the look cards in one, two or four columns", () => {
+    expect(render(base)).toMatch(/aria-label="Look" class="[^"]*\bgrid-cols-1\b[^"]*\bsm:grid-cols-2\b[^"]*\bxl:grid-cols-4\b/);
   });
 
   it("checks exactly one look, following the value", () => {
@@ -57,6 +63,7 @@ describe("AppearanceSettings", () => {
   it("offers accents only for Tidemark", () => {
     expect(groups(base).map((g) => g.props["aria-label"])).toEqual(["Look"]);
     expect(groups({ ...base, style: "lab" }).map((g) => g.props["aria-label"])).toEqual(["Look"]);
+    expect(groups({ ...base, style: "drafting" }).map((g) => g.props["aria-label"])).toEqual(["Look"]);
     expect(groups(tidemark).map((g) => g.props["aria-label"])).toEqual(["Look", "Accent"]);
     for (const { label } of ACCENTS) expect(render(tidemark)).toContain(`aria-label="${label}"`);
   });

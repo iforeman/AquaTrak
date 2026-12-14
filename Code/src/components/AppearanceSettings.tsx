@@ -22,7 +22,7 @@ export function AppearanceSettings({
       <div className="space-y-4">
         <div className="space-y-2">
           <SectionTitle>Look</SectionTitle>
-          <div role="radiogroup" aria-label="Look" className="grid grid-cols-[repeat(auto-fit,minmax(12rem,1fr))] gap-3">
+          <div role="radiogroup" aria-label="Look" className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
             {STYLES.map(({ id, name, blurb }) => (
               <button
                 key={id}

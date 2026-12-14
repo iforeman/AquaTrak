@@ -1,4 +1,4 @@
-export type StyleId = "aquatrak" | "lab" | "tidemark";
+export type StyleId = "drafting" | "aquatrak" | "lab" | "tidemark";
 export type Accent = "periwinkle" | "mint" | "lime" | "amber";
 export type Mode = "light" | "dark" | "system";
 export type Appearance = { style: StyleId; mode: Mode; accent: Accent };
@@ -6,6 +6,7 @@ export type Appearance = { style: StyleId; mode: Mode; accent: Accent };
 export type Palette = { id: string; name: string; style: StyleId; mode: "light" | "dark" };
 
 export const STYLES: { id: StyleId; name: string; blurb: string }[] = [
+  { id: "drafting", name: "AquaTrak Drafting", blurb: "Drafting grid, ink outlines, top bar" },
   { id: "aquatrak", name: "AquaTrak Slate", blurb: "Clean slate, sidebar" },
   { id: "lab", name: "AquaTrak Lab", blurb: "Graph paper, ink outlines, top bar" },
   { id: "tidemark", name: "Tidemark", blurb: "Grey plates, graphite rail" },
@@ -25,9 +26,15 @@ export const PALETTES: Palette[] = [
   { id: "lab-dark", name: "AquaTrak Lab dark", style: "lab", mode: "dark" },
   { id: "tidemark-light", name: "Tidemark light", style: "tidemark", mode: "light" },
   { id: "tidemark-dark", name: "Tidemark dark", style: "tidemark", mode: "dark" },
+  { id: "drafting-light", name: "AquaTrak Drafting light", style: "drafting", mode: "light" },
+  { id: "drafting-dark", name: "AquaTrak Drafting dark", style: "drafting", mode: "dark" },
 ];
 
 export const SWATCHES: Record<StyleId, { light: string[]; dark: string[] }> = {
+  drafting: {
+    light: ["#eceae4", "#fffdf9", "#1f6b63", "#1b1d1c"],
+    dark: ["#121615", "#202726", "#4fb3a6", "#e9ece8"],
+  },
   aquatrak: {
     light: ["#eef1f5", "#ffffff", "#17876f", "#17212e"],
     dark: ["#111923", "#1a2532", "#3cbf9c", "#e5ecf4"],
@@ -49,7 +56,7 @@ export const ACCENT_SWATCH: Record<Accent, string> = {
   amber: "#ffc46b",
 };
 
-export const DEFAULT_APPEARANCE: Appearance = { style: "aquatrak", mode: "system", accent: "periwinkle" };
+export const DEFAULT_APPEARANCE: Appearance = { style: "drafting", mode: "system", accent: "periwinkle" };
 
 function isStyle(v: unknown): v is StyleId {
   return STYLES.some((s) => s.id === v);
@@ -67,9 +74,9 @@ export function loadAppearance(): Appearance {
   try {
     const raw = localStorage.getItem("appearance");
     const d: unknown = raw == null ? null : JSON.parse(raw);
-    const { style, mode, accent } = (d && typeof d === "object" ? d : {}) as Record<string, unknown>;
+    const { style, mode, accent, v } = (d && typeof d === "object" ? d : {}) as Record<string, unknown>;
     return {
-      style: isStyle(style) ? style : DEFAULT_APPEARANCE.style,
+      style: v === 2 && isStyle(style) ? style : DEFAULT_APPEARANCE.style,
       mode: isMode(mode) ? mode : DEFAULT_APPEARANCE.mode,
       accent: isAccent(accent) ? accent : DEFAULT_APPEARANCE.accent,
     };
@@ -80,7 +87,7 @@ export function loadAppearance(): Appearance {
 
 export function saveAppearance({ style, mode, accent }: Appearance): void {
   try {
-    localStorage.setItem("appearance", JSON.stringify({ style, mode, accent }));
+    localStorage.setItem("appearance", JSON.stringify({ style, mode, accent, v: 2 }));
   } catch {
   }
 }

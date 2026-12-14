@@ -9,15 +9,15 @@ const SIZES = [[744, 1133], [1024, 768], [1280, 800], [1440, 900], [1920, 1080]]
 const TANK = "seed-amazon-240"; // the sample tank with the most data
 const CHROME = process.env.CHROME ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const app = new URL("..", import.meta.url).pathname;
-const style = process.env.STYLE || "aquatrak";
+const style = process.env.STYLE || "drafting";
 const mode = process.env.MODE === "dark" ? "dark" : "light";
-if (!["aquatrak", "lab", "tidemark"].includes(style)) {
-  console.error(`STYLE must be aquatrak, lab or tidemark, not ${style}`);
+if (!["drafting", "aquatrak", "lab", "tidemark"].includes(style)) {
+  console.error(`STYLE must be drafting, aquatrak, lab or tidemark, not ${style}`);
   process.exit(1);
 }
 const accent = "periwinkle";
 const LOOK = `try {
-  localStorage.setItem("appearance", ${JSON.stringify(JSON.stringify({ style, mode, accent }))});
+  localStorage.setItem("appearance", ${JSON.stringify(JSON.stringify({ style, mode, accent, v: 2 }))});
   localStorage.setItem("appearance-boot", ${JSON.stringify(JSON.stringify({ style, palette: `${style}-${mode}`, scheme: mode, accent }))});
 } catch {}`;
 console.log(`style ${style}, mode ${mode}`);
