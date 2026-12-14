@@ -19,7 +19,8 @@ const token = (id: string, name: string) => {
   return m[1]!;
 };
 
-describe.each(["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"])(
+describe.each(["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark",
+  "drafting-light", "drafting-dark"])(
   "%s palette contrast (rule 3)", (id) => {
     it.each(["neu-text", "neu-text-muted", "neu-accent-ink", "neu-ok", "neu-warn", "neu-bad"])(
       "%s text on surface >= 4.5:1", (t) =>

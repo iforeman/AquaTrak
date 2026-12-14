@@ -25,8 +25,8 @@ const combos = (["aquatrak", "lab", "tidemark"] as const).flatMap((style) =>
 describe("every style x mode x OS scheme (41-themes)", () => {
   afterEach(() => vi.unstubAllGlobals());
 
-  it("index.css has the three styles and six palettes", () => {
-    for (const id of ["aquatrak", "lab", "tidemark"]) {
+  it("index.css has the four styles and eight palettes", () => {
+    for (const id of ["aquatrak", "lab", "tidemark", "drafting"]) {
       for (const sel of [`[data-style="${id}"] {`, `[data-palette="${id}-light"] {`, `[data-palette="${id}-dark"] {`]) {
         expect(css).toContain(sel);
       }

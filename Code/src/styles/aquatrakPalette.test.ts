@@ -26,8 +26,9 @@ const tok = (body: string, name: string) => {
   return m[1]!;
 };
 
-const IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"] as const;
-const STYLE_IDS = ["aquatrak", "lab", "tidemark"] as const;
+const IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark",
+  "drafting-light", "drafting-dark"] as const;
+const STYLE_IDS = ["aquatrak", "lab", "tidemark", "drafting"] as const;
 
 describe("AquaTrak palettes (T144)", () => {
   it.each(IDS)("%s sets every colour token, a card and the sidebar", (id) => {
@@ -76,9 +77,9 @@ describe("sidebar tokens and the aquatrak style (T144, T151)", () => {
     expect(block('data-style="aquatrak"')).toMatch(/--neu-radius:12px;/);
   });
 
-  it.each(STYLE_IDS)("the %s style is shape only: hairline cards, no palette colour", (id) => {
+  it.each(STYLE_IDS)("the %s style is shape only: a thin card border, no palette colour", (id) => {
     const body = block(`data-style="${id}"`);
-    expect(body).toMatch(/--neu-border:1px solid/);
+    expect(body).toMatch(id === "drafting" ? /--neu-border:1\.5px solid var\(--neu-edge\);/ : /--neu-border:1px solid/);
     expect(body).not.toMatch(/--neu-(surface|card(?!-pad)|accent|text|ok|warn|bad|nav)[\w-]*\s*:/);
     for (const hex of body.match(/#[0-9a-fA-F]{3,8}\b/g) ?? []) expect(hex).toMatch(/^#0{6}[0-9a-fA-F]{2}$/);
   });

@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 const css: string = readFileSync(new URL("../index.css", import.meta.url), "utf8");
 const shell: string = readFileSync(new URL("../components/Shell.tsx", import.meta.url), "utf8");
 
-const DONE: string[] = ["aquatrak", "lab", "tidemark"];
+const DONE: string[] = ["aquatrak", "lab", "tidemark", "drafting"];
 
 const block = (id: string) => {
   const m = css.match(new RegExp(`\\[data-style="${id}"\\]\\s*\\{([\\s\\S]*?)\\}`));
@@ -46,7 +46,7 @@ describe("UI style hooks (T124)", () => {
 });
 
 describe("UI style blocks (T124-T127)", () => {
-  it("the styles are exactly aquatrak, lab and tidemark", () => {
+  it("the styles are exactly aquatrak, lab, tidemark and drafting", () => {
     expect([...css.matchAll(/\[data-style="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(DONE);
   });
 

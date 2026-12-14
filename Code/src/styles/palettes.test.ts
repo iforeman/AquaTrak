@@ -26,8 +26,9 @@ const tok = (body: string, name: string) => {
 const tokOpt = (body: string, name: string): string | undefined =>
   body.match(new RegExp(`--neu-${name}\\s*:\\s*(#[0-9a-fA-F]{6})`))?.[1];
 
-const PALETTES = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"];
-it("checks exactly the six palettes", () =>
+const PALETTES = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark",
+  "drafting-light", "drafting-dark"];
+it("checks exactly the eight palettes", () =>
   expect([...css.matchAll(/\[data-palette="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(PALETTES));
 
 describe("palette contrast (T70)", () => {
@@ -77,7 +78,7 @@ describe("palette contrast (T70)", () => {
     expect(css).toMatch(/&:checked::after\s*\{[^}]*background: var\(--neu-accent-ink\)/);
   });
 
-  it.each(["aquatrak", "lab", "tidemark"])('data-style="%s" defines --neu-raised and --neu-radius', (id) => {
+  it.each(["aquatrak", "lab", "tidemark", "drafting"])('data-style="%s" defines --neu-raised and --neu-radius', (id) => {
     const body = block(`data-style="${id}"`);
     expect(body, `--neu-raised in data-style="${id}"`).toMatch(/--neu-raised\s*:/);
     expect(body, `--neu-radius in data-style="${id}"`).toMatch(/--neu-radius\s*:/);

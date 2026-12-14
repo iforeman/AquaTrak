@@ -5,8 +5,9 @@ const read = (p: string) => readFileSync(new URL(p, import.meta.url), "utf8");
 const css: string = read("../index.css");
 const pkg = JSON.parse(read("../../package.json"));
 
-const STYLE_IDS = ["aquatrak", "lab", "tidemark"];
-const PALETTE_IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark"];
+const STYLE_IDS = ["aquatrak", "lab", "tidemark", "drafting"];
+const PALETTE_IDS = ["aquatrak-light", "aquatrak-dark", "lab-light", "lab-dark", "tidemark-light", "tidemark-dark",
+  "drafting-light", "drafting-dark"];
 const ACCENTS = ["periwinkle", "mint", "lime", "amber"];
 
 const GONE_STYLES = ["neu", "clay", "hybrid", "ipados", "brutal", "hud", "m3", "skeu", "fluent", "glass", "flat",
@@ -18,8 +19,8 @@ const GONE_PALETTES = ["classic", "clear", "lagoon", "marine", "trench", "kelp",
 const src = import.meta.glob("/src/**/*.{ts,tsx}", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 const app = Object.entries(src).filter(([p]) => !/\.test\.tsx?$/.test(p) && !p.startsWith("/src/vendor/"));
 
-describe("index.css has exactly the three looks (T275)", () => {
-  it("three style blocks and six palette blocks", () => {
+describe("index.css has exactly the four looks (T275, T280)", () => {
+  it("four style blocks and eight palette blocks", () => {
     expect([...css.matchAll(/\[data-style="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(STYLE_IDS);
     expect([...css.matchAll(/\[data-palette="([\w-]+)"\] \{/g)].map((m) => m[1])).toEqual(PALETTE_IDS);
   });
@@ -32,7 +33,7 @@ describe("index.css has exactly the three looks (T275)", () => {
     expect(css).not.toMatch(/--neu-border: initial/);
     expect(css).not.toMatch(/^\.dark \{/m);
     expect(css).not.toContain(".dark *");
-    expect(css).toContain('@custom-variant dark (&:is([data-palette="aquatrak-dark"] *, [data-palette="lab-dark"] *, [data-palette="tidemark-dark"] *));');
+    expect(css).toContain('@custom-variant dark (&:is([data-palette="aquatrak-dark"] *, [data-palette="lab-dark"] *, [data-palette="tidemark-dark"] *, [data-palette="drafting-dark"] *));');
   });
 
   it(":root keeps no colour or shape of its own; the AquaTrak blocks carry them", () => {
@@ -61,7 +62,7 @@ describe("font package (T151)", () => {
 describe("app source (T151)", () => {
   it("no app source sets or names another style or palette", () => {
     const offenders = app.flatMap(([path, text]) => [
-      ...[...text.matchAll(/data-(?:style|palette)="([\w-]+)"/g)].map((m) => m[1]!).filter((id) => !/^(aquatrak|lab|tidemark)/.test(id)),
+      ...[...text.matchAll(/data-(?:style|palette)="([\w-]+)"/g)].map((m) => m[1]!).filter((id) => !/^(aquatrak|lab|tidemark|drafting)/.test(id)),
       ...(/#5b7cfa|%235b7cfa/i.test(text) ? ["#5b7cfa"] : []),
       ...(/upgradeAppearanceOnce|ui-style-samples/.test(text) ? ["old look code"] : []),
     ].map((why) => `${path}: ${why}`));

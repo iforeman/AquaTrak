@@ -142,3 +142,37 @@ describe("lab layout (41-themes)", () => {
     }
   });
 });
+
+describe("drafting layout (42-drafting)", () => {
+  const draft = (rest: string) => `[data-style="drafting"] ${rest}`;
+  const all = (rest: string) =>
+    rules.filter((r) => r.selector === draft(rest) && r.within.length === 0).map((r) => r.body).join(" ");
+
+  it("copies the top-bar rules", () => {
+    expect(all("[data-app-root]")).toContain("grid-template-rows: 60px minmax(0,1fr) auto");
+    expect(all("[data-app-nav]")).toContain("flex-direction: row");
+    expect(all("[data-tank-tabs] > nav:first-child")).toContain("width: fit-content");
+  });
+
+  it("draws a 24px grid on the stage", () => {
+    const main = all("[data-app-main]");
+    expect(main).toContain("linear-gradient(var(--neu-grid) 1px,transparent 1px)");
+    expect(main).toContain("linear-gradient(90deg,var(--neu-grid) 1px,transparent 1px)");
+    expect(main).toContain("background-size: 24px 24px");
+  });
+
+  it.each([["safe", "ok"], ["caution", "warn"], ["danger", "bad"]])("the %s level badge uses the %s tint", (level, tone) => {
+    const badge = all(`[data-slot="level-badge"][data-level="${level}"]`);
+    expect(badge).toContain(`background: var(--neu-${tone}-tint)`);
+    expect(badge).toContain(`color: var(--neu-${tone})`);
+  });
+
+  it("every rule sits outside @layer and holds no hex colour", () => {
+    const own = rules.filter((r) => r.selector.startsWith('[data-style="drafting"] '));
+    expect(own.length).toBeGreaterThan(0);
+    for (const r of own) {
+      expect(r.within.filter((w) => w.startsWith("@layer") || w.startsWith("@utility")), r.selector).toEqual([]);
+      expect(r.body, r.selector).not.toMatch(/#[0-9a-fA-F]{3,8}\b/);
+    }
+  });
+});
