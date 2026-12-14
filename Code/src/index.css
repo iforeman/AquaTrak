@@ -767,6 +767,7 @@
   [data-style="drafting"] [data-stage-col="right"] [data-callout]::after { left: -19px; }
 }
 [data-style="drafting"] [data-tank-card][aria-current="page"] { background: var(--neu-ok-tint); }
+:is([data-style="lab"],[data-style="drafting"]) [data-app-nav] a[href="/"] [data-nav-label] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 0ms !important; }

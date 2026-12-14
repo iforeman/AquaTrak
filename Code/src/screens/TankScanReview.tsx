@@ -254,8 +254,8 @@ export function TankScanReview() {
                 <FormActions
                   isNew
                   disabled={saving}
-                  onBack={() => navigate('/')}
-                  onDelete={() => navigate('/')}
+                  onBack={() => navigate('/tanks')}
+                  onDelete={() => navigate('/tanks')}
                 />
               </div>
             </form>

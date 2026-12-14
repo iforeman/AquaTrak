@@ -145,7 +145,7 @@ export default function EditTank() {
     return (
       <FluidContainer>
         <PageHeader title="Tank not found" />
-        <Button variant="outline" onClick={() => navigate('/')}>
+        <Button variant="outline" onClick={() => navigate('/tanks')}>
           Back to tanks
         </Button>
       </FluidContainer>

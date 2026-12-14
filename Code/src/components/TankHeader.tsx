@@ -33,7 +33,7 @@ export function TankHeaderView({
                 <Printer size={16} aria-hidden />
                 Report
               </Link>
-              <Link to="/" className={ACTION}>
+              <Link to="/tanks" className={ACTION}>
                 <ArrowRight size={16} aria-hidden />
                 All aquariums
               </Link>

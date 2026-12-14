@@ -40,7 +40,7 @@ describe("AquaTrak shell (T146)", () => {
   it("module links are 44 px touch targets with their icon before the label", () => {
     const links = html.match(/<a [^>]*href="\/[^"]*"[^>]*>[\s\S]*?<\/a>/g) ?? [];
     const modules = links.filter((a) => a.includes("min-h-11"));
-    expect(modules.length).toBe(8); // 35-build-01 Breeding; 34-ui-01: Finances replaces Budget and Suppliers
+    expect(modules.length).toBe(9);// 35-build-01 Breeding; 34-ui-01: Finances replaces Budget and Suppliers
     for (const a of modules) expect(a.indexOf("<svg")).toBeLessThan(a.indexOf("</svg>"));
   });
 
@@ -65,7 +65,7 @@ describe("AquaTrak shell (T146)", () => {
     const html = render("/");
     expect(html).toContain("data-app-brand");
     expect(html).toContain("data-app-rail");
-    expect(html.match(/<span data-nav-label="true">/g)).toHaveLength(8);
+    expect(html.match(/<span data-nav-label="true">/g)).toHaveLength(9);
     expect(html).toMatch(/<a [^>]*title="Finances"/);
   });
 

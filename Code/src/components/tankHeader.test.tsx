@@ -22,7 +22,7 @@ describe("TankHeader (look)", () => {
     expect(html).toContain(">Edit</a>");
     expect(html).toContain('href="/tank/t1/edit"');
     expect(html).toContain(">All aquariums</a>");
-    expect(html).toContain('href="/"');
+    expect(html).toContain('href="/tanks"');
 
     expect(html).toContain(">Report</a>");
     expect(html).toContain('href="/tank/t1/report"');

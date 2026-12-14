@@ -102,7 +102,7 @@ export function DeleteTankDialog({
       await deleteTank(tank.id);
       if (selectedTankId === tank.id) setSelectedTankId(null);
       close(false);
-      navigate("/");
+      navigate("/tanks");
       await queryClient.invalidateQueries();
     } catch {
       setError("Could not delete the aquarium.");

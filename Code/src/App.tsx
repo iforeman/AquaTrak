@@ -2,6 +2,7 @@ import { Suspense, useEffect, useState, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Shell from './components/Shell';
 import { MyTanks } from './screens/MyTanks';
+import { Home } from './screens/Home';
 import { TankDashboard } from './screens/TankDashboard';
 import CareScreen from './screens/Care';
 import WaterTest from './screens/WaterTest';
@@ -94,7 +95,8 @@ const App = () => {
         <div className="h-screen">
           <Routes>
             <Route path="/" element={<Shell />}>
-              <Route index element={<MyTanks />} />
+              <Route index element={<Home />} />
+              <Route path="/tanks" element={<MyTanks />} />
               <Route path="/tank/:id" element={<TankDashboard />} />
               <Route path="/tank/:id/edit" element={<EditTank />} />
               <Route path="/tank/:id/equipment" element={<Equipment />} />

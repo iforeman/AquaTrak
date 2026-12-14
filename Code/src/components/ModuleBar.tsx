@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Fish,
+  House,
   Wrench,
   BookOpen,
   Calculator,
@@ -13,7 +14,8 @@ import {
 } from 'lucide-react';
 
 export const MODULES: { to: string; label: string; Icon: LucideIcon }[] = [
-  { to: '/', label: 'Aquariums', Icon: Fish },
+  { to: '/', label: 'Home', Icon: House },
+  { to: '/tanks', label: 'Aquariums', Icon: Fish },
   { to: '/equipment', label: 'Equipment', Icon: Wrench },
   { to: '/aquadex', label: 'Aquadex', Icon: BookOpen },
   { to: '/tools', label: 'Tools', Icon: Calculator }, // 34-ui-01: ten tool modules fold into one hub
@@ -24,13 +26,14 @@ export const MODULES: { to: string; label: string; Icon: LucideIcon }[] = [
 ];
 
 export function activeModule(pathname: string): string {
+  if (pathname === '/') return '/';
   if (
-    pathname === '/' ||
+    pathname === '/tanks' ||
     pathname.startsWith('/tank/') ||
     pathname.startsWith('/stock/') ||
     pathname.startsWith('/care/')
   ) {
-    return '/';
+    return '/tanks';
   }
   if (
     pathname === '/tools' ||

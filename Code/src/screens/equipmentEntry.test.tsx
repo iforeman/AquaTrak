@@ -7,8 +7,8 @@ import myTanks from "./MyTanks.tsx?raw";
 
 describe("Equipment entry points", () => {
   it("has its own module tile right after Aquariums, routed to /equipment", () => {
-    expect(MODULES[0]!.to).toBe("/");
-    expect(MODULES[1]).toMatchObject({ to: "/equipment", label: "Equipment" });
+    expect(MODULES[1]!.to).toBe("/tanks");
+    expect(MODULES[2]).toMatchObject({ to: "/equipment", label: "Equipment" });
     expect(activeModule("/equipment")).toBe("/equipment");
     expect(app).toContain('<Route path="/equipment" element={<Equipment scope="all" />} />');
     expect(app).toContain('<Route path="/tank/:id/equipment" element={<Equipment />} />');

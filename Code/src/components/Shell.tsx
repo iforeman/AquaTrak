@@ -1,4 +1,4 @@
-import { Outlet, useLocation } from 'react-router-dom';
+import { Link, Outlet, useLocation } from 'react-router-dom';
 import { Suspense, useEffect, useRef } from 'react';
 import ModuleBar from './ModuleBar';
 import { ErrorBoundary } from './ErrorBoundary';
@@ -59,11 +59,11 @@ const Shell = () => {
     <>
       <div data-app-root className="grid h-screen grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)_auto] md:grid-cols-[14rem_minmax(0,1fr)] md:grid-rows-[minmax(0,1fr)_auto] bg-background">
         <aside data-app-nav data-print-hide className="flex min-h-0 min-w-0 flex-col gap-2 px-3 py-3 md:overflow-y-auto md:py-5">
-          <p data-app-brand className="flex items-center gap-2 px-3 pb-1 text-lg font-bold md:pb-3">
+          <Link to="/" aria-label="AquaTrak home" data-app-brand className="flex items-center gap-2 px-3 pb-1 text-lg font-bold md:pb-3 no-underline text-inherit">
             <span aria-hidden className="size-2.5 rounded-full bg-[var(--neu-nav-active)]" />
             AquaTrak
             <span className="neu-chip text-xs font-medium text-[var(--neu-text-muted)]" title="App version">{APP_VERSION}</span>
-          </p>
+          </Link>
           <ModuleBar pathname={location.pathname} />
         </aside>
 

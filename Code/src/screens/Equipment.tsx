@@ -379,7 +379,7 @@ export const Equipment = ({ scope, tankId, embedded }: { scope?: Exclude<Equipme
           title="Tank not found"
           caption="This tank no longer exists. It may have been deleted."
           body={
-            <Link to="/" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+            <Link to="/tanks" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
               <Icon icon={icons.chevronsLeft} className="size-4" />
               <span>Back to tank list</span>
             </Link>

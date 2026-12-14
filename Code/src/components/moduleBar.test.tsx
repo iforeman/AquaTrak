@@ -14,8 +14,11 @@ describe("ModuleBar (look)", () => {
         <ModuleBar pathname="/" />
       </MemoryRouter>,
     );
-    expect(MODULES).toHaveLength(8); // 35-build-01 Breeding; 34-ui-01: tools folded into Tools, Budget and Suppliers into Finances
+    expect(MODULES).toHaveLength(9);// 35-build-01 Breeding; 34-ui-01: tools folded into Tools, Budget and Suppliers into Finances
     expect(hrefs(html)).toEqual(MODULES.map((m) => m.to));
+    expect(MODULES[0]).toMatchObject({ to: "/", label: "Home" });
+    expect(hrefs(html)[0]).toBe("/");
+    expect(MODULES.find((m) => m.label === "Aquariums")?.to).toBe("/tanks");
 
     const aquadex = MODULES.findIndex((m) => m.to === "/aquadex");
     expect(MODULES[aquadex + 1]).toMatchObject({ to: "/tools", label: "Tools" });
@@ -28,7 +31,8 @@ describe("ModuleBar (look)", () => {
 
   it("activeModule folds nested screens to their module, else none", () => {
     expect(activeModule("/")).toBe("/");
-    expect(activeModule("/tank/1/test")).toBe("/");
+    expect(activeModule("/tanks")).toBe("/tanks");
+    expect(activeModule("/tank/1/test")).toBe("/tanks");
     expect(activeModule("/sos/ich")).toBe("/tools"); // 34-ui-01: SOS is a Tools child
     expect(activeModule("/aquadex/neon")).toBe("/aquadex");
     expect(activeModule("/settings")).toBe("/settings");
@@ -44,7 +48,7 @@ describe("ModuleBar (look)", () => {
 
   it("activeModule covers every tank screen and each module's own route", () => {
     for (const p of ["/tank/scan", "/stock/1", "/tank/1/plants", "/care/1"]) {
-      expect(activeModule(p)).toBe("/");
+      expect(activeModule(p)).toBe("/tanks");
     }
     expect(activeModule("/aquadex")).toBe("/aquadex");
     for (const m of MODULES) expect(activeModule(m.to)).toBe(m.to);

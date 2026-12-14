@@ -24,7 +24,7 @@ describe("Tools module (34-ui-01 T232)", () => {
 
   it("every tool screen reads as the Tools module; a tank's own fertiliser page stays with Aquariums", () => {
     for (const p of [...CHILDREN, "/tools", "/sos/ich"]) expect(activeModule(p)).toBe("/tools");
-    expect(activeModule("/tank/1/fertiliser")).toBe("/");
+    expect(activeModule("/tank/1/fertiliser")).toBe("/tanks");
   });
 
   it("the hub lists the ten tools in three titled sections, each card a link with a tip", () => {

@@ -46,6 +46,6 @@ describe("dense shell (37-dense-01)", () => {
     expect(html).toContain("data-page-header");
     expect(html).not.toContain("rounded-full p-0");
     const text = [...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => [m[1], m[2]!.replace(/<[^>]+>/g, "").trim()]);
-    expect(text).toEqual([["/tank/t1/edit", "Edit"], ["/tank/t1/report", "Report"], ["/", "All aquariums"]]);
+    expect(text).toEqual([["/tank/t1/edit", "Edit"], ["/tank/t1/report", "Report"], ["/tanks", "All aquariums"]]);
   });
 });

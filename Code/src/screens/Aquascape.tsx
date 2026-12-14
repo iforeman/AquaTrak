@@ -436,7 +436,7 @@ export const Aquascape = () => {
       <FluidContainer>
         <PageHeader level={2} title="Tank not found" />
         <p className="text-sm text-muted-foreground">This tank no longer exists. It may have been deleted.</p>
-        <Link to="/" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+        <Link to="/tanks" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
           <Icon icon={icons.chevronsLeft} className="size-4" />
           <span>Back to tank list</span>
         </Link>

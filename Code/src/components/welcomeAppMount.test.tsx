@@ -2,6 +2,7 @@
 import { describe, it, expect, afterEach, vi } from "vitest";
 import { render, screen, cleanup } from "@testing-library/react";
 import { Outlet } from "react-router-dom";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 vi.mock("../lib/repos/settings", () => ({
   settingsRepo: { get: vi.fn(async (_k: string, d: string) => d), set: vi.fn(async () => undefined) },
@@ -26,7 +27,7 @@ describe("App mounts the welcome", () => {
   afterEach(cleanup);
 
   it("opens exactly one welcome dialog on the first launch", async () => {
-    render(<App />);
+    render(<QueryClientProvider client={new QueryClient()}><App /></QueryClientProvider>);
     expect(await screen.findByText("MY TANKS")).toBeTruthy();
     const dialogs = await screen.findAllByRole("dialog");
     expect(dialogs).toHaveLength(1);

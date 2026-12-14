@@ -30,7 +30,7 @@ describe("DeleteTankDialog", () => {
     fireEvent.click(screen.getByRole("button", { name: "Delete aquarium" }));
     await waitFor(() => expect(invalidate).toHaveBeenCalled());
     expect(deleteTank).toHaveBeenCalledWith("t1");
-    expect(navigate).toHaveBeenCalledWith("/");
+    expect(navigate).toHaveBeenCalledWith("/tanks");
     expect(navigate.mock.invocationCallOrder[0]).toBeLessThan(invalidate.mock.invocationCallOrder[0]!);
   });
 });

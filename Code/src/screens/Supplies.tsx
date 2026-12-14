@@ -216,7 +216,7 @@ export const Supplies = () => {
           title="Tank not found"
           caption="This tank no longer exists."
           body={
-            <RouterLink to="/" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+            <RouterLink to="/tanks" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
               <Icon icon={icons.chevronsLeft} className="size-4" />
               <span>Back to tank list</span>
             </RouterLink>

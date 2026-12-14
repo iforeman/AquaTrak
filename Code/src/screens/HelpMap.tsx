@@ -29,7 +29,7 @@ export const AREAS: MapArea[] = [
     { label: "Fertiliser calculator", to: "/tools/fertiliser", what: "Plant food doses, no tank needed" },
   ] },
   { id: "setup", title: "Set up", why: "Your tanks, their kit and their look.", Icon: Wrench, items: [
-    { label: "Aquariums", to: "/", what: "All your tanks; add a new one" },
+    { label: "Aquariums", to: "/tanks",what: "All your tanks; add a new one" },
     { label: "Equipment", to: "/tank/{tank}/equipment", what: "Filters, lights, heaters and their upkeep" },
     { label: "Aquascape", to: "/tank/{tank}/scape", what: "Sketch rocks, wood and plants" },
   ] },
