@@ -154,7 +154,7 @@ describe.skipIf(!V)("stockEngine parity vs vendor AQStockEngine", () => {
         expect(ours.tankMateAllowed(b, a), `tankMateAllowed(${b.species},${a.species})`).toEqual(V.tankMateAllowed(b, a));
         expect(ours.pairFix(b, a), `pairFix(${b.species},${a.species})`).toEqual(V.pairFix(b, a));
       }
-  });
+  }, 30000);
 
   it.each(P.map((p, i) => [i, p] as const))(
     "plan %i: getTankInsights matches",

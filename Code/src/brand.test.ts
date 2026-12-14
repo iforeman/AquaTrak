@@ -28,7 +28,7 @@ describe("brand is AquaTrak (20-issues-01)", () => {
   });
 
   it("the sidebar brand reads AquaTrak", () => {
-    expect(shell).toMatch(/\n\s*AquaTrak\n\s*(<span[^\n]*\{APP_VERSION\}<\/span>\n\s*)?<\/p>/); // the version chip may follow the name
+    expect(shell).toMatch(/\n\s*AquaTrak\n\s*(<span[^\n]*\{APP_VERSION\}<\/span>\n\s*)?<\/(p|Link)>/); // the version chip may follow the name
     expect(shell).not.toContain("Aquatic App");
   });
 
