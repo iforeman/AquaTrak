@@ -25,6 +25,8 @@ import { supplyStatus } from "../lib/supplies";
 import { useUnits } from "../hooks/useUnits";
 import { formatVolume } from "../lib/units";
 import TankView from "../components/TankView";
+import { StockingCard, TempWeekCard, WaterParamsCard } from "../components/OverviewSide";
+import { Callout, TankStage, zoneStock } from "../components/TankStage";
 import { NeuDial } from "../components/NeuDial";
 import WaterTrends, { PeriodAverages } from "../components/WaterTrends";
 import type { ReadingRange } from "../lib/readingRange";
@@ -135,6 +137,8 @@ export const TankDashboard = () => {
     : [];
 
   const progressWidth = Math.min(100, ratio * 100);
+  const zoneBalance = insights?.zoneBalance;
+  const zones = zoneStock(stockData.stock);
 
   const latestReading = opsData?.readings[0];
   const waterSpecies = stockData?.stock.map((s) => s.fish) ?? [];
@@ -212,6 +216,73 @@ export const TankDashboard = () => {
         }
       />
       <DeleteTankDialog tank={thisTank} open={deleteOpen} onOpenChange={setDeleteOpen} />
+
+      <div className="grid grid-cols-1 gap-3 items-start xl:grid-cols-[minmax(0,1fr)_330px]">
+      <Card>
+        <CardHeader>
+          <CardTitle>Tank Layout</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <TankStage
+            left={
+              <>
+                <Callout
+                  title="Bioload"
+                  badge={`${Math.round(ratio * 100)} %`}
+                  tone={status === "overstocked" ? "bad" : status === "fully" ? "warn" : "ok"}
+                >
+                  Current bioload: {Math.round(current)} / {Math.round(max)}
+                </Callout>
+                {alerts
+                  .filter((a) => a.rag !== "info")
+                  .slice(0, 2)
+                  .map((a, i) => (
+                    <Callout key={i} title="Alert" badge={a.rag === "bad" ? "Act" : "Check"} tone={a.rag === "bad" ? "bad" : "warn"}>
+                      {a.text}
+                    </Callout>
+                  ))}
+              </>
+            }
+            centre={
+              kit && (
+                <TankView
+                  tank={{ width_cm: kit.width_cm, height_cm: kit.height_cm }}
+                  stock={stockData.stock.map((s) => ({
+                    species: s.species,
+                    qty: s.qty,
+                    swimZone: s.fish?.swimZone,
+                    maxSizeCm: s.fish?.maxSizeCm,
+                  }))}
+                />
+              )
+            }
+            right={
+              zoneBalance &&
+              ([
+                ["Top zone", zones.top],
+                ["Mid zone", zones.mid],
+                ["Bottom zone", zones.bottom],
+              ] as const).map(([title, species]) => (
+                <Callout key={title} title={title} badge={zoneBalance.rank} tone={zoneBalance.rag === "good" ? "ok" : "warn"}>
+                  {species.map((s) => `${s.species} ×${s.qty}`).join(" · ") || "Empty"}
+                </Callout>
+              ))
+            }
+          />
+        </CardContent>
+      </Card>
+        <div className="grid gap-3">
+          <WaterParamsCard reading={latestReading} assessments={waterAssessments} />
+          <TempWeekCard readings={opsData?.readings ?? []} />
+          <StockingCard
+            ratio={ratio}
+            current={current}
+            max={max}
+            stock={stockData.stock}
+            bottleneck={insights?.bottleneck.text}
+          />
+        </div>
+      </div>
 
       <div className="grid grid-cols-1 gap-3 xl:grid-cols-2 items-start">
       <Card>
@@ -531,27 +602,6 @@ export const TankDashboard = () => {
           </CardContent>
         </Card>
       </div>
-
-      {kit && (
-        <div>
-        <Card>
-          <CardHeader>
-            <CardTitle>Tank Layout</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <TankView
-              tank={{ width_cm: kit.width_cm, height_cm: kit.height_cm }}
-              stock={stockData.stock.map((s) => ({
-                species: s.species,
-                qty: s.qty,
-                swimZone: s.fish?.swimZone,
-                maxSizeCm: s.fish?.maxSizeCm,
-              }))}
-            />
-          </CardContent>
-        </Card>
-        </div>
-      )}
 
       <Card>
         <CardHeader>

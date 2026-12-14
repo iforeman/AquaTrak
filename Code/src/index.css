@@ -759,6 +759,13 @@
 [data-style="drafting"] [data-slot="card-title"] { font-size: 21px; line-height: 1.05; }
 [data-style="drafting"] .neu-btn-primary { border: 1.5px solid var(--neu-edge); }
 [data-style="drafting"] .neu-chip { font-family: var(--neu-font-mono); font-size: 12px; border-radius: 5px; }
+[data-style="drafting"] [data-tank-stage] { padding: 18px; border-radius: var(--neu-radius-lg); background-color: var(--neu-canvas); background-image: linear-gradient(var(--neu-grid) 1px,transparent 1px),linear-gradient(90deg,var(--neu-grid) 1px,transparent 1px); background-size: 24px 24px; }
+[data-style="drafting"] [data-stage-col] [data-callout] { position: relative; box-shadow: 3px 3px 0 var(--neu-tone,var(--neu-accent)); }
+@media (min-width: 768px) {
+  [data-style="drafting"] [data-stage-col="left"] [data-callout]::after, [data-style="drafting"] [data-stage-col="right"] [data-callout]::after { content: ""; position: absolute; top: 50%; width: 18px; border-top: 1.5px solid var(--neu-edge); }
+  [data-style="drafting"] [data-stage-col="left"] [data-callout]::after { right: -19px; }
+  [data-style="drafting"] [data-stage-col="right"] [data-callout]::after { left: -19px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 0ms !important; }

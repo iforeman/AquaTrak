@@ -44,16 +44,21 @@ describe("TankDashboard blocks (T163)", () => {
     expect(tankDashboard.split("<Co2EstimatorView").length - 1).toBe(1);
   });
 
-  it("orders the page: Stock Status and Alerts, Water trends, the three blocks, Tank Layout, then Water fit", () => {
+  it("the Tank Layout card renders a TankStage", () => {
+    const start = tankDashboard.indexOf("<CardTitle>Tank Layout</CardTitle>");
+    expect(tankDashboard.slice(start, tankDashboard.indexOf("</Card>", start))).toContain("<TankStage");
+  });
+
+  it("orders the page: Tank Layout, Stock Status and Alerts, Water trends, the three blocks, then Water fit", () => {
     const at = (s: string) => tankDashboard.indexOf(s);
     const order = [
+      at("<CardTitle>Tank Layout</CardTitle>"),
       at("<CardTitle>Stock Status</CardTitle>"),
       at("<CardTitle>Alerts</CardTitle>"),
       at("<WaterTrends "),
       at("{/* T163: Period averages"),
       at("{/* T163: Fish Stock"),
       at("{/* T163: Swim Zone Balance"),
-      at("<CardTitle>Tank Layout</CardTitle>"),
       at("<CardTitle>Water fit</CardTitle>"),
     ];
     expect(order.every((i) => i > -1)).toBe(true);
