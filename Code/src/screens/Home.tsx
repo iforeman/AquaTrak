@@ -1,15 +1,40 @@
-import { Navigate } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useTanks } from '../hooks/useTanks';
-import { useUIStore } from '../state/ui';
+import { getDefaultTankId, startupTank } from '../lib/defaultTank';
+import { Dashboard } from './Dashboard';
 import { MyTanks } from './MyTanks';
+
+let startupChecked = false;
+
+export function resetStartupForTests() {
+  startupChecked = false;
+}
 
 export function Home() {
   const { data: tanks, isLoading } = useTanks();
-  const selectedTankId = useUIStore((s) => s.selectedTankId);
+  const navigate = useNavigate();
+  const [, setDone] = useState(false);
+  const hasTanks = !isLoading && !!tanks?.length;
+
+  useEffect(() => {
+    if (!hasTanks || startupChecked) return;
+    let cancelled = false;
+    const ids = tanks!.map((t) => t.id);
+    getDefaultTankId().then((defaultId) => {
+      if (cancelled) return;
+      startupChecked = true;
+      const id = startupTank(ids, defaultId);
+      if (id !== null) navigate(`/tank/${id}`, { replace: true });
+      else setDone(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [hasTanks, tanks, navigate]);
 
   if (isLoading) return null;
   if (!tanks?.length) return <MyTanks />;
-
-  const id = tanks.some((t) => t.id === selectedTankId) ? selectedTankId : tanks[0]!.id;
-  return <Navigate replace to={`/tank/${id}`} />;
+  if (!startupChecked) return null;
+  return <Dashboard />;
 }

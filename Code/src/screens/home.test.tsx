@@ -4,54 +4,61 @@ import { createRoot } from "react-dom/client";
 import { MemoryRouter, Route, Routes, useParams } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { useTanks } from "../hooks/useTanks";
-import { useUIStore } from "../state/ui";
-import { Home } from "./Home";
+import { getDefaultTankId } from "../lib/defaultTank";
+import { Home, resetStartupForTests } from "./Home";
 
 vi.mock("../hooks/useTanks", () => ({ useTanks: vi.fn() }));
+vi.mock("../lib/defaultTank", async (orig) => ({ ...(await orig<object>()), getDefaultTankId: vi.fn() }));
+vi.mock("./Dashboard", () => ({ Dashboard: () => <p>dashboard</p> }));
 vi.mock("./MyTanks", () => ({ MyTanks: () => <button>Add aquarium</button> }));
 
 (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
 const Stub = () => <p>tank {useParams().id}</p>;
 
-function show(ids: string[]) {
+async function show(ids: string[], visits = 1) {
   vi.mocked(useTanks).mockReturnValue({ data: ids.map((id) => ({ id })), isLoading: false } as unknown as ReturnType<typeof useTanks>);
-  const el = document.createElement("div");
-  const root = createRoot(el);
-  act(() =>
-    root.render(
-      <MemoryRouter initialEntries={["/"]}>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/tank/:id" element={<Stub />} />
-        </Routes>
-      </MemoryRouter>,
-    ),
-  );
-  const text = el.textContent;
-  act(() => root.unmount());
+  let text = "";
+  for (let i = 0; i < visits; i++) {
+    const el = document.createElement("div");
+    const root = createRoot(el);
+    await act(async () => {
+      root.render(
+        <MemoryRouter initialEntries={["/"]}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/tank/:id" element={<Stub />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+    text = el.textContent ?? "";
+    act(() => root.unmount());
+  }
   return text;
 }
 
 describe("Home", () => {
-  beforeEach(() => useUIStore.setState({ selectedTankId: null }));
+  beforeEach(() => resetStartupForTests());
   afterEach(() => vi.clearAllMocks());
 
-  it("goes to the selected tank when it exists", () => {
-    useUIStore.setState({ selectedTankId: "b" });
-    expect(show(["a", "b"])).toBe("tank b");
+  it("opens the default tank on startup", async () => {
+    vi.mocked(getDefaultTankId).mockResolvedValue("b");
+    expect(await show(["a", "b"])).toBe("tank b");
   });
 
-  it("goes to the first tank when nothing is selected", () => {
-    expect(show(["a", "b"])).toBe("tank a");
+  it("shows the dashboard when there is no default", async () => {
+    vi.mocked(getDefaultTankId).mockResolvedValue(null);
+    expect(await show(["a", "b"])).toBe("dashboard");
   });
 
-  it("goes to the first tank when the selection is unknown", () => {
-    useUIStore.setState({ selectedTankId: "gone" });
-    expect(show(["a", "b"])).toBe("tank a");
+  it("shows the dashboard on a second visit even with a default", async () => {
+    vi.mocked(getDefaultTankId).mockResolvedValue("b");
+    expect(await show(["a", "b"], 2)).toBe("dashboard");
   });
 
-  it("shows the tank list when there are no tanks", () => {
-    expect(show([])).toBe("Add aquarium");
+  it("shows the tank list when there are no tanks", async () => {
+    vi.mocked(getDefaultTankId).mockResolvedValue(null);
+    expect(await show([])).toBe("Add aquarium");
   });
 });
