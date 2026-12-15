@@ -15,12 +15,12 @@ describe('tankGroups (look)', () => {
     const groups = tankGroups('t1');
     expect(groups).toHaveLength(6);
     expect(groups.map((g) => g.label)).toEqual([
-      'Aquarium',
-      'Livestock',
+      'Overview',
+      'Stock',
       'Equipment',
-      'Water values',
-      'Tasks schedule',
-      'Notes',
+      'Water tests',
+      'Care',
+      'Logbook',
     ]);
     expect(groups.reduce((n, g) => n + g.pages.length, 0)).toBe(14);
   });
@@ -28,7 +28,7 @@ describe('tankGroups (look)', () => {
   it('builds the page paths on the tank id', () => {
     expect(tankGroups('t1')).toMatchObject([
       {
-        label: 'Aquarium',
+        label: 'Overview',
         pages: [
           { label: 'Overview', path: '/tank/t1' },
           { label: 'Statistics', path: '/tank/t1/stats' },
@@ -36,7 +36,7 @@ describe('tankGroups (look)', () => {
         ],
       },
       {
-        label: 'Livestock',
+        label: 'Stock',
         pages: [
           { label: 'Stock', path: '/stock/t1' },
           { label: 'Plants', path: '/tank/t1/plants' },
@@ -51,7 +51,7 @@ describe('tankGroups (look)', () => {
         ],
       },
       {
-        label: 'Water values',
+        label: 'Water tests',
         pages: [
           { label: 'Water tests', path: '/tank/t1/test' },
           { label: 'Cycle', path: '/tank/t1/cycle' },
@@ -60,13 +60,13 @@ describe('tankGroups (look)', () => {
         ],
       },
       {
-        label: 'Tasks schedule',
+        label: 'Care',
         pages: [
           { label: 'Care', path: '/care/t1' },
         ],
       },
       {
-        label: 'Notes',
+        label: 'Logbook',
         pages: [
           { label: 'Logbook', path: '/tank/t1/log' },
         ],
@@ -117,20 +117,20 @@ describe('TankTabs (look)', () => {
     const html = render('/tank/t1/cycle');
     expect(html).toContain('aria-label="Tank sections"');
     expect(html).toMatch(/href="\/tank\/t1\/test"[^>]*aria-current="page"|aria-current="page"[^>]*href="\/tank\/t1\/test"/);
-    expect(html).toContain('aria-label="Water values pages"');
+    expect(html).toContain('aria-label="Water tests pages"');
     expect(html).toMatch(/href="\/tank\/t1\/cycle"[^>]*aria-current="page"|aria-current="page"[^>]*href="\/tank\/t1\/cycle"/);
   });
 
   it('shows an Aquarium sub-tab row when the open group has more than one page', () => {
     const html = render('/tank/t1');
     expect(html).toContain('aria-label="Tank sections"');
-    expect(html).toContain('aria-label="Aquarium pages"');
+    expect(html).toContain('aria-label="Overview pages"');
   });
 
   it('marks the Notes tab current and draws no sub-tab row on the logbook', () => {
     const html = render('/tank/t1/log');
     expect(html).toMatch(/href="\/tank\/t1\/log"[^>]*aria-current="page"|aria-current="page"[^>]*href="\/tank\/t1\/log"/);
-    expect(html).not.toContain('aria-label="Notes pages"');
+    expect(html).not.toContain('aria-label="Logbook pages"');
   });
 
   it('draws the tabs as rounded-xl neu-btns, not rounded-full', () => {

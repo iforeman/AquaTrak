@@ -5,8 +5,6 @@ import { useTankStock } from "../hooks/useTankStock";
 import { tanksRepo } from "../lib/repos/tanks";
 import { findTank } from "../lib/tankKits";
 import { resolveFiltrationMultiplier } from "../lib/filtration";
-import { LIVE_MULTIPLIER_HELP } from "../lib/filterEquipment";
-import { InfoTip } from "../components/ui/infoTip";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { LevelBadge } from "../components/ui/levelBadge";
@@ -16,23 +14,21 @@ import { equipmentRepo } from "../lib/repos/equipment";
 import { suppliesRepo } from "../lib/repos/supplies";
 import { plantStockRepo } from "../lib/repos/plantStock";
 import { plantCatalog } from "../lib/catalog";
-import { filterByRange, averages } from "../lib/readingRange";
 import { tankInsights } from "../lib/insights";
 import { assessReading } from "../lib/waterGuide";
 import { freeAmmonia, nh3Level, NH3_LABEL } from "../lib/ammonia";
-import { dueStatus } from "../lib/equipmentDue";
-import { supplyStatus } from "../lib/supplies";
 import { useUnits } from "../hooks/useUnits";
 import { formatVolume } from "../lib/units";
-import TankView from "../components/TankView";
+import { TankCutaway } from "../components/TankCutaway";
 import { StockingCard, TempWeekCard, WaterParamsCard } from "../components/OverviewSide";
 import { Callout, TankStage, zoneStock } from "../components/TankStage";
-import { OtherTanks } from "../components/OtherTanks";
+import { TankCards } from "../components/OtherTanks";
+import { AlertSummary } from "../components/AlertSummary";
 import { NeuDial } from "../components/NeuDial";
-import WaterTrends, { PeriodAverages } from "../components/WaterTrends";
+import { PeriodAverages } from "../components/WaterTrends";
+import { OverviewTrends, AdhocTests } from "../components/OverviewTrends";
 import type { ReadingRange } from "../lib/readingRange";
 import WaterAlerts from "../components/WaterAlerts";
-import WaterFitChart from "../components/WaterFitChart";
 import { Co2EstimatorView } from "../components/Co2Estimator";
 import { co2FromPhKh } from "../lib/co2";
 import { useTanks } from "../hooks/useTanks";
@@ -161,10 +157,6 @@ export const TankDashboard = () => {
           : "text-[var(--neu-warn)]";
 
   const equipment = opsData?.equipment ?? [];
-  const equipmentOverdue = equipment.filter((e) => dueStatus(e, new Date()).overdue).length;
-
-  const supplies = opsData?.supplies ?? [];
-  const suppliesExpired = supplies.filter((s) => supplyStatus(s, new Date()) === "expired").length;
 
   const statusTone =
     status === "overstocked"
@@ -176,26 +168,16 @@ export const TankDashboard = () => {
       : { text: "text-[var(--neu-accent-ink)]", dot: "var(--neu-accent)" };
   const dialTone: "ok" | "warn" | "bad" = status === "overstocked" ? "bad" : "ok";
 
-  const fitSpecies = [
-    ...stockData.stock.map((s) => ({
-      name: s.fish.name,
-      phMin: s.fish.phMin,
-      phMax: s.fish.phMax,
-      tempMinC: s.fish.tempMinC,
-      tempMaxC: s.fish.tempMaxC,
-    })),
-    ...(opsData?.plantSpecies ?? []),
-  ];
-  const fitLatest = latestReading
-    ? { ph: latestReading.ph, temperature: latestReading.temperature }
-    : null;
-  const fitAverage: { ph: number | null; temperature: number | null } | null = opsData
-    ? ((): { ph: number | null; temperature: number | null } => {
-        const in30 = filterByRange(opsData.readings, "month", new Date());
-        const avg = averages(in30, ["ph", "temperature"]);
-        return { ph: avg.ph ?? null, temperature: avg.temperature ?? null };
-      })()
-    : null;
+  const computingCard = (title: string) => (
+    <Card>
+      <CardHeader>
+        <CardTitle>{title}</CardTitle>
+      </CardHeader>
+      <CardContent>
+        <p className="text-sm italic text-[var(--neu-text-muted)]">Computing…</p>
+      </CardContent>
+    </Card>
+  );
 
   return (
     <FluidContainer className="[&_[data-slot=card]]:[--card-spacing:--spacing(3)]">
@@ -218,7 +200,9 @@ export const TankDashboard = () => {
       />
       <DeleteTankDialog tank={thisTank} open={deleteOpen} onOpenChange={setDeleteOpen} />
 
-      <div className="grid grid-cols-1 gap-3 items-start xl:grid-cols-[minmax(0,1fr)_330px]">
+      <TankCards tanks={tanks ?? []} currentId={tankId} />
+      <AlertSummary alerts={alerts} />
+
       <Card>
         <CardHeader>
           <CardTitle>Tank Layout</CardTitle>
@@ -246,7 +230,7 @@ export const TankDashboard = () => {
             }
             centre={
               kit && (
-                <TankView
+                <TankCutaway
                   tank={{ width_cm: kit.width_cm, height_cm: kit.height_cm }}
                   stock={stockData.stock.map((s) => ({
                     species: s.species,
@@ -254,6 +238,7 @@ export const TankDashboard = () => {
                     swimZone: s.fish?.swimZone,
                     maxSizeCm: s.fish?.maxSizeCm,
                   }))}
+                  equipment={equipment.map((e) => ({ ...e, id: String(e.id) }))}
                 />
               )
             }
@@ -270,16 +255,68 @@ export const TankDashboard = () => {
               ))
             }
           />
-          {(tanks?.length ?? 0) > 1 && (
-            <div className="mt-4 border-t border-[var(--neu-line)] pt-4">
-              <OtherTanks tanks={tanks ?? []} currentId={tankId} />
-            </div>
-          )}
         </CardContent>
       </Card>
-        <div className="grid gap-3">
+
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-6 items-stretch">
+        {tankId && (
+          <div className="md:col-span-4 grid">
+            <OverviewTrends tankId={tankId} range={trendRange} onRange={setTrendRange} />
+          </div>
+        )}
+        {tankId && (
+          <div className="md:col-span-2 grid">
+            <AdhocTests tankId={tankId} />
+          </div>
+        )}
+
+        <div className="md:col-span-2 grid">
           <WaterParamsCard reading={latestReading} assessments={waterAssessments} />
-          <TempWeekCard readings={opsData?.readings ?? []} />
+        </div>
+        <div className="md:col-span-2 grid">
+          <Card>
+            <CardHeader>
+              <CardTitle>Water health</CardTitle>
+            </CardHeader>
+            <CardContent>
+              {!opsData ? (
+                <p className="text-sm text-[var(--neu-text-muted)]">Loading…</p>
+              ) : !latestReading ? (
+                <p className="text-sm text-[var(--neu-text-muted)]">No water test yet — add one to see a check.</p>
+              ) : waterAssessments.length === 0 ? (
+                <p className="text-sm text-[var(--neu-text-muted)]">No measured parameters in this reading.</p>
+              ) : (
+                <ul className="space-y-1 list-none">
+                  {waterAssessments.map((a, i) => (
+                    <li key={i} className="flex items-center gap-2">
+                      <LevelBadge level={a.level} />
+                      <span className="text-sm text-[var(--neu-text-muted)]">{a.text}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {nh3 != null && nh3LevelName && (
+                <p className={`mt-3 text-sm ${nh3Color}`}>
+                  Free ammonia (NH3): {nh3} ppm · {NH3_LABEL[nh3LevelName]}
+                </p>
+              )}
+              {latestReading && (
+                <div className="mt-3">
+                  <WaterAlerts reading={latestReading} />
+                </div>
+              )}
+            </CardContent>
+          </Card>
+        </div>
+        <div className="md:col-span-2 grid">
+          <Co2EstimatorView
+            litres={filtration?.litres ?? 0}
+            volumeText={formatVolume(filtration?.litres ?? 0, volume)}
+            ppm={co2FromPhKh(latestReading?.ph ?? null, latestReading?.kh ?? null)}
+          />
+        </div>
+
+        <div className="md:col-span-2 grid">
           <StockingCard
             ratio={ratio}
             current={current}
@@ -288,343 +325,207 @@ export const TankDashboard = () => {
             bottleneck={insights?.bottleneck.text}
           />
         </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-3 xl:grid-cols-2 items-start">
-      <Card>
-        <CardHeader>
-          <CardTitle>Stock Status</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <div className="flex flex-col md:flex-row items-center gap-4">
-            <NeuDial value={Math.round(ratio * 100)} label="Bioload" tone={dialTone} size={160} className="shrink-0" />
-            <div className="flex-1 w-full min-w-0">
-              <div className="flex justify-center mb-3">
-                <span className={`neu-chip ${statusTone.text}`}>
-                  <span aria-hidden className="size-2 rounded-full" style={{ background: statusTone.dot }} />
-                  {status.charAt(0).toUpperCase() + status.slice(1)}
-                </span>
-              </div>
-              <div className="neu-pressed h-4 rounded-full overflow-hidden">
-                <div
-                  className="h-full bg-[var(--neu-accent)] rounded-full"
-                  style={{ width: `${progressWidth}%` }}
-                ></div>
-              </div>
-              <p className="text-sm mt-2 text-center text-[var(--neu-text-muted)]">Current bioload: {Math.round(current)} / {Math.round(max)}</p>
-            </div>
-          </div>
-
-          <div className="mt-3 text-sm text-[var(--neu-text-muted)]">
-            <p className="font-medium">Bottleneck:</p>
-            {insights ? (
-              <p>
-                <span className="font-medium">{insights.bottleneck.factor}</span>
-                {" — "}
-                {insights.bottleneck.text}
-              </p>
-            ) : (
-              <p className="italic">Computing…</p>
-            )}
-          </div>
-        </CardContent>
-      </Card>
-        <Card>
-          <CardHeader>
-            <CardTitle>Alerts</CardTitle>
-          </CardHeader>
-          <CardContent>
-            {alerts.length === 0 ? (
-              <p className="text-[var(--neu-text-muted)]">No alerts — tank looks healthy.</p>
-            ) : (
-              <ul className="space-y-1.5 list-none">
-                {alerts.map((a, i) => (
-                  <li
-                    key={i}
-                    className={`neu-chip w-full justify-start px-3 py-1.5 ${
-                      a.rag === "bad"
-                        ? "text-[var(--neu-bad)]"
-                        : a.rag === "warn"
-                        ? "text-[var(--neu-warn)]"
-                        : "text-[var(--neu-accent-ink)]"
-                    }`}
-                  >
-                    <span
-                      aria-hidden
-                      className="size-2 rounded-full shrink-0"
-                      style={{
-                        background:
-                          a.rag === "bad"
-                            ? "var(--neu-bad)"
-                            : a.rag === "warn"
-                            ? "var(--neu-warn)"
-                            : "var(--neu-accent)",
-                      }}
-                    />
-                    {a.text}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </CardContent>
-        </Card>
-      </div>
-
-      {tankId && (
-        <div>
-          <WaterTrends tankId={tankId} range={trendRange} onRange={setTrendRange} />
-        </div>
-      )}
-
-      {/* T163: Period averages, CO2 estimator and Water health in one 3-column block */}
-      <div className="grid grid-cols-1 gap-3 md:grid-cols-3 items-start">
-        {tankId && <PeriodAverages tankId={tankId} range={trendRange} />}
-        {tankId && (
-          <Co2EstimatorView
-            litres={filtration?.litres ?? 0}
-            volumeText={formatVolume(filtration?.litres ?? 0, volume)}
-            ppm={co2FromPhKh(latestReading?.ph ?? null, latestReading?.kh ?? null)}
-          />
-        )}
-        <Card>
-          <CardHeader>
-            <CardTitle>Water health</CardTitle>
-          </CardHeader>
-          <CardContent>
-            {!opsData ? (
-              <p className="text-sm text-[var(--neu-text-muted)]">Loading…</p>
-            ) : !latestReading ? (
-              <p className="text-sm text-[var(--neu-text-muted)]">No water test yet — add one to see a check.</p>
-            ) : waterAssessments.length === 0 ? (
-              <p className="text-sm text-[var(--neu-text-muted)]">No measured parameters in this reading.</p>
-            ) : (
-              <ul className="space-y-1 list-none">
-                {waterAssessments.map((a, i) => (
-                  <li key={i} className="flex items-center gap-2">
-                    <LevelBadge level={a.level} />
-                    <span className="text-sm text-[var(--neu-text-muted)]">{a.text}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {nh3 != null && nh3LevelName && (
-              <p className={`mt-3 text-sm ${nh3Color}`}>
-                Free ammonia (NH3): {nh3} ppm · {NH3_LABEL[nh3LevelName]}
-              </p>
-            )}
-            {latestReading && (
-              <div className="mt-3">
-                <WaterAlerts reading={latestReading} />
-              </div>
-            )}
-          </CardContent>
-        </Card>
-      </div>
-
-      {/* T163: Fish Stock, Tank Info and Equipment in one 3-column block */}
-      <div className="grid grid-cols-1 gap-3 md:grid-cols-3 items-start">
-        <Card>
-          <CardHeader>
-            <CardTitle>Fish Stock</CardTitle>
-          </CardHeader>
-          <CardContent>
-            {items.length === 0 ? (
-              <p className="text-[var(--neu-text-muted)]">No fish in this tank yet.</p>
-            ) : (
-              <div className="space-y-1">
-                {items.map((item, index) => (
-                  <div key={index} className="flex justify-between items-center gap-2 border-b border-[var(--neu-shadow)] pb-1">
-                    <div>
-                      <span className="font-bold text-[var(--neu-text)]">{item.fish.name}</span>
-                      <span className="text-sm text-[var(--neu-text-muted)] ml-2">({item.stock.qty} {item.isJuvenile ? 'juvenile' : 'adult'})</span>
+        <div className="md:col-span-2 grid">
+          <Card>
+            <CardHeader>
+              <CardTitle>Fish Stock</CardTitle>
+            </CardHeader>
+            <CardContent>
+              {items.length === 0 ? (
+                <p className="text-[var(--neu-text-muted)]">No fish in this tank yet.</p>
+              ) : (
+                <div className="space-y-1">
+                  {items.map((item, index) => (
+                    <div key={index} className="flex justify-between items-center gap-2 border-b border-[var(--neu-shadow)] pb-1">
+                      <div>
+                        <span className="font-bold text-[var(--neu-text)]">{item.fish.name}</span>
+                        <span className="text-sm text-[var(--neu-text-muted)] ml-2">({item.stock.qty} {item.isJuvenile ? 'juvenile' : 'adult'})</span>
+                      </div>
+                      <span className="text-sm text-[var(--neu-text)]">
+                        {item.fish.juvenileBioPoints && item.isJuvenile
+                          ? `${item.fish.juvenileBioPoints} biopoints`
+                          : `${item.fish.bioPoints} biopoints`}
+                      </span>
                     </div>
-                    <span className="text-sm text-[var(--neu-text)]">
-                      {item.fish.juvenileBioPoints && item.isJuvenile 
-                        ? `${item.fish.juvenileBioPoints} biopoints` 
-                        : `${item.fish.bioPoints} biopoints`}
+                  ))}
+                </div>
+              )}
+            </CardContent>
+          </Card>
+        </div>
+        <div className="md:col-span-2 grid">
+          {insights ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>Cleanup Crew</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <span
+                  className={`neu-chip ${
+                    insights.cleanupCrew.rag === "green"
+                      ? "text-[var(--neu-ok)]"
+                      : insights.cleanupCrew.rag === "amber"
+                      ? "text-[var(--neu-warn)]"
+                      : "text-[var(--neu-bad)]"
+                  }`}
+                >
+                  <span
+                    aria-hidden
+                    className="size-2 rounded-full"
+                    style={{
+                      background:
+                        insights.cleanupCrew.rag === "green"
+                          ? "var(--neu-ok)"
+                          : insights.cleanupCrew.rag === "amber"
+                          ? "var(--neu-warn)"
+                          : "var(--neu-bad)",
+                    }}
+                  />
+                  {insights.cleanupCrew.rank}
+                </span>
+                <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.cleanupCrew.explanation}</p>
+              </CardContent>
+            </Card>
+          ) : (
+            computingCard("Cleanup Crew")
+          )}
+        </div>
+
+        <div className="md:col-span-2 grid">
+          <TempWeekCard readings={opsData?.readings ?? []} />
+        </div>
+        <div className="md:col-span-2 grid">
+          <Card>
+            <CardHeader>
+              <CardTitle>Tank Info</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="grid grid-cols-2 gap-3">
+                <div className="neu-raised p-3">
+                  <p className="text-sm text-[var(--neu-text-muted)]">Base Bioload</p>
+                  <p className="font-bold text-[var(--neu-text)]">{Math.round(base)}</p>
+                </div>
+                <div className="neu-raised p-3">
+                  <p className="text-sm text-[var(--neu-text-muted)]">Max Bioload</p>
+                  <p className="font-bold text-[var(--neu-text)]">{Math.round(max)}</p>
+                </div>
+                <div className="neu-raised p-3">
+                  <p className="text-sm text-[var(--neu-text-muted)]">Current Bioload</p>
+                  <p className="font-bold text-[var(--neu-text)]">{Math.round(current)}/{Math.round(max)}</p>
+                </div>
+                <div className="neu-raised p-3">
+                  <p className="text-sm text-[var(--neu-text-muted)]">Ratio</p>
+                  <p className="font-bold text-[var(--neu-text)]">{ratio.toFixed(2)}</p>
+                </div>
+              </div>
+              {(stockData.unknownCount ?? 0) > 0 && (
+                <p className="mt-2 text-sm text-[var(--neu-text-muted)]">
+                  {stockData.unknownCount} species with unknown bioload not counted
+                </p>
+              )}
+            </CardContent>
+          </Card>
+        </div>
+        <div className="md:col-span-2 grid">
+          {insights?.zoneBalance ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>Swim Zone Balance</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <span
+                  className={`neu-chip ${
+                    insights.zoneBalance.rag === "good"
+                      ? "text-[var(--neu-ok)]"
+                      : "text-[var(--neu-warn)]"
+                  }`}
+                >
+                  <span
+                    aria-hidden
+                    className="size-2 rounded-full"
+                    style={{ background: insights.zoneBalance.rag === "good" ? "var(--neu-ok)" : "var(--neu-warn)" }}
+                  />
+                  {insights.zoneBalance.rank}
+                </span>
+                <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.zoneBalance.text}</p>
+              </CardContent>
+            </Card>
+          ) : (
+            computingCard("Swim Zone Balance")
+          )}
+        </div>
+
+        <div className="md:col-span-3 grid">
+          <Card>
+            <CardHeader>
+              <CardTitle>Stock Status</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col md:flex-row items-center gap-4">
+                <NeuDial value={Math.round(ratio * 100)} label="Bioload" tone={dialTone} size={160} className="shrink-0" />
+                <div className="flex-1 w-full min-w-0">
+                  <div className="flex justify-center mb-3">
+                    <span className={`neu-chip ${statusTone.text}`}>
+                      <span aria-hidden className="size-2 rounded-full" style={{ background: statusTone.dot }} />
+                      {status.charAt(0).toUpperCase() + status.slice(1)}
                     </span>
                   </div>
-                ))}
-              </div>
-            )}
-          </CardContent>
-        </Card>
-        <Card>
-          <CardHeader>
-            <CardTitle>Tank Info</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="neu-raised p-3">
-                <p className="text-sm text-[var(--neu-text-muted)]">Base Bioload</p>
-                <p className="font-bold text-[var(--neu-text)]">{Math.round(base)}</p>
-              </div>
-              <div className="neu-raised p-3">
-                <p className="text-sm text-[var(--neu-text-muted)]">Max Bioload</p>
-                <p className="font-bold text-[var(--neu-text)]">{Math.round(max)}</p>
-              </div>
-              <div className="neu-raised p-3">
-                <p className="text-sm text-[var(--neu-text-muted)]">Current Bioload</p>
-                <p className="font-bold text-[var(--neu-text)]">{Math.round(current)}/{Math.round(max)}</p>
-              </div>
-              <div className="neu-raised p-3">
-                <p className="text-sm text-[var(--neu-text-muted)]">Ratio</p>
-                <p className="font-bold text-[var(--neu-text)]">{ratio.toFixed(2)}</p>
-              </div>
-            </div>
-            {(stockData.unknownCount ?? 0) > 0 && (
-              <p className="mt-2 text-sm text-[var(--neu-text-muted)]">
-                {stockData.unknownCount} species with unknown bioload not counted
-              </p>
-            )}
-          </CardContent>
-        </Card>
-        <Card>
-          <CardHeader>
-            <CardTitle>Equipment</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <p className="text-sm text-[var(--neu-text-muted)]">Service & cost log</p>
-                <p className="text-2xl font-bold text-[var(--neu-text)]">
-                  {equipment.length} {equipment.length === 1 ? "item" : "items"}
-                </p>
-                {equipmentOverdue > 0 && (
-                  <p className="text-sm text-[var(--neu-warn)]">
-                    {equipmentOverdue} {equipmentOverdue === 1 ? "item is" : "items are"} overdue for service
-                  </p>
-                )}
-                <p className="text-sm text-[var(--neu-text-muted)]">Live multiplier <InfoTip text={LIVE_MULTIPLIER_HELP} label="Live multiplier:" /> ×{(filtration?.multiplier ?? 1).toFixed(2)}</p>
-              </div>
-              <Link to={`/tank/${tankId}/equipment`}>
-                <Button variant="outline">Manage equipment</Button>
-              </Link>
-            </div>
-          </CardContent>
-        </Card>
-      </div>
-
-      {/* T163: Swim Zone Balance, Care Estimate, Cleanup Crew and Pantry in one 4-column block */}
-      <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4 items-start">
-        {insights?.zoneBalance && (
-          <Card>
-            <CardHeader>
-              <CardTitle>Swim Zone Balance</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <span
-                className={`neu-chip ${
-                  insights.zoneBalance.rag === "good"
-                    ? "text-[var(--neu-ok)]"
-                    : "text-[var(--neu-warn)]"
-                }`}
-              >
-                <span
-                  aria-hidden
-                  className="size-2 rounded-full"
-                  style={{ background: insights.zoneBalance.rag === "good" ? "var(--neu-ok)" : "var(--neu-warn)" }}
-                />
-                {insights.zoneBalance.rank}
-              </span>
-              <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.zoneBalance.text}</p>
-            </CardContent>
-          </Card>
-        )}
-        {insights?.careEstimate && (
-          <Card>
-            <CardHeader>
-              <CardTitle>Care Estimate</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <div className="grid grid-cols-1 gap-3">
-                <div className="neu-raised p-3">
-                  <p className="text-sm text-[var(--neu-text-muted)]">Recommended frequency</p>
-                  <p className="font-bold text-[var(--neu-text)]">{insights.careEstimate.frequency}</p>
-                </div>
-                <div className="neu-raised p-3">
-                  <p className="text-sm text-[var(--neu-text-muted)]">Care level</p>
-                  <p className="font-bold text-[var(--neu-text)]">{insights.careEstimate.careLevel}</p>
+                  <div className="neu-pressed h-4 rounded-full overflow-hidden">
+                    <div
+                      className="h-full bg-[var(--neu-accent)] rounded-full"
+                      style={{ width: `${progressWidth}%` }}
+                    ></div>
+                  </div>
+                  <p className="text-sm mt-2 text-center text-[var(--neu-text-muted)]">Current bioload: {Math.round(current)} / {Math.round(max)}</p>
                 </div>
               </div>
-              <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.careEstimate.explanation}</p>
-            </CardContent>
-          </Card>
-        )}
-        {insights && (
-          <Card>
-            <CardHeader>
-              <CardTitle>Cleanup Crew</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <span
-                className={`neu-chip ${
-                  insights.cleanupCrew.rag === "green"
-                    ? "text-[var(--neu-ok)]"
-                    : insights.cleanupCrew.rag === "amber"
-                    ? "text-[var(--neu-warn)]"
-                    : "text-[var(--neu-bad)]"
-                }`}
-              >
-                <span
-                  aria-hidden
-                  className="size-2 rounded-full"
-                  style={{
-                    background:
-                      insights.cleanupCrew.rag === "green"
-                        ? "var(--neu-ok)"
-                        : insights.cleanupCrew.rag === "amber"
-                        ? "var(--neu-warn)"
-                        : "var(--neu-bad)",
-                  }}
-                />
-                {insights.cleanupCrew.rank}
-              </span>
-              <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.cleanupCrew.explanation}</p>
-            </CardContent>
-          </Card>
-        )}
-        <Card>
-          <CardHeader>
-            <CardTitle>Pantry</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <p className="text-sm text-[var(--neu-text-muted)]">Food, treatments & test kits</p>
-                <p className="text-2xl font-bold text-[var(--neu-text)]">
-                  {supplies.length} {supplies.length === 1 ? "item" : "items"}
-                </p>
-                {suppliesExpired > 0 && (
-                  <p className="text-sm text-[var(--neu-bad)]">
-                    {suppliesExpired} {suppliesExpired === 1 ? "item has" : "items have"} expired
+
+              <div className="mt-3 text-sm text-[var(--neu-text-muted)]">
+                <p className="font-medium">Bottleneck:</p>
+                {insights ? (
+                  <p>
+                    <span className="font-medium">{insights.bottleneck.factor}</span>
+                    {" — "}
+                    {insights.bottleneck.text}
                   </p>
+                ) : (
+                  <p className="italic">Computing…</p>
                 )}
               </div>
-              <Link to={`/tank/${tankId}/pantry`}>
-                <Button variant="outline">Open the Pantry</Button>
-              </Link>
-            </div>
-          </CardContent>
-        </Card>
-      </div>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>Water fit</CardTitle>
-        </CardHeader>
-        <CardContent>
-          {!opsData ? (
-            <p className="text-sm text-[var(--neu-text-muted)]">Loading…</p>
-          ) : fitSpecies.length === 0 ? (
-            <p className="text-sm text-[var(--neu-text-muted)]">
-              No stocked fish or plants to plot your water against.
-            </p>
+            </CardContent>
+          </Card>
+        </div>
+        <div className="md:col-span-3 grid">
+          {insights?.careEstimate ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>Care Estimate</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="grid grid-cols-1 gap-3">
+                  <div className="neu-raised p-3">
+                    <p className="text-sm text-[var(--neu-text-muted)]">Recommended frequency</p>
+                    <p className="font-bold text-[var(--neu-text)]">{insights.careEstimate.frequency}</p>
+                  </div>
+                  <div className="neu-raised p-3">
+                    <p className="text-sm text-[var(--neu-text-muted)]">Care level</p>
+                    <p className="font-bold text-[var(--neu-text)]">{insights.careEstimate.careLevel}</p>
+                  </div>
+                </div>
+                <p className="text-sm mt-2 text-[var(--neu-text-muted)]">{insights.careEstimate.explanation}</p>
+              </CardContent>
+            </Card>
           ) : (
-            <WaterFitChart species={fitSpecies} latest={fitLatest} average={fitAverage} />
+            computingCard("Care Estimate")
           )}
-        </CardContent>
-      </Card>
+        </div>
+
+        {tankId && (
+          <div className="md:col-span-6 grid">
+            <PeriodAverages wide tankId={tankId} range={trendRange} />
+          </div>
+        )}
+      </div>
     </FluidContainer>
   );
 };

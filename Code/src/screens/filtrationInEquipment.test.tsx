@@ -29,8 +29,9 @@ describe("filtration is ordinary equipment (20-issues-01)", () => {
     expect(renderToStaticMarkup(<LiveMultiplierView multiplier={1.15} hasFilter />)).not.toContain("add a filter");
   });
 
-  it("the dashboard's equipment tile says Live multiplier, with the same tooltip", () => {
+  it("the dashboard no longer has an Equipment card", () => {
     expect(tankDashboard).not.toContain("Filtration ×");
-    expect(tankDashboard).toMatch(/Live multiplier <InfoTip text=\{LIVE_MULTIPLIER_HELP\} label="Live multiplier:" \/> ×\{/);
+    expect(tankDashboard).not.toContain("<CardTitle>Equipment</CardTitle>");
+    expect(tankDashboard).not.toContain("Live multiplier");
   });
 });

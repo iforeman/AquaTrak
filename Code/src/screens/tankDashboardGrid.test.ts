@@ -1,47 +1,58 @@
 import { describe, it, expect } from "vitest";
 import tankDashboard from "./TankDashboard.tsx?raw";
 
-function block(marker: string): string {
-  const start = tankDashboard.indexOf(marker);
-  expect(start, marker).toBeGreaterThan(-1);
-  const end = tankDashboard.indexOf("\n      </div>\n", start);
-  expect(end, marker).toBeGreaterThan(start);
-  return tankDashboard.slice(start, end);
-}
+const ORDER = [
+  "<TankCards",
+  "<AlertSummary",
+  "<CardTitle>Tank Layout</CardTitle>",
+  "<OverviewTrends",
+  "<AdhocTests",
+  "<WaterParamsCard",
+  "<CardTitle>Water health</CardTitle>",
+  "<Co2EstimatorView",
+  "<StockingCard",
+  "<CardTitle>Fish Stock</CardTitle>",
+  "<CardTitle>Cleanup Crew</CardTitle>",
+  "<TempWeekCard",
+  "<CardTitle>Tank Info</CardTitle>",
+  "<CardTitle>Swim Zone Balance</CardTitle>",
+  "<CardTitle>Stock Status</CardTitle>",
+  "<CardTitle>Care Estimate</CardTitle>",
+  "<PeriodAverages wide",
+];
 
-function titles(src: string): string[] {
-  return [...src.matchAll(/<CardTitle>([^<]+)<\/CardTitle>|<(PeriodAverages|Co2EstimatorView)\b/g)].map(
-    (m) => (m[1] ?? m[2])!,
-  );
-}
-
-describe("TankDashboard blocks (T163)", () => {
-  it("Period averages, CO₂ estimator and Water health share one 3-column block", () => {
-    const b = block("{/* T163: Period averages");
-    expect(b).toContain('className="grid grid-cols-1 gap-3 md:grid-cols-3 items-start"');
-    expect(titles(b)).toEqual(["PeriodAverages", "Co2EstimatorView", "Water health"]);
+describe("TankDashboard Overview grid (44-dash-01)", () => {
+  it("orders the page from the tank cards down to the period averages", () => {
+    const at = ORDER.map((s) => tankDashboard.indexOf(s));
+    expect(at.every((i) => i > -1)).toBe(true);
+    expect([...at].sort((a, b) => a - b)).toEqual(at);
   });
 
-  it("Fish Stock, Tank Info and Equipment share one 3-column block", () => {
-    const b = block("{/* T163: Fish Stock");
-    expect(b).toContain('className="grid grid-cols-1 gap-3 md:grid-cols-3 items-start"');
-    expect(titles(b)).toEqual(["Fish Stock", "Tank Info", "Equipment"]);
-  });
-
-  it("Swim Zone Balance, Care Estimate, Cleanup Crew and Pantry share one 4-column block", () => {
-    const b = block("{/* T163: Swim Zone Balance");
-    expect(b).toContain('className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4 items-start"');
-    expect(titles(b)).toEqual(["Swim Zone Balance", "Care Estimate", "Cleanup Crew", "Pantry"]);
-  });
-
-  it("keeps every card exactly once", () => {
-    for (const t of ["Stock Status", "Tank Layout", "Water fit", "Alerts", "Water health", "Fish Stock",
-      "Tank Info", "Equipment", "Swim Zone Balance", "Care Estimate", "Cleanup Crew", "Pantry"]) {
-      expect(tankDashboard.split(`<CardTitle>${t}</CardTitle>`).length - 1, t).toBe(1);
+  it("shows each piece once", () => {
+    for (const s of ORDER) {
+      expect(tankDashboard.split(s).length - 1, s).toBeGreaterThanOrEqual(1);
     }
-    expect(tankDashboard.split("<WaterTrends ").length - 1).toBe(1);
-    expect(tankDashboard.split("<PeriodAverages ").length - 1).toBe(1);
-    expect(tankDashboard.split("<Co2EstimatorView").length - 1).toBe(1);
+    for (const s of ["<TankCards", "<AlertSummary", "<OverviewTrends", "<AdhocTests", "<WaterParamsCard",
+      "<Co2EstimatorView", "<StockingCard", "<TempWeekCard", "<PeriodAverages",
+      "<CardTitle>Tank Layout</CardTitle>", "<CardTitle>Water health</CardTitle>", "<CardTitle>Fish Stock</CardTitle>",
+      "<CardTitle>Tank Info</CardTitle>", "<CardTitle>Stock Status</CardTitle>"]) {
+      expect(tankDashboard.split(s).length - 1, s).toBe(1);
+    }
+  });
+
+  it("no longer has the Water fit, Pantry, Equipment or Alerts cards", () => {
+    for (const t of ["Water fit", "Pantry", "Equipment", "Alerts"]) {
+      expect(tankDashboard).not.toContain(`<CardTitle>${t}</CardTitle>`);
+    }
+    expect(tankDashboard).not.toContain("<WaterTrends ");
+    expect(tankDashboard).not.toContain("WaterFitChart");
+  });
+
+  it("the lower grid is six columns wide", () => {
+    expect(tankDashboard).toContain('className="grid grid-cols-1 gap-3 md:grid-cols-6 items-stretch"');
+    expect(tankDashboard).toContain("md:col-span-4");
+    expect(tankDashboard).toContain("md:col-span-3");
+    expect(tankDashboard).toContain("md:col-span-6");
   });
 
   it("the Tank Layout card renders a TankStage", () => {
@@ -49,28 +60,9 @@ describe("TankDashboard blocks (T163)", () => {
     expect(tankDashboard.slice(start, tankDashboard.indexOf("</Card>", start))).toContain("<TankStage");
   });
 
-  it("orders the page: Tank Layout, Stock Status and Alerts, Water trends, the three blocks, then Water fit", () => {
-    const at = (s: string) => tankDashboard.indexOf(s);
-    const order = [
-      at("<CardTitle>Tank Layout</CardTitle>"),
-      at("<CardTitle>Stock Status</CardTitle>"),
-      at("<CardTitle>Alerts</CardTitle>"),
-      at("<WaterTrends "),
-      at("{/* T163: Period averages"),
-      at("{/* T163: Fish Stock"),
-      at("{/* T163: Swim Zone Balance"),
-      at("<CardTitle>Water fit</CardTitle>"),
-    ];
-    expect(order.every((i) => i > -1)).toBe(true);
-    expect([...order].sort((a, b) => a - b)).toEqual(order);
-  });
-
-  it("the page is a stack of blocks, not the old single page-wide grid", () => {
-    expect(tankDashboard).toContain("<FluidContainer"); // 37-dense-01: the shared page stack
-    expect(tankDashboard).not.toContain("col-span");
-  });
-
-  it("the narrow Equipment and Pantry cards let their button wrap", () => {
-    expect(tankDashboard.split('className="flex flex-wrap items-center justify-between gap-3"').length - 1).toBe(2);
+  it("cards that wait for data keep their place with a Computing card", () => {
+    expect(tankDashboard).toContain('computingCard("Cleanup Crew")');
+    expect(tankDashboard).toContain('computingCard("Swim Zone Balance")');
+    expect(tankDashboard).toContain('computingCard("Care Estimate")');
   });
 });

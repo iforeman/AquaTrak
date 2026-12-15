@@ -194,7 +194,7 @@ export function periodAverages(rows: TrendRow[], range: ReadingRange, now: Date)
 
 const PERIOD_NAME: Record<ReadingRange, string> = { all: "All time", week: "Last 7 days", month: "Last 30 days" };
 
-export const PeriodAverages = ({ tankId, range }: { tankId: string; range: ReadingRange }) => {
+export const PeriodAverages = ({ tankId, range, wide }: { tankId: string; range: ReadingRange; wide?: boolean }) => {
   const { data } = useReadingSeries(tankId, "0000-01-01");
   const units = useUnits();
   const list = periodAverages((data ?? []) as TrendRow[], range, new Date());
@@ -202,10 +202,27 @@ export const PeriodAverages = ({ tankId, range }: { tankId: string; range: Readi
     <Card>
       <CardHeader>
         <CardTitle>Period averages</CardTitle>
+        {wide ? <span className="text-sm text-[var(--neu-text-muted)]">{PERIOD_NAME[range]}</span> : null}
       </CardHeader>
       <CardContent>
-        <p className="mb-2 text-sm text-[var(--neu-text-muted)]">{PERIOD_NAME[range]}</p>
-        {list.length ? (
+        {wide ? null : <p className="mb-2 text-sm text-[var(--neu-text-muted)]">{PERIOD_NAME[range]}</p>}
+        {list.length && wide ? (
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+            {list.map(({ p, v }) => (
+              <div key={p} className="neu-inset rounded-2xl p-3">
+                <dt className="flex items-center gap-2 text-xs text-[var(--neu-text-muted)]">
+                  <span
+                    aria-hidden
+                    className="inline-block rounded-full"
+                    style={{ width: 8, height: 8, background: TREND_COLORS[p] }}
+                  />
+                  {TREND_LABELS[p] ?? p}
+                </dt>
+                <dd className="neu-data text-xl text-[var(--neu-text)]">{displayValue(p, v, units)}</dd>
+              </div>
+            ))}
+          </dl>
+        ) : list.length ? (
           <dl className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 text-sm">
             {list.map(({ p, v }) => (
               <div key={p} className="contents">

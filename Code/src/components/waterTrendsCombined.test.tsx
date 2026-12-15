@@ -54,7 +54,7 @@ describe("Period averages card", () => {
   });
 
   it("the dashboard shares one period between the chart and the averages", () => {
-    expect(dashboardSrc).toContain("<WaterTrends tankId={tankId} range={trendRange} onRange={setTrendRange} />");
-    expect(dashboardSrc).toContain("<PeriodAverages tankId={tankId} range={trendRange} />");
+    expect(dashboardSrc).toContain("<OverviewTrends tankId={tankId} range={trendRange} onRange={setTrendRange} />");
+    expect(dashboardSrc).toContain("<PeriodAverages wide tankId={tankId} range={trendRange} />");
   });
 });

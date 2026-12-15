@@ -15,7 +15,7 @@ export type TankGroup = { label: string; Icon: LucideIcon; pages: TankPage[] };
 export function tankGroups(id: string): TankGroup[] {
   return [
     {
-      label: 'Aquarium',
+      label: 'Overview',
       Icon: LayoutDashboard,
       pages: [
         { label: 'Overview', path: `/tank/${id}` },
@@ -24,7 +24,7 @@ export function tankGroups(id: string): TankGroup[] {
       ],
     },
     {
-      label: 'Livestock',
+      label: 'Stock',
       Icon: Fish,
       pages: [
         { label: 'Stock', path: `/stock/${id}` },
@@ -41,7 +41,7 @@ export function tankGroups(id: string): TankGroup[] {
       ],
     },
     {
-      label: 'Water values',
+      label: 'Water tests',
       Icon: Droplets,
       pages: [
         { label: 'Water tests', path: `/tank/${id}/test` },
@@ -51,14 +51,14 @@ export function tankGroups(id: string): TankGroup[] {
       ],
     },
     {
-      label: 'Tasks schedule',
+      label: 'Care',
       Icon: CalendarCheck,
       pages: [
         { label: 'Care', path: `/care/${id}` },
       ],
     },
     {
-      label: 'Notes',
+      label: 'Logbook',
       Icon: NotebookPen,
       pages: [
         { label: 'Logbook', path: `/tank/${id}/log` },
