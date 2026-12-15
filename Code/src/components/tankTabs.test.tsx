@@ -15,7 +15,7 @@ describe('tankGroups (look)', () => {
     const groups = tankGroups('t1');
     expect(groups).toHaveLength(6);
     expect(groups.map((g) => g.label)).toEqual([
-      'Overview',
+      'Tank info',
       'Stock',
       'Equipment',
       'Water tests',
@@ -28,9 +28,9 @@ describe('tankGroups (look)', () => {
   it('builds the page paths on the tank id', () => {
     expect(tankGroups('t1')).toMatchObject([
       {
-        label: 'Overview',
+        label: 'Tank info',
         pages: [
-          { label: 'Overview', path: '/tank/t1' },
+          { label: 'Tank info', path: '/tank/t1' },
           { label: 'Statistics', path: '/tank/t1/stats' },
           { label: 'Scape', path: '/tank/t1/scape' },
         ],
@@ -124,7 +124,7 @@ describe('TankTabs (look)', () => {
   it('shows an Aquarium sub-tab row when the open group has more than one page', () => {
     const html = render('/tank/t1');
     expect(html).toContain('aria-label="Tank sections"');
-    expect(html).toContain('aria-label="Overview pages"');
+    expect(html).toContain('aria-label="Tank info pages"');
   });
 
   it('marks the Notes tab current and draws no sub-tab row on the logbook', () => {

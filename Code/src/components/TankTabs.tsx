@@ -15,10 +15,10 @@ export type TankGroup = { label: string; Icon: LucideIcon; pages: TankPage[] };
 export function tankGroups(id: string): TankGroup[] {
   return [
     {
-      label: 'Overview',
+      label: 'Tank info',
       Icon: LayoutDashboard,
       pages: [
-        { label: 'Overview', path: `/tank/${id}` },
+        { label: 'Tank info', path: `/tank/${id}` },
         { label: 'Statistics', path: `/tank/${id}/stats` },
         { label: 'Scape', path: `/tank/${id}/scape` },
       ],

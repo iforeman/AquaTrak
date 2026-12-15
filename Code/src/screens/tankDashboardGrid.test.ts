@@ -2,7 +2,6 @@ import { describe, it, expect } from "vitest";
 import tankDashboard from "./TankDashboard.tsx?raw";
 
 const ORDER = [
-  "<TankCards",
   "<AlertSummary",
   "<CardTitle>Tank Layout</CardTitle>",
   "<OverviewTrends",
@@ -32,7 +31,7 @@ describe("TankDashboard Overview grid (44-dash-01)", () => {
     for (const s of ORDER) {
       expect(tankDashboard.split(s).length - 1, s).toBeGreaterThanOrEqual(1);
     }
-    for (const s of ["<TankCards", "<AlertSummary", "<OverviewTrends", "<AdhocTests", "<WaterParamsCard",
+    for (const s of ["<AlertSummary", "<OverviewTrends", "<AdhocTests", "<WaterParamsCard",
       "<Co2EstimatorView", "<StockingCard", "<TempWeekCard", "<PeriodAverages",
       "<CardTitle>Tank Layout</CardTitle>", "<CardTitle>Water health</CardTitle>", "<CardTitle>Fish Stock</CardTitle>",
       "<CardTitle>Tank Info</CardTitle>", "<CardTitle>Stock Status</CardTitle>"]) {

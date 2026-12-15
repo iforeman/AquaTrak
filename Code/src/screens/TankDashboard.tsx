@@ -22,7 +22,6 @@ import { formatVolume } from "../lib/units";
 import { TankCutaway } from "../components/TankCutaway";
 import { StockingCard, TempWeekCard, WaterParamsCard } from "../components/OverviewSide";
 import { Callout, TankStage, zoneStock } from "../components/TankStage";
-import { TankCards } from "../components/OtherTanks";
 import { AlertSummary } from "../components/AlertSummary";
 import { NeuDial } from "../components/NeuDial";
 import { PeriodAverages } from "../components/WaterTrends";
@@ -183,7 +182,7 @@ export const TankDashboard = () => {
     <FluidContainer className="[&_[data-slot=card]]:[--card-spacing:--spacing(3)]">
       <PageHeader
         level={2}
-        title="Overview"
+        title="Tank Info"
         actions={
           <>
             <Link to={`/tank/${tankId}/fix`}>
@@ -200,7 +199,6 @@ export const TankDashboard = () => {
       />
       <DeleteTankDialog tank={thisTank} open={deleteOpen} onOpenChange={setDeleteOpen} />
 
-      <TankCards tanks={tanks ?? []} currentId={tankId} />
       <AlertSummary alerts={alerts} />
 
       <Card>
