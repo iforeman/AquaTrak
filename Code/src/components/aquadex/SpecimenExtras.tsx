@@ -10,6 +10,7 @@ import {
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "../ui/dialog";
 import { FormActions } from "../ui/formActions";
 import { askConfirm, showMessage } from "../../lib/confirm";
+import { CANT_READ, NO_PICTURE, PICTURE, pastedFiles, readClipboardPictures } from "../../lib/clipboardImage";
 
 export { photosKey };
 export const editsKey = (slug: string) => ["aquadex-spotlight", "edits", slug] as const;
@@ -39,8 +40,29 @@ export function SpecimenGallery({ specimen }: { specimen: Pick<Specimen, "slug" 
     }
   };
 
+  const paste = async () => {
+    try {
+      const [f] = await readClipboardPictures();
+      if (f) await add(f);
+      else setMsg(NO_PICTURE);
+    } catch {
+      setMsg(CANT_READ);
+    }
+  };
+
   return (
-    <section aria-label={`More pictures of ${name}`} className="w-full space-y-2">
+    <section
+      aria-label={`More pictures of ${name}`}
+      tabIndex={-1}
+      className="w-full space-y-2 outline-none"
+      onPaste={(e) => {
+        const f = pastedFiles(e.clipboardData).find((x) => PICTURE.test(x.type));
+        if (f && !busy) {
+          e.preventDefault();
+          void add(f);
+        }
+      }}
+    >
       <div className="flex flex-wrap items-center gap-2">
         <h3 className="text-sm font-semibold uppercase text-[var(--neu-text)]">More pictures</h3>
         <label className={`neu-btn cursor-pointer text-sm ${busy ? "opacity-60" : ""}`}>
@@ -57,6 +79,9 @@ export function SpecimenGallery({ specimen }: { specimen: Pick<Specimen, "slug" 
             }}
           />
         </label>
+        <button type="button" className="neu-btn text-sm" disabled={busy} onClick={() => void paste()}>
+          Paste a picture
+        </button>
         {msg && <span role="status" className="text-xs text-[var(--neu-text-muted)]">{msg}</span>}
       </div>
       {photos.length ? (
@@ -87,7 +112,7 @@ export function SpecimenGallery({ specimen }: { specimen: Pick<Specimen, "slug" 
       ) : (
         <p className="text-xs text-[var(--neu-text-muted)]">
           {from === "none" ? "No picture yet: the first one you add fills the portrait. " : from === "added" ? "Your first picture is the portrait. " : "No extra pictures yet. "}
-          JPEG, PNG or WebP; each is saved as a WebP up to 2560 px.
+          JPEG, PNG or WebP, or paste one with ⌘V; each is saved as a WebP up to 2560 px.
         </p>
       )}
     </section>

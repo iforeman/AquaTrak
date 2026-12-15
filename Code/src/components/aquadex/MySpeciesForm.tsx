@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { useUnits } from "../../hooks/useUnits";
 import { FormActions } from "../ui/formActions";
 import { askConfirm, showMessage } from "../../lib/confirm";
+import { CANT_READ, NO_PICTURE, PICTURE, pastedFiles, readClipboardPictures } from "../../lib/clipboardImage";
 import { tempFromDisplay, tempToDisplay, type TempUnit } from "../../lib/units";
 import {
   mySpeciesRepo,
@@ -105,6 +106,7 @@ export function MySpeciesForm({ initial, onSaved, onCancel, onDeleted }: MySpeci
   const [d, setD] = useState<Draft>(() => draftFrom(initial, temp));
   const [error, setError] = useState<string | null>(null);
   const set = (patch: Partial<Draft>) => setD((p) => ({ ...p, ...patch }));
+  const takePhoto = (f: File) => void shrinkPhoto(f).then((photo) => set({ photo })).then(() => setError(null)).catch(() => setError("Couldn't read that image."));
   const plant = d.kind === "plant";
 
   const input = (k: DraftKey, type: "text" | "number" = "text") => (
@@ -135,7 +137,16 @@ export function MySpeciesForm({ initial, onSaved, onCancel, onDeleted }: MySpeci
   };
 
   return (
-    <div className="neu-raised space-y-3 p-4">
+    <div
+      className="neu-raised space-y-3 p-4"
+      onPaste={(e) => {
+        const f = pastedFiles(e.clipboardData).find((x) => PICTURE.test(x.type));
+        if (f) {
+          e.preventDefault();
+          takePhoto(f);
+        }
+      }}
+    >
       <div className="grid grid-cols-2 gap-2 @2xl:grid-cols-4 lg:grid-cols-4">
         <Field label="Kind">
           <select value={d.kind} onChange={(e) => set({ kind: e.target.value as Kind })} className="neu-inset w-full p-1 text-sm">
@@ -198,11 +209,28 @@ export function MySpeciesForm({ initial, onSaved, onCancel, onDeleted }: MySpeci
             accept="image/*"
             onChange={(e) => {
               const f = e.target.files?.[0];
-              if (f) shrinkPhoto(f).then((photo) => set({ photo })).catch(() => setError("Couldn't read that image."));
+              if (f) takePhoto(f);
             }}
             className="text-sm"
           />
         </Field>
+        <div className="col-span-full">
+          <button
+            type="button"
+            className="neu-btn text-xs"
+            onClick={async () => {
+              try {
+                const [f] = await readClipboardPictures();
+                if (f) takePhoto(f);
+                else setError(NO_PICTURE);
+              } catch {
+                setError(CANT_READ);
+              }
+            }}
+          >
+            Paste a photo
+          </button>
+        </div>
         {d.photo && (
           <div className="col-span-full flex items-end gap-2">
             <img src={d.photo} alt="" className="max-h-32 rounded-lg" />

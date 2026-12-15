@@ -1,4 +1,4 @@
-import { useEffect, useState, type ClipboardEvent } from "react";
+import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Button } from "../ui/button";
 import { Label } from "../ui/label";
@@ -6,8 +6,8 @@ import { sexingRepo } from "../../lib/repos/sexing";
 import { specimenExtrasRepo, type SpecimenPhoto } from "../../lib/repos/specimenExtras";
 import { documentUrl } from "../../lib/documents";
 import { showMessage } from "../../lib/confirm";
+import { PICTURE, pastedFiles, readClipboardPictures } from "../../lib/clipboardImage";
 
-const PICTURE = /^image\/(jpeg|png|webp)$/;
 const PICTURE_NAME = /\.(jpe?g|png|webp)$/i;
 
 function Photo({ p }: { p: SpecimenPhoto }) {
@@ -59,17 +59,9 @@ export default function SexingCard({ slug, speciesName, features, onFeatures, on
       await showMessage(e instanceof Error ? e.message : "The photo could not be saved.");
     }
   };
-  const pasted = (e: ClipboardEvent<HTMLElement>): File[] => {
-    const fromItems = [...e.clipboardData.items].filter((i) => i.kind === "file").map((i) => i.getAsFile()).filter((f): f is File => !!f);
-    return fromItems.length ? fromItems : [...e.clipboardData.files];
-  };
   const pasteButton = async (sex: "male" | "female") => {
     try {
-      const files: File[] = [];
-      for (const item of await navigator.clipboard.read()) {
-        const type = item.types.find((t) => PICTURE.test(t));
-        if (type) files.push(new File([await item.getType(type)], `pasted.${type.split("/")[1]}`, { type }));
-      }
+      const files = await readClipboardPictures();
       if (!files.length) {
         await showMessage("The clipboard has no picture. Copy an image (in Preview, Photos or a browser) first, or drag the file in.");
         return;
@@ -115,7 +107,7 @@ export default function SexingCard({ slug, speciesName, features, onFeatures, on
         onDragOver={(e) => { e.preventDefault(); e.dataTransfer.dropEffect = "copy"; setDragging(sex); }}
         onDragLeave={() => setDragging(null)}
         onDrop={(e) => { e.preventDefault(); setDragging(null); void add(sex, e.dataTransfer.files); }}
-        onPaste={(e) => { const f = pasted(e); if (f.length) { e.preventDefault(); void add(sex, f); } }}
+        onPaste={(e) => { const f = pastedFiles(e.clipboardData); if (f.length) { e.preventDefault(); void add(sex, f); } }}
       >
         <div className="flex flex-wrap gap-2">
           <label htmlFor={`sx-${sex}-photo`} className="neu-btn cursor-pointer text-sm">Add {sex} photo</label>
