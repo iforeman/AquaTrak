@@ -23,14 +23,14 @@ interface TankCutawayProps {
 }
 
 const INK = "var(--neu-text)";
-const CARD = "var(--neu-raised-bg, var(--neu-surface))";
+const CARD = "var(--neu-card)";
 const WATER_X = 390;
 const WATER_W = 720;
 const WATER_TOP = 164;
 const WATER_H = 408;
 
 const ZONE_FILL: Record<Zone, string> = {
-  top: "var(--param-temperature)",
+  top: "var(--neu-accent-ink)",
   mid: "var(--neu-accent)",
   bottom: "var(--neu-text-muted)",
 };
@@ -227,23 +227,23 @@ export function TankCutaway({ tank, stock, equipment, now }: TankCutawayProps) {
           <rect x={390} y={104} width={720} height={24} rx={4} fill={INK} fillOpacity={0.8} />
           {drawn.map((d, i) => (d?.hood ? <g key={`h${i}`}>{d.hood}</g> : null))}
           <rect x={382} y={128} width={736} height={452} rx={6} fill={CARD} stroke={INK} strokeWidth={2.5} />
-          <rect x={390} y={164} width={720} height={108} fill="var(--param-temperature)" fillOpacity={0.15} />
-          <rect x={390} y={272} width={720} height={108} fill="var(--neu-accent)" fillOpacity={0.18} />
-          <rect x={390} y={380} width={720} height={192} fill="var(--neu-text-muted)" fillOpacity={0.2} />
+          <rect x={390} y={164} width={720} height={108} fill="var(--neu-accent)" fillOpacity={0.07} />
+          <rect x={390} y={272} width={720} height={108} fill="var(--neu-accent)" fillOpacity={0.16} />
+          <rect x={390} y={380} width={720} height={192} fill="var(--neu-text-muted)" fillOpacity={0.12} />
           <g stroke="var(--neu-accent)" strokeOpacity={0.45} strokeWidth={2}>
             <line x1={390} y1={272} x2={1110} y2={272} />
             <line x1={390} y1={380} x2={1110} y2={380} />
           </g>
           <line x1={390} y1={164} x2={1110} y2={164} stroke="var(--neu-accent)" strokeWidth={2} strokeDasharray="12 8" />
           <g fontSize={30} fontWeight={600} textAnchor="end">
-            <text x={1100} y={206} fill="var(--param-temperature)">Top</text>
-            <text x={1100} y={314} fill="var(--neu-accent)">Middle</text>
+            <text x={1100} y={206} fill="var(--neu-accent-ink)">Top</text>
+            <text x={1100} y={314} fill="var(--neu-accent-ink)">Middle</text>
             <text x={1100} y={420} fill="var(--neu-text-muted)">Bottom</text>
           </g>
           <text
             x={0}
             y={0}
-            transform="translate(372 470) rotate(-90)"
+            transform="translate(348 470) rotate(-90)"
             textAnchor="middle"
             fontSize={26}
             fontWeight={600}
@@ -275,10 +275,10 @@ export function TankCutaway({ tank, stock, equipment, now }: TankCutawayProps) {
             <path d="M990 480 C985 418 1000 348 1015 316 C1018 378 1005 438 1000 480 Z" />
             <path d="M690 484 C700 458 730 446 760 452 C730 462 712 474 700 486 Z" />
           </g>
-          <g stroke={INK} strokeWidth={2}>
+          <g stroke={INK} strokeWidth={1.5}>
             {fish.map((f, i) => {
               const px = f.len > 0 ? (f.len / widthCm) * WATER_W : 40;
-              const s = Math.min(2, Math.max(0.4, px / 43));
+              const s = Math.min(2, Math.max(0.9, px / 43));
               const x = WATER_X + (f.x / widthCm) * WATER_W;
               const y = WATER_TOP + (f.y / heightCm) * WATER_H;
               return (

@@ -51,6 +51,14 @@ describe("TankCutaway", () => {
     expect(svg).toContain("55 cm");
   });
 
+  it("uses no gradient fill and no temperature colour", () => {
+    const html = renderToStaticMarkup(
+      <TankCutaway tank={tank} stock={[]} equipment={equipment} now={now} />,
+    );
+    expect(html).not.toContain("raised-bg");
+    expect(html).not.toContain("param-temperature");
+  });
+
   it("shows the empty text with no equipment", () => {
     const html = renderToStaticMarkup(
       <TankCutaway tank={tank} stock={[]} equipment={[]} now={now} />,

@@ -15,9 +15,24 @@ export const OVERVIEW_PARAMS = ["temperature", "ph", "ammonia", "nitrite", "nitr
 type Row = { date_iso: string; [key: string]: string | number | null | undefined };
 type Scaled = { date: string; [key: string]: string | number | null };
 
+export const OVERVIEW_SCALE: Record<(typeof OVERVIEW_PARAMS)[number], [number, number]> = {
+  temperature: [18, 32],
+  ph: [5.5, 8.5],
+  ammonia: [0, 1],
+  nitrite: [0, 1],
+  nitrate: [0, 80],
+  kh: [0, 15],
+  gh: [0, 25],
+};
+
 export function normalise(rows: Row[], params: readonly string[]): Scaled[] {
   const bounds: Record<string, { min: number; max: number } | null> = {};
   for (const p of params) {
+    const fixed = (OVERVIEW_SCALE as Record<string, [number, number] | undefined>)[p];
+    if (fixed) {
+      bounds[p] = { min: fixed[0], max: fixed[1] };
+      continue;
+    }
     const vals = rows.map((r) => r[p]).filter((v): v is number => typeof v === "number");
     bounds[p] = vals.length ? { min: Math.min(...vals), max: Math.max(...vals) } : null;
   }
@@ -31,7 +46,8 @@ export function normalise(rows: Row[], params: readonly string[]): Scaled[] {
         out[`${p}Raw`] = null;
         continue;
       }
-      out[p] = b.max === b.min ? 50 : ((v - b.min) / (b.max - b.min)) * 100;
+      const scaled = b.max === b.min ? 50 : ((v - b.min) / (b.max - b.min)) * 100;
+      out[p] = Math.min(100, Math.max(0, scaled));
       out[`${p}Raw`] = v;
     }
     return out;
@@ -56,7 +72,9 @@ export function OverviewTrends({
   });
   const units = useUnits();
   const all = data ?? [];
-  const inRange = [...filterByRange(all, range, new Date())].reverse() as unknown as Row[];
+  const inRange = [...(filterByRange(all, range, new Date()) as unknown as Row[])]
+    .filter((r) => OVERVIEW_PARAMS.some((p) => typeof r[p] === "number"))
+    .sort((x, y) => x.date_iso.localeCompare(y.date_iso));
   const present = OVERVIEW_PARAMS.filter((p) => inRange.some((r) => typeof r[p] === "number"));
   const rows = normalise(inRange, present);
   const latest = (p: string) => {
@@ -126,6 +144,7 @@ export function OverviewTrends({
             </ResponsiveContainer>
           </div>
         )}
+        <p className="text-xs text-[var(--neu-text-muted)]">Each line is drawn on its own scale; hover for the real value.</p>
         <ul aria-label="Water trends legend" className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
           {OVERVIEW_PARAMS.map((p) => {
             const v = latest(p);

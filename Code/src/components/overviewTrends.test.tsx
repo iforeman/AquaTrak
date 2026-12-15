@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -5,27 +6,29 @@ import { OVERVIEW_PARAMS, normalise } from "./OverviewTrends";
 import { PeriodAverages } from "./WaterTrends";
 
 describe("normalise", () => {
-  it("scales each series to 0..100 and keeps the raw value", () => {
-    const rows = [
-      { date_iso: "2026-11-01", temperature: 24 },
-      { date_iso: "2026-11-02", temperature: 26 },
-      { date_iso: "2026-11-03", temperature: 28 },
-    ];
+  it("scales each value on its fixed range and clamps", () => {
+    const rows = [18, 25, 32, 40].map((temperature, i) => ({ date_iso: `2026-11-0${i + 1}`, temperature }));
     const out = normalise(rows, ["temperature"]);
-    expect(out.map((r) => r.temperature)).toEqual([0, 50, 100]);
-    expect(out.map((r) => r.temperatureRaw)).toEqual([24, 26, 28]);
+    expect(out.map((r) => r.temperature)).toEqual([0, 50, 100, 100]);
+    expect(out.map((r) => r.temperatureRaw)).toEqual([18, 25, 32, 40]);
     expect(out[0]!.date).toBe("2026-11-01");
   });
 
-  it("puts a flat series at 50 and keeps null", () => {
+  it("scales nitrate and keeps null", () => {
     const rows = [
-      { date_iso: "2026-11-01", ph: 7, kh: null },
-      { date_iso: "2026-11-02", ph: 7, kh: 4 },
+      { date_iso: "2026-11-01", nitrate: 40, kh: null },
+      { date_iso: "2026-11-02", nitrate: null, kh: 7.5 },
     ];
-    const out = normalise(rows, ["ph", "kh"]);
-    expect(out.map((r) => r.ph)).toEqual([50, 50]);
+    const out = normalise(rows, ["nitrate", "kh"]);
+    expect(out[0]!.nitrate).toBe(50);
+    expect(out[1]!.nitrate).toBeNull();
     expect(out[0]!.kh).toBeNull();
     expect(out[1]!.kh).toBe(50);
+  });
+
+  it("source has no reverse call", () => {
+    const src = readFileSync(new URL("./OverviewTrends.tsx", import.meta.url), "utf8");
+    expect(src).not.toContain(".reverse()");
   });
 });
 
