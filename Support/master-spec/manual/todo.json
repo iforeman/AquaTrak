@@ -1,0 +1,13 @@
+{
+  "rewrite": [
+    "FEAT-02", "FEAT-03", "FEAT-04", "FEAT-05", "FEAT-07", "FEAT-08", "FEAT-09", "FEAT-12", "FEAT-15", "FEAT-16",
+    "FEAT-17", "FEAT-20", "FEAT-21", "FEAT-22", "FEAT-24", "FEAT-25", "FEAT-28", "FEAT-29", "FEAT-31", "FEAT-32",
+    "FEAT-33", "FEAT-37", "FEAT-38", "FEAT-39", "FEAT-40", "FEAT-41", "FEAT-42", "FEAT-43", "FEAT-44", "FEAT-45",
+    "FEAT-46", "FEAT-47", "FEAT-48", "FEAT-49", "FEAT-50", "FEAT-51", "FEAT-52", "FEAT-53", "FEAT-54", "FEAT-55",
+    "FEAT-56", "FEAT-58", "FEAT-59", "FEAT-60", "APP-01", "APP-03"
+  ],
+  "new": [
+    "CHK-01", "BRD-01", "BRD-02", "BRD-03", "BRD-04", "FIN-01", "FIN-02", "FIN-03", "FIN-04", "FIN-05", "FIN-06",
+    "FIN-07", "FIN-08", "TLS-01", "TLS-02", "APP-04"
+  ]
+}

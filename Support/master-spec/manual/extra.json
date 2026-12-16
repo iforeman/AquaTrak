@@ -1,0 +1,90 @@
+{
+  "chapters": [
+    { "id": "breeding", "name": "Breeding and propagation", "after": "stock" },
+    { "id": "finances", "name": "Finances", "after": "money" },
+    { "id": "tools", "name": "Tools and guides", "after": "planning" }
+  ],
+  "sections": {
+    "CHK-01": {
+      "chapter": "aquariums", "kind": "feature", "name": "Dashboard alerts and tank checks",
+      "purpose": "What the Alerts on a tank's Overview check (overdue care, water, equipment, supplies, sensitive species in a new tank, tank length, species ranges, aeration, filter turnover, copper with invertebrates, stocking pace, light hours) and what to do about each.",
+      "read": ["app/src/lib/insights.ts", "app/src/screens/TankDashboard.tsx"]
+    },
+    "BRD-01": {
+      "chapter": "breeding", "kind": "feature", "name": "Breeding projects",
+      "purpose": "The Breeding & Propagation page: starting a project, the project list, putting a project away, bringing it back, deleting it, and the fry feeding timer.",
+      "read": ["app/src/components/breeding/BreedingDashboard.tsx", "app/src/components/breeding/NewProjectDialog.tsx", "app/src/components/breeding/BreedingTankRail.tsx", "app/src/components/breeding/FryFeedingTimerWidget.tsx", "app/src/lib/breeding.ts"]
+    },
+    "BRD-02": {
+      "chapter": "breeding", "kind": "feature", "name": "Species, parents and sexing",
+      "purpose": "Setting a project's species and parents, recording how to tell males from females, adding sexing photos, and editing the project details.",
+      "read": ["app/src/components/breeding/ProjectDetailsEditor.tsx", "app/src/components/breeding/SpeciesPicker.tsx", "app/src/components/breeding/ParentPicker.tsx", "app/src/components/breeding/SexingCard.tsx", "app/src/components/breeding/ProjectDetailView.tsx"]
+    },
+    "BRD-03": {
+      "chapter": "breeding", "kind": "feature", "name": "Logging spawns and raising fry",
+      "purpose": "Logging conditioning, spawns, clutches, feeding stages, growth, culling, parent recovery and expenses, and reading the timeline, lineage and water chart.",
+      "read": ["app/src/components/breeding/ProjectDetailView.tsx", "app/src/components/breeding/LogSpawnModal.tsx", "app/src/components/breeding/LogForms.tsx", "app/src/components/breeding/SpawnParameterChart.tsx", "app/src/lib/breedingPresets.ts"]
+    },
+    "BRD-04": {
+      "chapter": "breeding", "kind": "feature", "name": "Breeding reports and the BAP form",
+      "purpose": "Opening a project's reports, what each shows, filling in the Breeder Award Programme form, and printing.",
+      "read": ["app/src/components/breeding/ProjectReport.tsx", "app/src/components/breeding/ProjectDetailView.tsx", "app/src/lib/breedingReports.ts"]
+    },
+    "FIN-01": {
+      "chapter": "finances", "kind": "feature", "name": "The Finances page and overview",
+      "purpose": "The cards on the Finances page, and the Overview: choosing a date range, income, expenses, net, what is owed, the monthly chart and follow-ups due.",
+      "read": ["app/src/screens/FinancesHub.tsx", "app/src/screens/FinanceOverview.tsx", "app/src/components/HubBackLink.tsx"]
+    },
+    "FIN-02": {
+      "chapter": "finances", "kind": "feature", "name": "Importing spending from a bank statement",
+      "purpose": "Choosing a CSV or Excel statement, checking each line and its category, skipping lines already booked, saving, and undoing a past import.",
+      "read": ["app/src/screens/SpendingImport.tsx", "app/src/lib/finance/statements.ts", "app/src/lib/repos/spending.ts"]
+    },
+    "FIN-03": {
+      "chapter": "finances", "kind": "feature", "name": "Category rules",
+      "purpose": "Writing rules that give imported statement lines a category: the text to match, how it matches, money in or out, and priority.",
+      "read": ["app/src/screens/FinanceRules.tsx", "app/src/lib/finance/hobby.ts"]
+    },
+    "FIN-04": {
+      "chapter": "finances", "kind": "feature", "name": "Monthly budgets and recurring costs",
+      "purpose": "Setting a monthly budget per category, reading the progress bars, comparing two months, spotting recurring costs, and exporting or printing.",
+      "read": ["app/src/screens/Budgets.tsx", "app/src/lib/finance/hobby.ts"]
+    },
+    "FIN-05": {
+      "chapter": "finances", "kind": "feature", "name": "Sales and purchase invoices",
+      "purpose": "Listing and adding invoices, their status, marking them paid, attaching a photo or PDF, reading a photo with the vision model, warranty dates, and attaching an invoice to equipment.",
+      "read": ["app/src/screens/Invoices.tsx", "app/src/components/finance/InvoiceForm.tsx", "app/src/components/finance/InvoiceDocument.tsx", "app/src/components/finance/EquipmentInvoices.tsx", "app/src/lib/repos/invoices.ts"]
+    },
+    "FIN-06": {
+      "chapter": "finances", "kind": "feature", "name": "Making an invoice and your details",
+      "purpose": "Entering your name, address, logo, payment details and number prefix, then making a sales invoice from lines with discount and tax, saving a draft, duplicating, marking paid and printing or saving as a PDF.",
+      "read": ["app/src/screens/InvoiceMaker.tsx", "app/src/screens/FinanceProfile.tsx", "app/src/lib/finance/profile.ts", "app/src/lib/finance/hobby.ts"]
+    },
+    "FIN-07": {
+      "chapter": "finances", "kind": "feature", "name": "Customers, contact history and reminders",
+      "purpose": "Adding customers, keeping notes of calls, emails, meetings and orders on a customer or supplier, setting follow-up reminders, and the warning about a duplicate contact.",
+      "read": ["app/src/screens/Customers.tsx", "app/src/components/SupplierFields.tsx", "app/src/components/finance/ContactLog.tsx", "app/src/lib/repos/contactLog.ts"]
+    },
+    "FIN-08": {
+      "chapter": "finances", "kind": "feature", "name": "Supplier and customer reports",
+      "purpose": "Choosing a supplier or customer and a date range, reading what was spent, invoiced, paid and owed, and printing the report.",
+      "read": ["app/src/screens/FinanceReports.tsx", "app/src/screens/FinancesHub.tsx"]
+    },
+    "TLS-01": {
+      "chapter": "tools", "kind": "feature", "name": "The Tools page",
+      "purpose": "Finding the problem solvers, water and dosing tools and planning tools on the Tools page, what each card opens, and getting back.",
+      "read": ["app/src/screens/ToolsHub.tsx", "app/src/components/HubPage.tsx", "app/src/components/HubBackLink.tsx"]
+    },
+    "TLS-02": {
+      "chapter": "tools", "kind": "feature", "name": "Infographic guides",
+      "purpose": "The guide buttons that open a one-page picture guide, which screen has which guide, and closing it.",
+      "read": ["app/src/components/guides/GuideButton.tsx", "app/src/screens/Equipment.tsx", "app/src/screens/Stock.tsx", "app/src/screens/TapWater.tsx"]
+    },
+    "APP-04": {
+      "chapter": "appendix", "kind": "reference", "name": "FishBase Rebuild: keeping the hardness data current",
+      "purpose": "The separate Mac helper that comes with the AquaTrak project: what it checks, when a rebuild is needed, how to run it, and what to do if it is blocked. It is not a screen inside AquaTrak.",
+      "read": ["app/scripts/fishbase-rebuild/docs/help.html", "app/scripts/fishbase-rebuild/docs/manual.html"]
+    }
+  },
+  "guides": { "breeding": "breeding" }
+}
